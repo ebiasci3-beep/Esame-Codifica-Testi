@@ -1,0 +1,1042 @@
+<!DOCTYPE HTML><html>
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <title>La Rassegna Settimanale</title>
+      <meta charset="UTF-8">
+      <link rel="stylesheet" href="stile.css"><script src="https://code.jquery.com/jquery-3.7.1.js"></script><script src="https://code.jquery.com/ui/1.13.1/jquery-ui.js"></script><script src="rass.js"></script></head>
+   <body>
+      <div class="navbar">
+         <div class="dropdown"><a class="drop-link" href="#">Articoli</a><div class="contenutoNavBar"><a href="#articolo_1">L'EMIGRAZIONE E LE CLASSI DIRIGENTI IN ITALIA</a><a href="#articolo_2">LE CLASSI POVERE E LO STATO ITALIANO</a></div>
+         </div>
+         <div class="dropdown"><a class="drop-link" href="#">Bibliografie</a><div class="contenutoNavBar"><a href="#bibl_1">LUIGI GUALDO</a><a href="#bibl_2">FERDINANDO GREGOR0VIUS</a></div>
+         </div>
+         <div class="dropdown"><a class="drop-link" href="#news">Notizie</a></div>
+         <div class="dropdown"><a class="drop-link" href="#glossario">Glossario</a></div>
+         <div class="dropdown"><a class="drop-link" href="#info">Informazioni</a></div>
+      </div>
+      <div class="sideBar">
+         <div class="bottoniTesto"><button id="diplomatica">Mostra versione diplomatica</button><button id="interpretativa">Mostra versione interpretativa</button></div>
+         <div class="dropdown-sidebar"><button class="drop-bottoni">Filtri</button><div class="contenuto-sideBar"><button id="btn-luoghi" class="btn-luoghi-non-evidenziato" onclick="toggleCategoria('luoghi')">Luoghi (100)</button><button id="btn-persone" class="btn-persone-non-evidenziato" onclick="toggleCategoria('persone')">Persone (87)</button><button id="btn-titoli" class="btn-titoli-non-evidenziato" onclick="toggleCategoria('titoli')">Titoli (18)</button><button id="btn-organizzazioni" class="btn-organizzazioni-non-evidenziato" onclick="toggleCategoria('organizzazioni')">Organizzazioni (57)</button><button id="btn-citazioni" class="btn-citazioni-non-evidenziato" onclick="toggleCategoria('citazioni')">Citazioni (18)</button><button id="btn-ruoli" class="btn-ruoli-non-evidenziato" onclick="toggleCategoria('autori')">Autori (2)</button><button id="btn-appe" class="btn-rolename-non-evidenziato" onclick="toggleCategoria('appellativo')">Appellativo (21)</button></div>
+         </div>
+      </div>
+      <main>
+         <h1> Progetto Codifica di Testi </h1>
+         <p>
+            Edizione digitale de<strong> La Rassegna Settimanale</strong>.
+            <br>
+            Progetto di esame per il corso di Codifica di Testi tenuto dal <strong>Professore Angelo Mario Del Grosso</strong>.
+            <br>
+            A cura di <strong>Emanuele Biasci</strong>.
+            <br></p>
+         <p>
+            In questo progetto sono stati codificati 2 articoli, 2 bibliografie e 2 notizie.
+            Tutto il materiale è stato reperito dal sito de La Rassegna Settimanale.
+            <br>
+            Di seguito la lista del materiale scelto come oggetto di codifica:
+            <br><br>
+            Articoli (2):
+            <br>
+            -volume 3 fascicolo 64: “L'emigrazione e le classi dirigenti in Italia” pg 213-215
+            <br>
+            -volume 3 fascicolo 75: "Le classi povere e lo Stato italiano" pg 429-431
+            <br><br>
+            
+            Bibliografia (2):
+            <br>
+            -volume 3 fascicolo 77: Luigi Gualdo
+            <br>
+            -volume 3 fascicolo 77: Ferdinando Gregorovius
+            <br><br>
+            
+            Notizie (2):
+            <br>
+            -volume 3 fascicolo 70
+            <br></p>
+         <p>
+            Per quanto riguarda i fenomeni analizzati sono stati evidenziati nei testi:
+            <br><strong>organizzazioni, luoghi e persone</strong> nominate nel testo, ma anche <strong>eventi, ruoli, titoli di opere</strong> e altri fenomeni che arricchiscono il contenuto del testo.
+            <br></p>
+         <p>
+            Per ulteriori informazioni, in fondo alla pagina è possibile consultare un <strong>glossario</strong> dei termini evidenziati e delle categorie 
+            analizzate.
+            <br></p>
+         <p>
+            Sulla destra sono presenti due pulsanti che permettono di visualizzare:
+            <br><br>
+            -la versione diplomatica o la versione interpretativa
+            <br>
+            Inoltre cliccando su <strong>"filtri"</strong> è possibile scegliere quali filtri attivare/disattivare.
+            <br></p><br><div class="testo-completo">
+            <div class="page-container" id="page-1">
+               <div class="immagine-col">
+                  <div class="contenitore-mappa-interattiva" style="position: relative; display: inline-block; width: 100%;" data-xmlwidth="556.4" data-xmlheight="830.4"><img class="foto-interattiva" style="display: block; width: 100%; height: auto;" src="IMG/emigrazione1.png"><div class="zona-evidenziata" id="tit-emi" data-ulx="3" data-uly="108" data-lrx="268" data-lry="143"></div>
+                     <div class="zona-evidenziata" id="par1-emi" data-ulx="1" data-uly="144" data-lrx="270" data-lry="293"></div>
+                     <div class="zona-evidenziata" id="par2-emi" data-ulx="5" data-uly="296" data-lrx="274" data-lry="545"></div>
+                     <div class="zona-evidenziata" id="par3-emi" data-ulx="6" data-uly="548" data-lrx="273" data-lry="801"></div>
+                     <div class="zona-evidenziata" id="par4-emi" data-ulx="279" data-uly="114" data-lrx="549" data-lry="172"></div>
+                     <div class="zona-evidenziata" id="par5-emi" data-ulx="283" data-uly="174" data-lrx="551" data-lry="286"></div>
+                     <div class="zona-evidenziata" id="par6-emi" data-ulx="280" data-uly="287" data-lrx="548" data-lry="801"></div>
+                  </div>
+               </div>
+               <div class="testo-col"><span class="label-pagina">Pagina 1</span><h2 id="articolo_1" class="titolo-articolo" onmouseover="accendiZona('tit-emi')" onmouseout="spegniZona('tit-emi')">L'EMIGRAZIONE E LE CLASSI DIRIGENTI IN ITALIA</h2>
+                  <p id="d1e924" class="paragrafo" onmouseover="accendiZona('par1-emi')" onmouseout="spegniZona('par1-emi')">
+                     <br>Tutti ricordano quella scena di <span class="cont-pers" data-tooltip="William Shakespeare (1560 - 1616) | Professione: Drammaturgo e poeta">Shakespeare</span> in cui la
+                     <br>passione per la fuga della figlia e quella per il furto dei
+                     <br>ducati si urtano, si mescolano, si accavallano, ribollono in-<br>sieme nell'animo di <span class="cont-pers" data-tooltip="Shyloc  ( - ) | Professione: Personaggio immaginario">Shylock</span> per erompere in un monologo
+                     <br>così crudelmente comico nel suo disordine. Vi è tanto vi-<br>gorosa l'impronta della natura, che ad ogni momento,
+                     <br>nella vita ordinaria e nella politica, un pensiero, un di-<br>scorso udito per caso, ne risveglia nella mente come una
+                     <br>pallida immagine, spogliata, è vero, della passione e del vi-<br>gore dell'originale, ma che, in quanto alla confusione ne
+                     <br>riproduce i caratteri con una fedeltà tale, che l'ammira-<br>zione per il genio poderoso, creatore di quel tipo, vince la
+                     <br>mente e s'impone ad essa.
+                     </p>
+                  <p id="d1e960" class="paragrafo" onmouseover="accendiZona('par2-emi')" onmouseout="spegniZona('par2-emi')">
+                     <br>Il discorso intorno all'emigrazione pronunziato dal-<br>l'<span class="cont-app">on. </span><span class="cont-pers" data-tooltip="Pasquale Antonibon (1827 - 1905) | Professione: Politico, imprenditore ceramico e sindaco di Nove">Antonibon</span> alla <span class="cont-org" data-tooltip="Camera dei Deputati (Sede: Roma) | Ramo elettivo del Parlamento del Regno d'Italia, con sede a Palazzo Montecitorio.">Camera</span>, nella seduta del 12 febbraio
+                     <br>scorso, lascia la mente un poco incerta intorno al sentimento
+                     <br>e al concetto che l'hanno dettato. L'<span class="cont-app">on. </span><span class="cont-pers" data-tooltip="Pasquale Antonibon (1827 - 1905) | Professione: Politico, imprenditore ceramico e sindaco di Nove">Antonibon</span> deplora
+                     <br>il <q class="cont-citazione">morbo morale</q> dell'emigrazione, ma non risulta chiaro
+                     <br>dal suo discorso quali siano gli elementi che in essa de-<br>terminano il carattere morboso. Egli insieme con l'associa-<br>zione agraria di <span class="cont-luoghi" data-tooltip="Udine ( - Italia) | Capoluogo del Friuli, annesso al Regno d'Italia nel 1866; importante centro agricolo e strategico del Nord-Est.">Udine</span>, da un lato, lamenta questa <q class="cont-citazione">di-<br>serzione</q>per la quale i contadini <q class="cont-citazione">abbandonano le cam-<br>pagne improvvisamente; il paese perde braccia e capitali
+                        <br>fruttiferi, si rompono i patti colonici; si stralciano i debiti
+                        <br>coi proprietari, e peggio ancora, la svogliatezza nel lavoro
+                        <br>e la insubordinazione si manifestano in tutti i paesi dove si
+                        <br>è infiltrata questa febbre.</q> Dall'altro lato egli si duole nel
+                     <br>vedere che i contadini <q class="cont-citazione"> emigrano e non conoscono in che
+                        <br>condizione si troveranno, poichè credono alle promesse
+                        <br>degli agenti di emigrazione e chiudono l'occhio ad ogni 
+                        <br>osservazione di chi li invita sulla via di riflettere e di sa-<br>pere quel che fanno</q> : lamenta a ragione la disonestà degli
+                     <br>agenti di emigrazione e cita documenti che provano la do-<br>lorosa condizione, in cui si trovano pur troppo moltissimi
+                     <br>nostri emigranti nel <span class="cont-luoghi" data-tooltip="Brasile (America del Sud - Brasile) | Impero del Brasile (fino al 1889), spesso citato nella Rassegna per questioni legate all'emigrazione italiana e al commercio di materie prime.">Brasile</span>.
+                     </p>
+                  <p id="d1e1042" class="paragrafo" onmouseover="accendiZona('par3-emi')" onmouseout="spegniZona('par3-emi')">
+                     <br>Questi due ordini d’inconvenienti sono d’indole ben di-<br>versa fra loro : gli uni toccano gli interessi dei proprietari
+                     <br>e dei capitalisti; gli altri, quelli dei contadini. In mate-<br>ria di emigrazione questi interessi sono spesso <span class="sic-on" style="display:inline">contradittorii</span><span class="corr-off" style="display:none">contraddittori</span>, e ci sembra che l'oratore abbia confuso un poco troppo
+                     <br>gli uni e gli altri nella sua comune premura: 
+                     <br><i lang="fr" class="cont-citazione">My daughter! 0 my ducats! 0 my daughter,</i>
+                     <br><q class="cont-citazione">Mia figlia ! 0 i miei ducati ! 0 mia figlia !</q> Cos'è che fa pian-<br>gere l'<span class="cont-app">on.  </span><span class="cont-pers" data-tooltip="Pasquale Antonibon (1827 - 1905) | Professione: Politico, imprenditore ceramico e sindaco di Nove">Antonibon</span> e l'<span class="cont-org" data-tooltip="Associazione Agraria di Udine (Sede: ) | Ente fondato per il miglioramento delle tecniche di coltivazione e la tutela dei proprietari terrieri.">associazione agraria di Udine</span>? le
+                     <br>sventure dei proprietari, o quelle degli emigranti? la cre-<br>scente insubordinazione dei contadini, o le loro sofferenze in
+                     <br>fondo al <span class="cont-luoghi" data-tooltip="Brasile (America del Sud - Brasile) | Impero del Brasile (fino al 1889), spesso citato nella Rassegna per questioni legate all'emigrazione italiana e al commercio di materie prime.">Brasile</span>? La domanda non è oziosa, perchè, a seconda
+                     <br>del danno lamentato, deve mutare la scelta del rimedio. Se si
+                     <br>tratta dell'interesse dei proprietari, l'emigrazione dovrà
+                     <br>impedirsi; se di quello dei contadini, dovrà essere diretta
+                     <br>ed aiutata. Ed è tanto più necessario per l'<span class="cont-app">on. </span><span class="cont-pers" data-tooltip="Pasquale Antonibon (1827 - 1905) | Professione: Politico, imprenditore ceramico e sindaco di Nove">Antonibon</span> il chiarire il suo concetto che, secondo quello che avrà 
+                     <br>scelto, egli dovrà pure scegliere fra i due ordini di rimedi
+                     <br>da lui proposti un poco confusamente senza avvertire alla
+                     <br>differenza, anzi al contrasto che li divide, cioè fra il provve-<br>dere alla emigrazione<q class="cont-citazione">in modo che non sia lesa meno-<br>mamente la libertà dei nostri cittadini, ma che una larga</q>
+                     </p>
+                  <p id="d1e1119" class="paragrafo" onmouseover="accendiZona('par4-emi')" onmouseout="spegniZona('par4-emi')">
+                     <br><q class="cont-citazione">protezione siavi per essi qui e nei luoghi stranieri dove
+                        <br>vanno a formare il nuovo e malaugurato nido</q>; il<q class="cont-citazione">deci-<br>dere la grave questione senza ledere la libertà individua-<br>le</q>, oppure il<q class="cont-citazione">regolare la libertà individuale di emigrare
+                        <br>in altro Stato</q>.
+                     </p>
+                  <p id="d1e1139" class="paragrafo" onmouseover="accendiZona('par5-emi')" onmouseout="spegniZona('par5-emi')">
+                     <br>E il concetto prescelto dall'oratore aiuterà ad interpre-<br>tare che cosa intenda per <q class="cont-citazione"><i>sorvegliare</i> chi forzatamente è
+                        <br>tratto in inganno da infami speculatori </q>senza <q class="cont-citazione">togliere
+                        <br>certo la libertà individuale, la libera emigrazione</q> e spie-<br>gherà in che cosa debba consistere, secondo l'oratore, il
+                     <br><q class="cont-citazione"><i>proteggere</i> l'inesperienza</q> degli emigranti <q class="cont-citazione">perchè non
+                        <br>possano cadere in balìa di tristi e crudeli speculatori</q>.
+                     <br>Finalmente ci aiuterà a conoscere quale dei due progetti
+                     <br>presentati al <span class="cont-org" data-tooltip="Parlamento del Regno (Sede: Roma) | Organo legislativo bicamerale composto dal Senato del Regno e dalla Camera dei Deputati.">Parlamento</span> preferisca l'oratore, quello degli
+                     <br><span class="cont-app">on. </span><span class="cont-pers" data-tooltip="Marco Minghetti (1818 - 1886) | Professione: Statista, Presidente del Consiglio, esponente Destra Storica">Minghetti</span> e <span class="cont-pers" data-tooltip="Luigi Luzzatti (1841 - 1927) | Professione: Economista, fondatore di banche popolari, Presidente del Consiglio">Luzzatti</span> o quello dell'<span class="cont-app">on. </span><span class="cont-pers" data-tooltip="Achille Del Giudice (1819 - 1907) | Professione: Politico, possidente, Senatore del Regno d'Italia">Del Giudice</span>.
+                     </p>
+                  <p id="d1e1193" class="paragrafo" onmouseover="accendiZona('par6-emi')" onmouseout="spegniZona('par6-emi')">
+                     <br>Non ci saremmo fermati così a lungo sopra questo di-<br>scorso, e lo avremmo lasciato dormire nell'<span class="sic-on" style="display:inline">obblio </span><span class="corr-off" style="display:none">oblio </span>insieme
+                     <br><span class="sic-on" style="display:inline">colle</span><span class="corr-off" style="display:none">con le</span> tante altre osservazioni e raccomandazioni con cui la
+                     <br><span class="cont-org" data-tooltip="Camera dei Deputati (Sede: Roma) | Ramo elettivo del Parlamento del Regno d'Italia, con sede a Palazzo Montecitorio.">Camera</span> inganna gli ozi della discussione dei bilanci, se la
+                     <br>profonda confusione d'idee che vi regna non fosse l'imma-<br>gine fedele dello stato della mente di una grandissima
+                     <br>maggioranza delle nostre classi colte ed abbienti intorno
+                     <br>all'emigrazione; e se i concetti espressivi non fossero quelli
+                     <br>più comunemente correnti non solo nella gran massa della
+                     <br>nostra borghesia, ma anche fra la maggioranza delle per-<br>sone che appartengono al mondo politico. Ad ogni momento
+                     <br>si sentono discorsi come questo : <q class="cont-citazione">La emigrazione nei
+                        <br>nostri paesi era ignorata o era una emigrazione tempo-<br>ranea. I nostri robusti operai si limitavano a emigrare per
+                        <br>pochi mesi dell'anno nele vicine terre, mentre ora la emi-<br>grazione della proporzione di 200 sale alla proporzione in-<br>gente di 2000. L'anno scorso, nella sola provincia di <span class="cont-luoghi" data-tooltip="Vicenza ( - Italia) | Città del Veneto, spesso citata per le sue istituzioni culturali e la storia locale legata al territorio veneto.">Vicenza</span>,
+                        <br>abbiamo avuto la totalità di 4111 emigranti verso l'<span class="cont-luoghi" data-tooltip="America (America - ) | ">America</span>.
+                        <br>Questa, come ben vede l'<span class="cont-app">onorevole Ministro</span>, non è l'emi-<br>grazione spontanea, non è quello slancio industriale che
+                        <br>spinge le nostre genti in vergini terre a più effica-<br>ce impiego del loro lavoro e del loro capitale.</q> Non
+                     <br>emerge ben chiaro il criterio in virtù del quale l'ora-<br>tore giunge alla conclusione che questa <i>non è emigrazione
+                        <br>spontanea, non è quello slancio</i>, ecc. Forse è il numero degli
+                     <br>emigranti? non riesciamoa rendercene conto. Forse l'in-<br>tervento degli agenti di emigrazione e dei loro inganni? ce
+                     <br>lo fa credere il vedere l'<span class="cont-app">on. </span><span class="cont-pers" data-tooltip="Pasquale Antonibon (1827 - 1905) | Professione: Politico, imprenditore ceramico e sindaco di Nove">Antonibon</span> parlare di chi <i>forzata-<br>mente è tratto in inganno</i>, ecc., e soprattutto l'essere comu-<br>nemente addotta questa differenza fra emigrazione spon-<br>tanea e non spontanea perchè provocata da agenti. Non
+                     <br>essendo questo argomento di competenza degli avvocati, 
+                     <br>risparmieremo a noi e ai lettori il discutere la misura
+                     <br>dell'irresistibilità che può avere sull'animo umano il con-<br>siglio o la promessa di un agente d'emigrazione, e ci limi-<br>teremo a constatare un fatto che la maggioranza dei nostri 
+                     <br>lettori avrà poyuyo riscontrare : Il contadino italiano, per re-<br>gola generale, quando sta tollerabilmente bene a casa sua,
+                     <br>non lascia il certo per l'incerto, e ci rimane; informino i 
+                     <br>mezzadri toscani. L'<span class="cont-app">on. </span><span class="cont-pers" data-tooltip="Pasquale Antonibon (1827 - 1905) | Professione: Politico, imprenditore ceramico e sindaco di Nove">Antonibon</span> asserisce che dalla pro-<br>vincia di<span class="cont-luoghi" data-tooltip="Udine ( - Italia) | Capoluogo del Friuli, annesso al Regno d'Italia nel 1866; importante centro agricolo e strategico del Nord-Est.">Udine</span>partono<q class="cont-citazione">i più agiati</q> Non è punto im-<br>possibile che parta qualche contadino d'indole eccezional-<br>mente intraprendente; ma che l'agiatezza sia generale fra
+                     <br>quegli emigranti si concilia male col fatto lamentato poco
+                     <br>dopo dall'oratore, ch'essi<q class="cont-citazione">stralciano i debiti coi proprietari.</q>
+                     </p>
+               </div>
+            </div>
+            <div class="page-container" id="page-2">
+               <div class="immagine-col">
+                  <div class="contenitore-mappa-interattiva" style="position: relative; display: inline-block; width: 100%;" data-xmlwidth="567.4" data-xmlheight="805.4"><img class="foto-interattiva" style="display: block; width: 100%; height: auto;" src="IMG/emigrazione2.png"><div class="zona-evidenziata" id="par1-emi2" data-ulx="23" data-uly="24" data-lrx="292" data-lry="371"></div>
+                     <div class="zona-evidenziata" id="par2-emi2" data-ulx="18" data-uly="372" data-lrx="288" data-lry="743"></div>
+                     <div class="zona-evidenziata" id="par3-emi2" data-ulx="299" data-uly="25" data-lrx="566" data-lry="84"></div>
+                     <div class="zona-evidenziata" id="par4-emi2" data-ulx="297" data-uly="85" data-lrx="566" data-lry="230"></div>
+                     <div class="zona-evidenziata" id="par5-emi2" data-ulx="297" data-uly="232" data-lrx="565" data-lry="348"></div>
+                     <div class="zona-evidenziata" id="par6-emi2" data-ulx="295" data-uly="352" data-lrx="565" data-lry="657"></div>
+                     <div class="zona-evidenziata" id="par7-emi2" data-ulx="293" data-uly="660" data-lrx="565" data-lry="775"></div>
+                     <div class="zona-evidenziata" id="nota1-emi" data-ulx="10" data-uly="748" data-lrx="287" data-lry="796"></div>
+                     <div class="zona-evidenziata" id="nota2-emi" data-ulx="299" data-uly="782" data-lrx="459" data-lry="797"></div>
+                  </div>
+               </div>
+               <div class="testo-col"><span class="label-pagina">Pagina 2</span><p id="d1e1346" class="paragrafo" onmouseover="accendiZona('par1-emi2')" onmouseout="spegniZona('par1-emi2')">
+                     <br>In mezzo all'ignoranza e alla confusione delle idee, è natu-<br>rale che finiscano per prevalere nelle menti quei concetti e
+                     <br>quei sentimenti che hanno la loro ragione in qualche inte-<br>resse esistente e organizzato : nel nostro caso l'indirizzo
+                     <br>delle menti è stato determinato dall'interesse dei proprietari 
+                     <br>che coll'emigrazione vedono crescere i salari e in generale le
+                     <br>pretese e <q class="cont-citazione">l'insubordinazione</q> dei contadini. Così è pre-<br>valso presso di noi quel sentimento ostile all'emigrazione
+                     <br>che domina nel discorso ora citato, e nel contegno della
+                     <br>cosiddetta opinione pubblica e del governo. Si attribui-<br>sce un carattere quasi disonorante a qualunque atto in-<br>teso a favorire l'emigrazione. Gli agenti di emigrazione
+                     <br>sono disprezzati e mal visti, non in quanto disonesti, ma
+                     <br>in quanto agenti di emigrazione; finalmente non si ve-<br>dono in essa che i rischi e i mali degli inganni degli
+                     <br>agenti e della mala riuscita, pur ttroppo frequente per ciò
+                     <br>che riguarda l'<span class="cont-luoghi" data-tooltip="Italia (Europa - Italia) | Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.">Italia</span>. Dei vantaggi grandissimi che altri
+                     <br>paesi hanno tratto da una vasta emigrazione<a href="#parnota1-emi" class="asterisco">*</a> non si par-<br>la. S'ignorano soprattutto i mezzi già sperimentati da
+                     <br>lunghi anni e sopra una larga scala, specialmente dagli Inglesi e Tedeschi, per procurare la buona riuscita agli
+                     <br>emigranti, o se si conoscono, si lasciano stare dove sono. A
+                     <br>preoccuparsene si correrebbe rischio di essere confusi dalle
+                     <br>persone a modo <span class="sic-on" style="display:inline">cogli</span><span class="corr-off" style="display:none">con gli</span> agenti di emigrazione ! I contadini mal
+                     <br>nutriti, male alloggiati, carichi di debiti inesauribili, si tro-<br>vano fra gli allettamenti o le promesse, spesso fallaci ma
+                     <br>potenti sulla mente di chi soffrre, degli agenti di emigrazio-<br>ne, e il compianto pieno di tenerezza della classe abbiente
+                     <br>sui pericoli del lungo viaggio e delle terre lontane e ignote.
+                     <br>E' facile intendere dietro a chi vadano. 
+                     </p>
+                  <p id="d1e1429" class="paragrafo" onmouseover="accendiZona('par2-emi2')" onmouseout="spegniZona('par2-emi2')">
+                     <br>Il <span class="cont-org" data-tooltip="Governo del Regno d'Italia (Sede: ) | Organo detentore del potere esecutivo, composto dal Presidente del Consiglio e dai Ministri.">Governo </span>rappresenta quella classe stessa e ne partecipa
+                     <br>i sentimenti. Del resto sarebbe costretto a fare come se li par-<br>tecipasse, quand'anche vi fosse avverso, perchè coll'attuale no-<br>stra legislazione, di fronte alla inazione malevola delle classi
+                     <br>dirigenti, si trova <span class="sic-on" style="display:inline">colle</span><span class="corr-off" style="display:none">con le</span>mani legate contro una condizione di
+                     <br>cose che s'impone ad esso. Con una emigrazione non di-<br>retta, abbandonata assolutamente a sè stessa, gli uffici go-<br>vernativi vedono innanzi a sè, non un grande interesse na-<br>zionaleda promuovere e da aiutare, ma una questione di
+                     <br>affari correnti amministrativi e di seccature di ufficio : ve-<br>dono degli italiani all'estero senza occupazione e senza
+                     <br>mezzi di sussistenza, da rimpatriare a spese dello <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato</span>. Po-<br>sta la questione in questo modo, agiscono conformemente al-<br>l'indole e al fine loro in un paese bene ordinato, chiedendo
+                     <br>allo <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato </span>di togliere, per quanto possibile, una cagione
+                     <br>d'imbarazzo, di irregolarità amministrativa e di spese.
+                     <br>E lo fanno con tanto più zelo e vigore che il <span class="cont-org" data-tooltip="Ministero degli Affari Esteri e della Cooperazione Internazionale (Sede: ) | ">ministero-<br>degli esteri</span>, principalmente implicato in questa faccen-<br>da, ha per lontana tradizione del suo istituto lo sbri-<br>gare gli affari correnti, e l'acquetare piuttosto che sod-<br>disfare gl'interessi e i diritti dei sudditi italiani all'estero,
+                     <br>col minimo numero possibile di brighe e d'imbarazzi per se.
+                     <br>Così da un lato l'indirizzo delle classi abbienti determina
+                     <br>il bisogno e i reclami degli uffici del governo; questi spingono
+                     <br>vieppiù quelle sulla loro via, e finalmente unu tale avvicen-<br>darsi di azioni e di reazioni, si risolve in torrenti di lacri-<br>me e di <span class="sic-on" style="display:inline">rettorica</span><span class="corr-off" style="display:none">retorica</span> versati sulle miserie dei nostri conna-<br>zionali emigrati, e si conchiude col sentimento che l'unico
+                     <br>mezzo di salvarli da tante miserie e dagli inganni delle
+                     <br>agenzie di emigrazione è d'impedir loro di partire e di 
+                     <br>nerli a lavorare a casa. E poichè oramai l'impedire aperta-<br>mente la partenza solleverebbe troppo scandalo, si cercano
+                     </p>
+                  <div id="parnota1-emi" class="nota-testo" onmouseover="accendiZona('nota1-emi')" onmouseout="spegniZona('nota1-emi')"><span class="esponente-nota">Note: </span>* La Gran Brettagna dal 1815 al 1875 ha mandato fuori d’Europa 8,286,720 emigranti
+                     di cui 5,391,542 agli Stati Uniti. Gli altri nelle variò col onio inglesi. (The Colonisation
+                     Circular issued Ity her Majesty's Colonial land and emigration commissioners, 1877,
+                     p. 8).</div>
+                  <p id="d1e1538" class="paragrafo" onmouseover="accendiZona('par3-emi2')" onmouseout="spegniZona('par3-emi2')">
+                     <br>e si propongono tutti i mezzi indiretti di renderla difficile,
+                     <br>e soprattutto si minaccia della disapprovazione e del disprezzo 
+                     <br>di tutta la gente dabbene chi voglia sostituire l'opera be-<br>nefica di persone disinteressate agli inganni degli agenti
+                     <br>nell'aiutare l'emigrazione dirigendola.
+                     </p>
+                  <p id="d1e1550" class="paragrafo" onmouseover="accendiZona('par4-emi2')" onmouseout="spegniZona('par4-emi2')">
+                     <br>Intanto, nelle annate scarse, i contadini vengono a re-<br>clamare lavoro dai municipi, il governo incoraggia questi a
+                     <br>concederlo, e governo e proprietari non si avvedono che in
+                     <br>questo modo si mettono sulla china che conduce al socia-<br>lismopiù pericoloso, preparano per l'avvenire pericoli
+                     <br>sempre maggiori per la quiete pubblica e un disordine eco-<br>nomico senza limite, <span class="sic-on" style="display:inline">coll</span><span class="corr-off" style="display:none">con l'</span>'accrescersi indefinito del consumo
+                     <br>improduttivo di capitali per cagione d'ordine pubblico. In-<br>tanto la pellagra si estende, la nostra razza si deteriora : 
+                     <br>intanto i semi d'idee sovversive vengono portati dall'estero
+                     <br>in <span class="cont-luoghi" data-tooltip="Italia (Europa - Italia) | Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.">Italia</span>, e trovano un terreno fecondo in mezzo al ribol-<br>lire di quelle popolazioni ignoranti, sofferenti e rinchiuse
+                     <br>entro i confini di una patria ingrata.
+                     </p>
+                  <p id="d1e1591" class="paragrafo" onmouseover="accendiZona('par5-emi2')" onmouseout="spegniZona('par5-emi2')">
+                     <br>L'emigrazione è uno dei pochi mezzi efficaci, se non
+                     <br>a togliere, almeno ad allontanare i pericoli sollevati dalla
+                     <br>questione delle nostre plebi agricole che ingigantisce di-<br>nanzi a noi e dinanzi alla quale chiudiamo gli occhi. La emi-<br>grazione migliora gradatamente le condizioni fatte ai lavora-<br>tori della terra per la diminuita concorrenza delle braccia, 
+                     <br>e, quando bene diretta, può inoltre procurare al paese nuovi
+                     <br>capitali, se gli emigrati ritornano; influenza e sbocchi com-<br>merciali all'estero, se si stabiliscono definitivamente nel luogo
+                     <br>di emigrazione.
+                     </p>
+                  <p id="d1e1614" class="paragrafo" onmouseover="accendiZona('par6-emi2')" onmouseout="spegniZona('par6-emi2')">
+                     <br>La parte spettante nell'emigrazione alla classe dirigente
+                     <br>sotto forma, sia di iniziativa privata, sia d'intervento dello <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato</span>, ci sembra chiara e determinata dalla natura delle
+                     <br>cose. La classe dirigente dovrebbe, a parer nostro, nella mi-<br>sura delle sue forze e comportabilmente coi mezzi di cui
+                     <br>dispone, promuovere l'emigrazione delle plebi procurando
+                     <br>e ponendo a loro disposizione tutte quelle informazioni che
+                     <br>possono facilitar loro la partenza ed aiutarle a scegliere il
+                     <br>luogo di emigrazione più adattato; procurar loro tutte
+                     <br>quelle garanzie e tutti quei vantaggi che possano giovare
+                     <br>alla riuscita della loro impresa, tutelare i loro interessi,
+                     <br>sorvegliare e al bisogno reclamare nei paesi di emigra-<br>zione l'esecuzione leale dei patti stabiliti, e nella misura
+                     <br>del possibile, aiutare gli emigranti che presentano garanzie
+                     <br>di lavoro e di ordine, con anticipazioni. Ad ottenere que-<br>st'ultimo scopo può cooperare potentemente l'intervento in-<br>teressato sia dei governi che desiderano ricevere emigranti sul
+                     <br>loro territorio, sia delle aziende che facciano della coloniz-<br>zazione o della emigrazione una vera e propria sorgente
+                     <br>di lucro. Siffatta industria nelle sue varie forme degenera facil-<br>mente, per la stessa indole sua, in speculazione disonesta; e
+                     <br>perciò deve essere strettamente sorvegliata e devono es-<br>serle chieste tutte le garanzie possibili; ma non è disone-<br>sta di per se : anzi, convenientemente sorvegliata e discipli-<br>nata, può far cooperare il potente istrumento dell'interesse
+                     <br>privato all'opera filantropica del promuovere e dirigere 
+                     <br>l'emigrazione.
+                     </p>
+                  <p id="d1e1679" class="paragrafo" onmouseover="accendiZona('par7-emi2')" onmouseout="spegniZona('par7-emi2')">
+                     <br>Riguardo alla parte che secondo noi dovrebbe spettare
+                     <br>allo <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato</span> in questa opera, non possiamo che rimandare il
+                     <br>lettore al progetto di legge presentato alla <span class="cont-org" data-tooltip="Camera dei Deputati (Sede: Roma) | Ramo elettivo del Parlamento del Regno d'Italia, con sede a Palazzo Montecitorio.">Camera</span> dagli
+                     <br><span class="cont-app">on. </span><span class="cont-pers" data-tooltip="Marco Minghetti (1818 - 1886) | Professione: Statista, Presidente del Consiglio, esponente Destra Storica">Minghetti</span> e <span class="cont-pers" data-tooltip="Luigi Luzzatti (1841 - 1927) | Professione: Economista, fondatore di banche popolari, Presidente del Consiglio">Luzzatti</span>, il 6 giugno 1878, ma non ancora di-<br>scusso; e il cui testo è stato riprodotto in queste colon-<br>ne.<a href="#parnota2-emi" class="asterisco">*</a> Su tale proposito vorremmo fare un'osservazione. Ve-<br>diamo troppo spesso confuso questo progetto con quello
+                     <br>presentato dall'<span class="cont-app">on.</span><span class="cont-pers" data-tooltip="Achille Del Giudice (1819 - 1907) | Professione: Politico, possidente, Senatore del Regno d'Italia">Del Giudice</span> il 22 del medesimo mese, il
+                     <br>quale è informato al concetto esclusivamente negativo d'im-<br>pedire le frodi e gli abusi degli agenti di emigrazione, giac-<br>
+                     </p>
+                  <div id="parnota2-emi" class="nota-testo" onmouseover="accendiZona('nota2-emi')" onmouseout="spegniZona('nota2-emi')"><span class="esponente-nota">Note: </span>* V. Rassegna, Vol. I, n.23, pag. 444.</div>
+               </div>
+            </div>
+            <div class="page-container" id="page-3">
+               <div class="immagine-col">
+                  <div class="contenitore-mappa-interattiva" style="position: relative; display: inline-block; width: 100%;" data-xmlwidth="559.4" data-xmlheight="802.4"><img class="foto-interattiva" style="display: block; width: 100%; height: auto;" src="IMG/emigrazione3.png"><div class="zona-evidenziata" id="par1-emi3" data-ulx="7" data-uly="29" data-lrx="280" data-lry="256"></div>
+                     <div class="zona-evidenziata" id="par2-emi3" data-ulx="8" data-uly="261" data-lrx="283" data-lry="406"></div>
+                     <div class="zona-evidenziata" id="par3-emi3" data-ulx="9" data-uly="410" data-lrx="285" data-lry="672"></div>
+                     <div class="zona-evidenziata" id="par4-emi3" data-ulx="287" data-uly="29" data-lrx="557" data-lry="247"></div>
+                     <div class="zona-evidenziata" id="par5-emi3" data-ulx="288" data-uly="248" data-lrx="558" data-lry="523"></div>
+                     <div class="zona-evidenziata" id="note-emi3" data-ulx="6" data-uly="677" data-lrx="287" data-lry="800"></div>
+                  </div>
+               </div>
+               <div class="testo-col"><span class="label-pagina">Pagina 3</span><p id="d1e1741" class="paragrafo" onmouseover="accendiZona('par1-emi3')" onmouseout="spegniZona('par1-emi3')">
+                     <br>chè l'articolo riguardante le informazioni e istruzioni da
+                     <br>darsi al governo agli agenti di emigrazione, ci sembra una
+                     <br>concessione fatta per cortesia ai sostenitori di una opinione
+                     <br>diversa, piuttosto che un articolo inteso ad essere applicato
+                     <br>seriamente. <a href="#parnote-emi3" class="asterisco">*</a> Non abbiamo ormai bisogno di dire perchè
+                     <br>non partecipiamo a tale concetto. Aggiungeremo solamente
+                     <br>che un progetto di legge ristretto in siffatti limiti ha di ne-<br>cessità una efficacia molto limitata. Da un lato, se lo <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato </span>non 
+                     <br>crea organi speciali destinati ad occuparsi di emigrazione, la
+                     <br>sorveglianza degli agenti diventa pressochè illusoria; dall'al-<br>tro, se di fronte alle informazioni spesso false degli agenti
+                     <br>inefficacemente sorvegliati e repressi non si pone un servizio
+                     <br>attivo di informazioni esatte e disinteressate, i consigli 
+                     <br>generici di non lasciarsi ingannare, distoglieranno ben di
+                     <br>rado dall’impresa il contadino ormai deciso ad emigrare, e
+                     <br>l’emigrazione continuerà a prendere quelle vie che sole le
+                     <br>sono aperte, cioè le vie suggerite dagli agenti di emigra-<br>zione. Del resto la <span class="cont-org"><i>Rassegna</i></span> avrà probabilmente occasione
+                     <br>di tornare sull'argomento dei progetti di legge intorno alla
+                     <br>emigrazione. 
+                     </p>
+                  <p id="d1e1799" class="paragrafo" onmouseover="accendiZona('par2-emi3')" onmouseout="spegniZona('par2-emi3')">
+                     <br>Rimane finalmente l'iniziativa privata e filantropica,
+                     <br>quella che dovrebbe fecondare tutto il sistema, eccitare e
+                     <br>completare l’azione dello <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato</span>, raccogliendo informazioni
+                     <br>dove lo <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato</span> non giunge coi suoi organi, promuovendone
+                     <br>l'azione sia diplomatica, sia giudiziaria, sia legislativa, col-<br>l' avvertirlo delle violazioni della legislazione vigente, dei 
+                     <br>suoi difetti e delle sue lacune : promuovendo la forma-<br>zione di comitati di ricevimento degli emigrati con la mis-<br>sione di consigliarli, di dirigerli, di sottrarli alle frodi, di
+                     <br>sorvegliarli e provvedere nella misura del possibile al loro
+                     <br>collocamento nei paesi d’arrivo; insomma ad accompagnare
+                     <br>con ogni premura l’emigrante fino al suo stabilimento sicuro
+                     <br>e definitivo.
+                     </p>
+                  <p id="d1e1838" class="paragrafo" onmouseover="accendiZona('par3-emi3')" onmouseout="spegniZona('par3-emi3')">
+                     <br>Niuno dei nostri lettori ignora che circa tre anni addietro
+                     <br>è stata creata in <span class="cont-luoghi" data-tooltip="Italia (Europa - Italia) | Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.">Italia</span> una società di patronato per gli emi-<br>granti. Gli scopi principali da essa presi di mira fino adesso
+                     <br>sono stati d'indole piuttosto negativa. Vietandosi ogni 
+                     <br>atto che potesse sembrare un incoraggiamento o un aiuto
+                     <br>all'emigrazione, essa ha atteso principalmente ad avvisare
+                     <br>gli emigranti degli inganni cui andavano incontro, a far
+                     <br>conoscere le frodi e gli abusi degli agenti di emigra-<br>zione, e a provocare contro alcuni di questi la debole ed
+                     <br>insufficiente repressione di cui è capace la nostra attuale
+                     <br>legislazione. Finalmente ha atteso alla compilazione di un
+                     <br>progetto di legge sull'emigrazione, consentaneo al suo indi-<br>rizzo, molto analogo a quello dell'<span class="cont-app">on. </span><span class="cont-pers" data-tooltip="Achille Del Giudice (1819 - 1907) | Professione: Politico, possidente, Senatore del Regno d'Italia">Del Giudice</span> ed al
+                     <br>quale avremmo ad opporre le obiezioni medesime. Sarebbe
+                     <br>altamente da desiderarsi che questa società, superate oramai
+                     <br>le prime prove e fatti i primi passi, si decidesse ad entrare in 
+                     <br>un indirizzo più positivo; ad assumere insomma, in quanto
+                     <br>riguarda l'emigrazione, l'esecuzione degli obblighi e dei do-<br>veri della classe abbiente di fronte alle classi povere, e dichia-<br>rasse addirittura essere suo compito non solo dare consigli 
+                     <br>timidi e inefficaci ma proteggere e aiutare gli emigranti. 
+                     <br>Certo <span class="sic-on" style="display:inline">colle</span><span class="corr-off" style="display:none">con le</span> deboli forze di cui dispone, per adesso, potrebbe
+                     <br>fare ben poco nei primi tempi : ma assumendo una posizione
+                     </p>
+                  <div id="parnote-emi3" class="nota-testo" onmouseover="accendiZona('note-emi3')" onmouseout="spegniZona('note-emi3')"><span class="esponente-nota">Note: </span>
+                     * Progetto Del Giudice, art. 5 : « Il Governo ha facoltà, quando sia richiesto dalle
+                     circostanze, di diramare agli agenti di emigrazione le opportune istruzioni intorno
+                     ai luoghi verso cui possono essere diretti gli emigranti.
+                     » Se in onta delle speciali istruzioni ricevute, gli agenti di emigrazione ingannano
+                     l’altrui buona fede con artifici, facendo nascere speranze infondate od esagerate,
+                     saranno applicate le pene sancite dal Codice penale oltre alla decadenza della lici»iza
+                     ed alla perdita della cauzione.
+                     » Il Pubblico Ministero procederà di ufficio sui rapporti dell’ autorità di pubblica
+                     sicurezza o sulla denunzia, dell’emigrante, 
+                     </div>
+                  <p id="d1e1915" class="paragrafo" onmouseover="accendiZona('par4-emi3')" onmouseout="spegniZona('par4-emi3')">
+                     <br>decisa, col procurarsi avversari e nemici, acquisterebbe amici,
+                     <br>alleati, forze morali e pecuniarie, e guarirebbe dall'anemia
+                     <br>che la affligge fin dalla nascita. Dello splendido e glorioso
+                     <br>campo di azione, cui accennammo sopra, potrebbe appena,
+                     <br>nei primi tempi toccare le estreme frontiere, ma la via che
+                     <br>avrebbe aperta innanzi a sè sarebbe dritta, ben tracciata, e
+                     <br>andrebbe lontano. Ci sembra che uno fra i primi scopi che do-<br>vrebbe adesso dare alla sua attività sarebbe di procurarsi di-<br>rettamente, per mezzo di persone mandate occorrendo appo-<br>sta, informazioni precise su quei paesi dove già per ciò che si
+                     <br>conosce, <span class="sic-on" style="display:inline">v'ha</span><span class="corr-off" style="display:none">vi ha</span>luogo di credere che gli emigranti troveranno
+                     <br>patti vantaggiosi e fedelmente eseguiti, e dare alle notizie così
+                     <br>acquistate la massima diffusione possibile. Per quanto mo-<br>desti fossero in principio i risultati ottenuti riguardo alle
+                     <br>estensioni di paese su cui si potrebbero procurare infor-<br>mazioni, certo non sarebbero meno modesti dei risultati
+                     <br>ottenuti fin qui. Inoltre gioverebbe sperare che la pronta
+                     <br>accettazione del progetto <span class="cont-pers" data-tooltip="Marco Minghetti (1818 - 1886) | Professione: Statista, Presidente del Consiglio, esponente Destra Storica">Minghetti</span> e <span class="cont-pers" data-tooltip="Luigi Luzzatti (1841 - 1927) | Professione: Economista, fondatore di banche popolari, Presidente del Consiglio">Luzzatti</span> servisse a
+                     <br>rendere ancora più efficace l’opera di tale istituzione.
+                     </p>
+                  <p id="d1e1974" class="paragrafo" onmouseover="accendiZona('par5-emi3')" onmouseout="spegniZona('par5-emi3')">
+                     <br>Taluno obietterà che in tal modo l’associazione assume-<br>rebbe una grave responsabilità di fronte agli emigranti cui si
+                     <br>dessero consigli. Ma si crede forse possibile di assumere giusti-<br>ficatamente l’ambizioso titolo di patroni degli emigranti senza
+                     <br>incorrere in responsabilità, e in responsabilità gravissime ?
+                     <br>Qualunque azione umana implica responsabilità, e chi la teme
+                     <br>rimanga inerte, e soprattutto non si arroghi di aiutare,
+                     <br>consigliare e dirigere. Altri temerà forse il pregiudizio pre-<br>valente contro l’emigrazione, il pericolo di esser confusi
+                     <br><span class="sic-on" style="display:inline">cogli</span><span class="corr-off" style="display:none">con gli</span> agenti di emigrazione. Questi rispetti umani ci sem-<br>bra siano fuor di proporzione collo scopo che implica il ti-<br>tolo stesso della società. Si tratta di proteggere, di prov-<br>vedere alla sorte di migliaia di esseri umani che tentano
+                     <br>una nuova via nella vita in terre sconosciute ad essi; e si
+                     <br>parla del timore della maldicenza ? Quella gente di cui si-<br>assume il <i>patronato</i> non intenderebbe certo se sentisse i suoi
+                     <br>patroni addurre questi fra i motivi determinanti dei  loro
+                     <br>provvedimenti. Le necessità e le sofferenze delle nostre
+                     <br>masse, hanno un che di ineluttabile, di brutale che si con-<br>cilia poco con queste delicatezze e con questi riguardi. Con-<br>viene che se ne persuadano coloro che ambiscono la gloria
+                     <br>difficile e dura di guidare e di moderare le classi inferiori
+                     <br>nella lotta <span class="sic-on" style="display:inline">colla</span><span class="corr-off" style="display:none">con la</span>quale esse cercano il miglioramento della
+                     <br>loro sorte. 
+                     </p>
+               </div>
+            </div>
+            <div class="page-container" id="page-4">
+               <div class="immagine-col">
+                  <div class="contenitore-mappa-interattiva" style="position: relative; display: inline-block; width: 100%;" data-xmlwidth="569.4" data-xmlheight="809.4"><img class="foto-interattiva" style="display: block; width: 100%; height: auto;" src="IMG/classipovere1.png"><div class="zona-evidenziata" id="tit-classi" data-ulx="7" data-uly="96" data-lrx="275" data-lry="136"></div>
+                     <div class="zona-evidenziata" id="par1-classi" data-ulx="7" data-uly="137" data-lrx="279" data-lry="700"></div>
+                     <div class="zona-evidenziata" id="par2-classi" data-ulx="4" data-uly="702" data-lrx="275" data-lry="755"></div>
+                     <div class="zona-evidenziata" id="par3-classi" data-ulx="283" data-uly="103" data-lrx="556" data-lry="269"></div>
+                     <div class="zona-evidenziata" id="par4-classi" data-ulx="281" data-uly="271" data-lrx="559" data-lry="441"></div>
+                     <div class="zona-evidenziata" id="par5-classi" data-ulx="279" data-uly="444" data-lrx="551" data-lry="566"></div>
+                     <div class="zona-evidenziata" id="par6-classi" data-ulx="279" data-uly="566" data-lrx="550" data-lry="801"></div>
+                     <div class="zona-evidenziata" id="note-classi" data-ulx="7" data-uly="757" data-lrx="202" data-lry="794"></div>
+                  </div>
+               </div>
+               <div class="testo-col"><span class="label-pagina">Pagina 4</span><h2 id="articolo_2" class="titolo-articolo" onmouseover="accendiZona('tit-classi')" onmouseout="spegniZona('tit-classi')">LE CLASSI POVERE E LO STATO ITALIANO</h2>
+                  <p id="d1e2047" class="paragrafo" onmouseover="accendiZona('par1-classi')" onmouseout="spegniZona('par1-classi')">
+                     <br>Chi si faccia a percorrere le feconde campagne della
+                     <br>bassa valle del <span class="cont-luoghi" data-tooltip="Po ( - Italia) | Principale fiume italiano, citato spesso per le questioni legate alle bonifiche o alle piene nel XIX secolo.">Po</span>, trova una popolazione che davanti a sè
+                     <br>non ha altra prospettiva che quella di morire di pellagra a
+                     <br>casa o di andare a cercare ventura nelle terre lontane di
+                     <br>America <a href="#parnote-classi" class="asterisco">*</a>. Chi, visitando gli ameni <span class="cont-luoghi">colli Lombardi</span> e quelli
+                     <br>in specie ubertosissimi della <span class="cont-luoghi" data-tooltip="Brianza ( - Italia) | Area geografica della Lombardia a nord di Milano, nota per l'industria serica e le ville patrizie.">Brianza</span>, domandi notizie di
+                     <br>quella popolazione, apprende che nella sola <span class="cont-luoghi" data-tooltip="Lombardia ( - Italia) | Regione dell'Italia settentrionale, centro economico e industriale del Regno.">Lombardia</span> oltre
+                     <br>56,000 fanciulli <span class="orig-on" style="display:inline">al disotto</span><span class="corr-off" style="display:none">al di sotto</span>di 14 anni lavorano negli opifici
+                     <br>delle varie industrie tessili con orario uguale a quello de-<br>gli adulti <a href="#parnote-classi" class="asterisco">**</a>. Chi, sperando levarsi dalla vista spettacoli di
+                     <br>tanta mestizia si faccia a visitare la <span class="cont-luoghi" data-tooltip="Toscana ( - Italia) | Regione dell'Italia centrale; cuore pulsante della vita intellettuale liberale e sede originaria della Rassegna.">Toscana</span>, sente dirsi
+                     <br>che la classe dei mestizia, crescendo oltre misura di numero,
+                     <br>minaccia il sistema della mezzadria e prepara fatti mestis-<br>simi <a href="#parnote-classi" class="asterisco">***</a>. Chi cerchi un rifugio nel <span class="cont-luoghi" data-tooltip="Mezzogiorno ( - Italia) | Area geografica e storica dell'Italia meridionale, oggetto di intensi studi sociali ed economici da parte dei fondatori della Rassegna Settimanale.">Mezzogiorno</span> si trova di-<br>nanzi un nuovo spettacolo di stenti e di miseria. Ivi i contadini
+                     <br>vivono nella dipendenza assoluta del padrone : se ricevono
+                     <br>un salario, questo è appena <span class="sic-on" style="display:inline">sufficente</span><span class="corr-off" style="display:none">sufficiente</span> per non morire di
+                     <br>fame; se hanno in affitto i terreni, le migliorìe vanno a benefi-<br>cio del padrone; se sono addetti alla coltivazione di un fondo,
+                     <br>debbono al proprietario prestazioni fisse gravissime, che
+                     <br>ben di frequente si trasformano in debiti con un interesse
+                     <br>che talvolta oltrepassa il 25 per cento. Questi disgraziati
+                     <br>per l'usura diventano servi del proprietario; ed ogni sfor-<br>zo che facciano per migliorare di condizione riesce vano,
+                     <br>perchè il frutto del loro lavoro, sia in forza del contratto
+                     <br>agrario, sia in forza del debito, va sempre a benefizio del
+                     <br>padrone. Nè contro queste prepotenze hanno modo di difen-<br>dersi perchè la classe agiata è tutto; domina le <span class="cont-org">Opere 
+                        <br>Pie</span> e le converte a suo benefizio; comanda sui <span class="cont-org">Comuni</span> e
+                     <br>i tributi locali fa pesare più sui poveri che sui ricchi; pre-<br>vale nelle <span class="cont-org" data-tooltip="Deputazione Provinciale (Sede: ) | Organo esecutivo del consiglio provinciale nel Regno d'Italia, con competenze su strade, istruzione e assistenza.">Deputazioni Provinciali</span> e sanziona tutti gli abusi
+                     <br>degli enti tutelati; costituisce infine l'appoggio naturale dei
+                     <br><span class="cont-app">Prefetti</span>, dei <span class="cont-app">Pretori</span> che vogliono tranquillamente godersi il
+                     <br>loro ufficio. La società in quelle province sembra organiz-<br>zata a posta per sfruttare l'opera del povero a beneficio del
+                     <br>ricco. E il povero vi è ridotto veramente in <span class="sic-on" style="display:inline">istato</span><span class="corr-off" style="display:none">stato</span> di ab-<br>brutimento. Ogni anno, sul far dell'estate, la forte gioventù
+                     <br>abruzzese è obbligata a scendere dai suoi saluberrimi colli
+                     <br>alla campagna romana per guadagnarvi, col rischio della vita, 
+                     <br>un piccolo peculio; in molti paesi della <span class="cont-luoghi" data-tooltip="Basilicata ( - Italia) | Regione del Mezzogiorno, spesso citata per le inchieste sulle condizioni agricole e sociali.">Basilicata</span> e della 
+                     <br><span class="cont-luoghi" data-tooltip="Mezzogiorno ( - Italia) | Area geografica e storica dell'Italia meridionale, oggetto di intensi studi sociali ed economici da parte dei fondatori della Rassegna Settimanale.">Terra di Lavoro</span> gli stenti della vita spingono i genitori a
+                     <br>speculare sui figli e a coltivare quell'industria che bene a 
+                     <br>ragione fu definita la tratta dei piccoli bianchi; nelle zolfare
+                     <br>delle province di <span class="cont-luoghi" data-tooltip="Girgenti ( - Italia) | Nome storico di Agrigento; distretto minerario di primaria importanza per l'economia dell'epoca.">Girgenti</span> e di <span class="cont-luoghi" data-tooltip="Caltanissetta ( - Italia) | Provincia siciliana caratterizzata da un'economia basata sull'estrazione dello zolfo.">Caltanisetta</span> si fa scempio
+                     <br>quotidiano della vita umana obbligando i fanciulli in tene-<br>rissima età a lavori che appena possono essere sopportati
+                     <br>dagli adulti; dappertutto poi i rapporti fra la classe agiata
+                     <br>e la classe lavoratrice, sono i rapporti fra gli oppressori e 
+                     <br>gli oppressi. 
+                     </p>
+                  <p id="d1e2232" class="paragrafo" onmouseover="accendiZona('par2-classi')" onmouseout="spegniZona('par2-classi')">
+                     <br>Chi non abbia visitate quelle province non può farsi un'idea
+                     <br>dell'odio del <i>cafone</i> contro il <i>galantuomo</i>. Il contadino vede
+                     <br>nella persona agiata la cagione di tutte le sue sofferenze. Per
+                     <br>uno strano equivoco, il titolo di <span class="cont-app">Galantuomo</span> decretato dalla
+                     <br>nazione al <span class="cont-pers" data-tooltip="Vittorio Emanuele di Savoia (1820 - 1878) | Professione: ">primo re d'Italia</span> fu laggiù un motivo di sospetto, 
+                     </p>
+                  <div id="parnote-classi" class="nota-testo" onmouseover="accendiZona('note-classi')" onmouseout="spegniZona('note-classi')"><span class="esponente-nota">Note: </span>
+                     * Rassegna, Vol. I, n. 19, p. 346.
+                     ** Rassegna, Vol. III, n. 63, p. 198.
+                     *** Rassegna, Vol. II, n. 6, p. 89.
+                     </div>
+                  <p id="d1e2281" class="paragrafo" onmouseover="accendiZona('par3-classi')" onmouseout="spegniZona('par3-classi')">
+                     <br>di odio, di disprezzo verso chi ne era insignito. Il <i>cafone</i>
+                     <br>vedeva nel <span class="cont-pers" data-tooltip="Vittorio Emanuele di Savoia (1820 - 1878) | Professione: ">Re Galantuomo</span> il <span class="cont-app">Re</span> dei « galantuomini ». Il 
+                     <br>brigantaggio dal 1861 al 67 ebbe tutti i caratteri di una sol-<br>levazioni delle classi basse contro le classi alte. Reso impos-<br>sibile il brigantaggio dalla forza del governo, cominciò la
+                     <br>emigrazione. L'emigrazione, alla pari, del brigantaggio, è
+                     <br>per quella gente un modo di sottrarsi alla tirannia dei ric-<br>chi, e non meno del brigantaggio, sia per le ragioni che la
+                     <br>producono, sia per le condizioni che l'accompagnano, è una
+                     <br>vergogna d'Italia. Così anche nelle terre meridionali, in
+                     <br>mezzo a tanta feracità di suolo, gli stenti della miseria
+                     <br>giungono a tale, da spegnere nel cuore dei genitori l'affetto
+                     <br>per i figli, da mettere in guerra tutta una classe della società
+                     <br>contro un'altra classe. 
+                     </p>
+                  <p id="d1e2326" class="paragrafo" onmouseover="accendiZona('par4-classi')" onmouseout="spegniZona('par4-classi')">
+                     <br>Queste sono le condizioni delle classi lavoratrici in <span class="cont-luoghi" data-tooltip="Italia (Europa - Italia) | Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.">Italia</span>.
+                     <br>La necessità di migliorarle sembra evidente. Lo richiede
+                     <br>la giustizia sociale, la quale non consente che in mezzo a
+                     <br>tanti doni della natura, a tanto sorriso di cielo, la ricchezza
+                     <br>si divida così inegualmente per coloro che ugualmente,
+                     <br>hanno contribuito a produrla. Lo richiede l'interesse delle
+                     <br>classi agiate, perchè i proletari vanno sempre più acqui-<br>stando col sentimento delle loro sofferenze il sentimento
+                     <br>della loro forza, e potrebbero prendere aspra vendetta di
+                     <br>chi oggi sfrutta senza compenso le loro fatiche. Lo richiede
+                     <br>la politica dello <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato</span>, perchè la società civile è un organis-<br>mo, e quando in un organismo una parte soffre, tutte le
+                     <br>altre ne sentono detrimento. C'è in <span class="cont-luoghi" data-tooltip="Italia (Europa - Italia) | Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.">Italia</span> troppa gente che
+                     <br>sta male, perchè possano essere tranquilli quelli che stanno
+                     <br>bene e possa prosperare lo <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato</span>. 
+                     </p>
+                  <p id="d1e2376" class="paragrafo" onmouseover="accendiZona('par5-classi')" onmouseout="spegniZona('par5-classi')">
+                     <br>Eppure in diciannove anni di esistenza lo <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato italiano</span>
+                     <br>non ha ancora fatto nulla per migliorare le condizioni 
+                     <br>delle classi lavoratrici ! Egli, senza dubbio, ha fatto mostra
+                     <br>di molta attività; ha abolito la mano-morta, riordinato 
+                     <br>tutto il sistema ereditario, liberato la proprietà dai vincoli
+                     <br>che l'inceppavano, diffuso l'insegnamento scientifico, aperto
+                     <br>dappertutto strade, ferrovie, canali; ma con tutti questi
+                     <br>provvedimenti ha <span class="sic-on" style="display:inline">aumentata</span><span class="corr-off" style="display:none">aumentato</span> e meglio distribuita la ric-<br>chezza nella cerchia delle classi agiate; non ha giovato in 
+                     <br>nulla alle classi inferiori. Il bene di queste classi non ha 
+                     <br>mai fatto parte dei suoi obiettivi.
+                     </p>
+                  <p id="d1e2414" class="paragrafo" onmouseover="accendiZona('par6-classi')" onmouseout="spegniZona('par6-classi')">
+                     <br>Una bella occasione per giovare alle classi povere <span class="sic-on" style="display:inline">sarebbesi</span><span class="corr-off" style="display:none">sarebbe si</span>
+                     <br>offerta nell'abolizione della mano-morta. L'<span class="cont-luoghi" data-tooltip="Inghilterra (Europa - Regno Unito) | Spesso citata come modello di monarchia costituzionale e per le riforme agrarie e industriali.">Inghilterra</span> pro -<br>fittò nel 1869 della soppressione della <span class="cont-org" data-tooltip="Chiesa Cattolica Irlandese (Sede: ) | Istituzione religiosa e sociale in Irlanda, storicamente legata alle rivendicazioni nazionali e alla difesa dei diritti dei fittavoli.">chiesa officiale d'Ir-<br>landa</span> per formare con quei beni una nuova classe di
+                     <br>piccoli proprietari; e, autorizzando il <span class="cont-org">Tesoro</span> a rilasciare
+                     <br>ai fittaiuoli i tre quarti del prezzo dei fondi, (al 4% con
+                     <br>rimborso ratizzato in 64 anni) ottenne che molta parte delle
+                     <br>proprietà della <span class="cont-org" data-tooltip="Chiesa Cattolica Irlandese (Sede: ) | Istituzione religiosa e sociale in Irlanda, storicamente legata alle rivendicazioni nazionali e alla difesa dei diritti dei fittavoli.">Chiesa Irlandese</span> diventasse proprietà libera
+                     <br>degli antichi coltivatori. Sopra 5800 lotti di terreno già ven-<br>duti, 4000 sono stati dati ai contadini fittaiuoli che prima li
+                     <br>coltivavano senza nemmeno un contratto scritto di <span class="sic-on" style="display:inline">fitto</span><span class="corr-off" style="display:none">affitto</span>. Da
+                     <br>noi invece, nell'abolizione della mano-morta non si è voluto
+                     <br>vedere che una questione di finanza e di economia politica uf-<br>ficiale; e tutti quei beni hanno finito col cadere nelle mani
+                     <br>di chi era in condizione di pagarne il prezzo : i contadini sono
+                     <br>rimasti nella condizione di prima, e gli abbienti hanno <span class="sic-on" style="display:inline">profittato</span><span class="corr-off" style="display:none">approfittato</span> dell'occasione per fare dei buoni affari. L'agricoltura
+                     <br>ci ha rimesso quella ingente somma di capitali che invece
+                     <br>di darsi all'industria agricola si è andata a perdere nel ba-<br>ratro dei <i>deficit</i>annuali del bilancio dello <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato</span>. 
+                     </p>
+               </div>
+            </div>
+            <div class="page-container" id="page-5">
+               <div class="immagine-col">
+                  <div class="contenitore-mappa-interattiva" style="position: relative; display: inline-block; width: 100%;" data-xmlwidth="431.4" data-xmlheight="643.4"><img class="foto-interattiva" style="display: block; width: 100%; height: auto;" src="IMG/classipovere2.png"><div class="zona-evidenziata" id="par1-classi2" data-ulx="19" data-uly="36" data-lrx="231" data-lry="185"></div>
+                     <div class="zona-evidenziata" id="par2-classi2" data-ulx="14" data-uly="188" data-lrx="223" data-lry="377"></div>
+                     <div class="zona-evidenziata" id="par3-classi2" data-ulx="15" data-uly="380" data-lrx="224" data-lry="492"></div>
+                     <div class="zona-evidenziata" id="par4-classi2" data-ulx="15" data-uly="496" data-lrx="225" data-lry="607"></div>
+                     <div class="zona-evidenziata" id="nota1-classi2" data-ulx="16" data-uly="612" data-lrx="167" data-lry="624"></div>
+                     <div class="zona-evidenziata" id="par5-classi2" data-ulx="231" data-uly="36" data-lrx="428" data-lry="171"></div>
+                     <div class="zona-evidenziata" id="par6-classi2" data-ulx="234" data-uly="172" data-lrx="428" data-lry="266"></div>
+                     <div class="zona-evidenziata" id="par7-classi2" data-ulx="224" data-uly="265" data-lrx="429" data-lry="346"></div>
+                     <div class="zona-evidenziata" id="par8-classi2" data-ulx="229" data-uly="344" data-lrx="431" data-lry="543"></div>
+                     <div class="zona-evidenziata" id="par9-classi2" data-ulx="227" data-uly="542" data-lrx="431" data-lry="587"></div>
+                     <div class="zona-evidenziata" id="nota2-classi2" data-ulx="228" data-uly="593" data-lrx="376" data-lry="618"></div>
+                  </div>
+               </div>
+               <div class="testo-col"><span class="label-pagina">Pagina 5</span><p id="d1e2503" class="paragrafo" onmouseover="accendiZona('par1-classi2')" onmouseout="spegniZona('par1-classi2')">
+                     <br>Un'altra occasione per mostrare un pò d'interesse per
+                     <br>le classi povere sarebbe stata la legge sull'obbligo del servi-<br>zio militare; ma, mentre <span class="sic-on" style="display:inline">colla</span><span class="corr-off" style="display:none">con la</span> istituzione del volontariato
+                     <br>e con la concessione di fare il servizio dopo gli studi uni-<br>versitari si è provveduto agli interessi delle classi agiate, il
+                     <br>nostro ordinamento militare rende, a quanto pare, neces-<br>sario che le seconde categorie <span class="sic-on" style="display:inline">sieno</span><span class="corr-off" style="display:none">siano</span>chiamate sotto le armi
+                     <br>nei mesi dell'estate quando ai braccianti delle nostre campa-<br>gne si offrono le sole occasioni sicure di fare qualche guada-<br>gno, e si fa un'eccezione soltanto per gli studenti delle uni-<br>versità, dei licei e degli istituti tecnici. Tutto il sistema tri-<br>butario poi, specialmente la tassa di ricchezza mobile ordi-<br>nata in modo da gravare molto sui redditi industriali e niente
+                     <br>su quelli del capitale, e quella del macinato, conferma che
+                     <br>il governo non ha mai avuto il sentimento degli interessi 
+                     <br>delle classi basse e che l'interesse delle classi agiate è stato
+                     <br>sempre l'obiettivo della sua politica.
+                     </p>
+                  <p id="d1e2552" class="paragrafo" onmouseover="accendiZona('par2-classi2')" onmouseout="spegniZona('par2-classi2')">
+                     <br>La rivoluzione italiana è stata sfruttata dalle classi agiate; 
+                     <br>per le classi inferiori non è riuscita di alcun beneficio; anzi
+                     <br>siamo indotti a credere che per queste classi, soprattutto in
+                     <br>alcune province, sia stata la causa, talora cosciente tal altra
+                     <br>no, di un vero peggioramento delle loro condizioni. Il macinato,
+                     <br>la ricchezza mobile, la tassa di fuocatico o di famiglia, il
+                     <br>deprezzamento della moneta non compensato da corrisponcdente aumento di salario, l'ordinamento
+                     cosiddetto libe-<br>rale delle amministrazioni locali che ha accresciuto alle
+                     <br>classi agiate l'importanza politica e il modo di farsi valere,
+                     <br>la <span class="sic-on" style="display:inline">ruina</span><span class="corr-off" style="display:none">rovina</span> stessa del dispotismo che per arte di governo so-<br>leva proteggere le plebi contro le classi superiori, sono al-<br>trettante ragioni che fanno credere a questo peggioramento.
+                     <br>E questo giudizio sembra confermato dal fatto che la emi-<br>grazione, la pellagra, l'impiego dei fanciulli nelle manifat-<br>ture e tutti gli altri sintomi di profonde sofferenze sociali,
+                     <br>vannov ogni giorno aumentando di estensione e di inten-<br>sità. Ma checchè si pensi di questo peggioramento, è certo
+                     <br>che il risorgimento nazionale non è stato di alcun benefizio
+                     <br>per le classi inferiori; che lo <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato italiano</span>, in diciannove
+                     <br>anni di esistenza, non si è mai seriamente preoccupato di mi-<br>gliorare le loro condizioni. 
+                     </p>
+                  <p id="d1e2607" class="paragrafo" onmouseover="accendiZona('par3-classi2')" onmouseout="spegniZona('par3-classi2')">
+                     <br>A dare ragione di questa attitudine dello <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato italiano</span>
+                     <br>molti negano recisamente che una questione sociale esista
+                     <br>in <span class="cont-luoghi" data-tooltip="Italia (Europa - Italia) | Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.">Italia</span>. Ognuno ricorda come l'<span class="cont-app">on. </span><span class="cont-pers" data-tooltip="Adriano Mari (1813 - 1887) | Professione: Politico, avvocato, Ministro di Grazia e Giustizia">Mari</span> abbia osato farsi
+                     <br>sostenitore di questo concetto in pieno <span class="cont-org" data-tooltip="Parlamento del Regno (Sede: Roma) | Organo legislativo bicamerale composto dal Senato del Regno e dalla Camera dei Deputati.">Parlamento</span>. <a href="#parnota1-classi2" class="asterisco">*</a> Ma
+                     <br>la verità è, che l'esistenza della questione sociale in <span class="cont-luoghi" data-tooltip="Italia (Europa - Italia) | Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.">Italia</span>
+                     <br>nonn può essere impugnata che da chi per le sue occupa-<br>zioni o per l'azione della vita non ebbe comodo di cono-<br>scere le sofferenze di tanta parte delle nostre popolazioni; 
+                     <br>oppure da chi abbia interessi che rimarrebbero offesi dai
+                     <br>provvedimenti diretti a mitigare quelle sofferenze. L'igno-<br>ranza e l'egoismo soltanto possono spiegare il fatto di
+                     <br>tanta gente che non sa riscontrare nelle condizioni delle
+                     <br>nostre plebi i termini di una questione sociale.
+                     </p>
+                  <p id="d1e2657" class="paragrafo" onmouseover="accendiZona('par4-classi2')" onmouseout="spegniZona('par4-classi2')">
+                     <br>Altri ammettono che una questione sociale esista in
+                     <br><span class="cont-luoghi" data-tooltip="Italia (Europa - Italia) | Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.">Italia</span>, ma trovano inutile il preoccuparsene, perocchè le sof-<br>ferenze dell'<span class="cont-luoghi" data-tooltip="Italia (Europa - Italia) | Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.">Italia</span> abbiano in sè qualcosa di fatale nè vi sia
+                     <br>potenza di rimedio che valga a impedirle. Ma la verità è, che
+                     <br>il numero degli infelici nel seno della società può essere più
+                     <br>o meno grande secondochè si provveda o no a diminuirlo. E
+                     <br>per diminuire il numero grandissimo di coloro che in <span class="cont-luoghi" data-tooltip="Italia (Europa - Italia) | Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.">Italia</span>
+                     <br>stanno male, qualcosa c'è da fare, e quello che c'è da fare
+                     <br>non è poco davvero. Ed infatti a rendere migliore la condi-<br>zione dei salariati lombardi e napoletani e dei <i>pigionali</i>
+                     <br>toscani varrebbe moltissimo una legge che facilitasse e rego-<br>lasse la emigrazione. A salvare il <span class="cont-luoghi" data-tooltip="Mezzogiorno ( - Italia) | Area geografica e storica dell'Italia meridionale, oggetto di intensi studi sociali ed economici da parte dei fondatori della Rassegna Settimanale.">Mezzodì</span> dalla tirannia del
+                     <br>proprietario servirebbe una legge sui contratti agrari che-<br>
+                     </p>
+                  <div id="parnota1-classi2" class="nota-testo" onmouseover="accendiZona('nota1-classi2')" onmouseout="spegniZona('nota1-classi2')"><span class="esponente-nota">Note: </span>
+                     * Vedi Rassegna, Vol. II, n. 23, p. 391.
+                     </div>
+                  <p id="d1e2716" class="paragrafo" onmouseover="accendiZona('par5-classi2')" onmouseout="spegniZona('par5-classi2')">
+                     <br>dichiarasse quali patti sono leciti e quali no. Ad impedire
+                     <br>che le migliorìe eseguite dai fittaiuoli vadano a beneficio del
+                     <br>proprietario ed a far cessare quella vergogna che sono le
+                     <br>abitazioni della bassa valle del <span class="cont-luoghi" data-tooltip="Po ( - Italia) | Principale fiume italiano, citato spesso per le questioni legate alle bonifiche o alle piene nel XIX secolo.">Po</span>,<a href="#parnota2-classi2" class="asterisco">*</a> varrebbe una legge che
+                     <br>desse al conduttore il diritto di ripetere dal proprietario,
+                     <br>nonostante ogni patto in contrario, il valore delle migliorie
+                     <br>e le spese fatte per il <span class="orig-on" style="display:inline">riattamento</span><span class="corr-off" style="display:none">restauro</span> delle case rurali. Una legge
+                     <br>che provvedesse sul serio al lavoro dei fanciulli, <a href="#parnota2-classi2" class="asterisco">**</a> varrebbe
+                     <br>ad impedire lo strazio di tante giovani vite e a porre un'ar-<br>gine ai danni fisici e morali che ne provengono. Una legge
+                     <br>che delle ferite e delle malattie riportate dagli operai sul la-<br>voro dichiarasse responsabili, più efficacemente che non fac-<br>cia l’art. 1151 del Cod. Civ., i proprietari, gli intraprendi-<br>tori e gli ingegneri, <a href="#parnota2-classi2" class="asterisco">***</a> salverebbe ogni anno dalla miseria
+                     <br>parecchie centinaia di famiglie.
+                     </p>
+                  <p id="d1e2772" class="paragrafo" onmouseover="accendiZona('par6-classi2')" onmouseout="spegniZona('par6-classi2')">
+                     <br>Altri finalmente riconoscono l'esistenza della questione
+                     <br>sociale, ammettono anche l'utilità di qualche provvedimento, 
+                     <br>ma pensano nondimeno che il meglio è di lasciar correre, 
+                     <br>perchè le riforme sociali sono pericolose per le passioni che
+                     <br>destano, difficili ad attuarsi per i contrasti che ne nascono
+                     <br>e cagione spesso di non lievi disordini. Ma anche qui la
+                     <br>verità è, che le esperienze fatte altrove dimostrano che le 
+                     <br>riforme sociali, quando siano opportunatamente concepite ed
+                     <br>attuate con sentimento di prudenza e mestizia di propo-<br>siti, non sovvertono nulla e seono feconde di molto bene, se
+                     <br>non altro, per il male che impediscono. 
+                     </p>
+                  <p id="d1e2801" class="paragrafo" onmouseover="accendiZona('par7-classi2')" onmouseout="spegniZona('par7-classi2')">
+                     <br>Allorchè la <span class="cont-luoghi" data-tooltip="Prussia ( - Regno di Prussia) | Stato guida dell'unificazione tedesca, citato nella Rassegna come modello di amministrazione pubblica, sistema educativo e riforme agrarie.">Prussia</span>, dopo le guerre napoleoniche, volendo
+                     <br>iniziare la sua rigenerazione sociale, liberò i servi e le terre
+                     <br>dai vincoli feudali, non dubitò di fare del servo liberato il 
+                     <br>proprietario di un terzo e talvolta della metà del suolo che
+                     <br>coltivava, lasciando soltanto il resto all'antico proprietario; 
+                     <br>e con una magistratura speciale provvide a tutelare i nuovi
+                     <br>proprietari contro gli antichi, e con istituzioni di credito a
+                     <br>mettere quelli in condizione di non dovere ricorrere per
+                     <br>denari a questi. 
+                     </p>
+                  <p id="d1e2825" class="paragrafo" onmouseover="accendiZona('par8-classi2')" onmouseout="spegniZona('par8-classi2')">
+                     <br>Allorchè il <span class="cont-org">Parlamento inglese</span> nel 1870 volle provve-<br>dere alla questione agraria in <span class="cont-luoghi" data-tooltip="Irlanda (Europa - Irlanda) | All'epoca parte del Regno Unito; citata per le tensioni agrarie e i conflitti sociali legati alla proprietà della terra.">Irlanda</span>, non dubitò di or-<br>dinare che il proprietario fosse tenuto a rimborsare al con-<br>tadino le migliorìe fatte nel suolo; che fosse nullo il patto
+                     <br>in contrario; che il contadino licenziato senza ragioni de-<br>terminate e giustificate avesse diritto a un compenso che
+                     <br>può elevarsi fino al valore di 7 anni di <span class="sic-on" style="display:inline">fitto</span><span class="corr-off" style="display:none">affitto</span>, e con una ma-<br>gistratura speciale provvide alla attuazione della legge.
+                     <br>E il medesimo <span class="cont-org" data-tooltip="Parlamento del Regno (Sede: Roma) | Organo legislativo bicamerale composto dal Senato del Regno e dalla Camera dei Deputati.">Parlamento</span>, fino da quando cominciò a preoc-<br>cuparsi delle condizioni fatte alle classi lavoratrici dal mo-<br>derno industrialismo, non dubitò mai nè della convenienza
+                     <br>nè della possibilità di tutelare direttamente con minutissime
+                     <br>disposizioni gli interessi dell'operaio e di provvedere con
+                     <br>istituzioni apposite affinchè quelle disposizioni non rimanes-<br>sero lettera morta. E chi adesso si faccia a visitare le cam-<br>pagne della <span class="cont-luoghi" data-tooltip="Prussia ( - Regno di Prussia) | Stato guida dell'unificazione tedesca, citato nella Rassegna come modello di amministrazione pubblica, sistema educativo e riforme agrarie.">Prussia</span> toccherà con mano i buoni <span class="sic-on" style="display:inline">resultati</span><span class="corr-off" style="display:none">risultati</span>di
+                     <br>quella legislazione agraria;  e chi si faccia a percorrere l'<span class="cont-luoghi" data-tooltip="Irlanda (Europa - Irlanda) | All'epoca parte del Regno Unito; citata per le tensioni agrarie e i conflitti sociali legati alla proprietà della terra.">Ir-<br>landa</span> vedrà che i rapporti fra le varie classi sociali sono
+                     <br>divenuti molto migliori di quelli che esistevano prima del
+                     <br>1870; e chi paragoni lo stato sociale dell'<span class="cont-luoghi" data-tooltip="Inghilterra (Europa - Regno Unito) | Spesso citata come modello di monarchia costituzionale e per le riforme agrarie e industriali.">Inghilterra</span>con
+                     <br>quello di molti altri paesi, troverà che la questione sociale, 
+                     <br>per quanto vivamente dibattuta, non presenta in quel paese
+                     <br>le asprezze che presenta altrove.
+                     </p>
+                  <p id="d1e2909" class="paragrafo" onmouseover="accendiZona('par9-classi2')" onmouseout="spegniZona('par9-classi2')">
+                     <br>La ragione vera per la quale lo <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato Italiano</span> non si è
+                     <br>mostrato mai animato da alcun affetto verso le classi infe-<br>riori, non è alcuna di quelle che si vanno ordinariamente
+                     <br>adducendo; le quali non sono che pretesti. La vera ragione
+                     <br>è tutt'altra, e val la pena di metterla in evidenza tutta
+                     </p>
+                  <div id="parnota2-classi2" class="nota-testo" onmouseover="accendiZona('nota2-classi2')" onmouseout="spegniZona('nota2-classi2')"><span class="esponente-nota">Note: </span>
+                     *  V. Rassegna, Vol. 3, n. 55, p. 42.
+                     ** V. Rassegna, Vol. 3, n. 63, p. 193.
+                     ***  V. Rassegna, Vol. 2, n. 26-52, p. 437.
+                     </div>
+               </div>
+            </div>
+            <div class="page-container" id="page-6">
+               <div class="immagine-col">
+                  <div class="contenitore-mappa-interattiva" style="position: relative; display: inline-block; width: 100%;" data-xmlwidth="566.4" data-xmlheight="815.4"><img class="foto-interattiva" style="display: block; width: 100%; height: auto;" src="IMG/classipovere3.png"><div class="zona-evidenziata" id="par1-classi3" data-ulx="3" data-uly="33" data-lrx="273" data-lry="68"></div>
+                     <div class="zona-evidenziata" id="par2-classi3" data-ulx="3" data-uly="68" data-lrx="279" data-lry="500"></div>
+                     <div class="zona-evidenziata" id="par3-classi3" data-ulx="3" data-uly="501" data-lrx="279" data-lry="652"></div>
+                  </div>
+               </div>
+               <div class="testo-col"><span class="label-pagina">Pagina 6</span><p id="d1e2954" class="paragrafo" onmouseover="accendiZona('par1-classi3')" onmouseout="spegniZona('par1-classi3')">
+                     <br>la sua nudità, e di insistervi sopra, poichè fino a tanto che
+                     <br>non sia tolta di mezzo, è vana speranza di far qual-<br>cosa a favore delle classi lavoratrici.
+                     </p>
+                  <p id="d1e2962" class="paragrafo" onmouseover="accendiZona('par2-classi3')" onmouseout="spegniZona('par2-classi3')">
+                     <br>Il <span class="cont-org" data-tooltip="Governo del Regno d'Italia (Sede: ) | Organo detentore del potere esecutivo, composto dal Presidente del Consiglio e dai Ministri.">governo</span> di una classe fa <span class="sic-on" style="display:inline">gl'</span><span class="corr-off" style="display:none">gli</span>interessi della classe da
+                     <br>cui emana, ma non gli interessi di altre classi. Il disinte-<br>resse è un sentimento eminentemente individuale. Un ricco
+                     <br>potrà fare <span class="sic-on" style="display:inline">gl'</span><span class="corr-off" style="display:none">gli</span>interessi dei poveri : ma la classe dei ricchi,
+                     <br>a meno che non vi sia obbligata dalla forza, farà sempre
+                     <br>gli interessi dei ricchi e mai quelli dei poveri. Lo spirito 
+                     <br>di classe è necessariamente egoista. I <span class="cont-app">ministri prussiani </span><span class="cont-pers" data-tooltip="Karl von Stein (1757 - 1831) | Professione: Statista e riformatore prussiano">Stein</span> e <span class="cont-pers" data-tooltip="Karl von Hardenberg (1750 - 1822) | Professione: Statista, diplomatico e Cancelliere di Prussia">Hardemberg</span> non sarebbero mai riusciti ad attuare
+                     <br>la riforma agraria da essi ideata se, invece che con un go-<br>verno personale, avessero avuto che fare con un <span class="cont-org" data-tooltip="Parlamento del Regno (Sede: Roma) | Organo legislativo bicamerale composto dal Senato del Regno e dalla Camera dei Deputati.">parlamento</span>
+                     <br>eletto dalla classe agiata. E il <span class="cont-org">parlamento inglese</span>, sebbene
+                     <br>emani da un popolo che sa l'arte di ssapersi adattare alle cir-<br>costanze meglio che qualunque altro, non avrebbe approvata
+                     <br>la legge sull'<span class="cont-luoghi" data-tooltip="Irlanda (Europa - Irlanda) | All'epoca parte del Regno Unito; citata per le tensioni agrarie e i conflitti sociali legati alla proprietà della terra.">Irlanda</span> del 1 agosto 1870 se il <span class="sic-on" style="display:inline">feniamismo</span><span class="corr-off" style="display:none">fenianismo</span> non
+                     <br>fosse stato in armi e la pace del <span class="cont-luoghi" data-tooltip="Inghilterra (Europa - Regno Unito) | Spesso citata come modello di monarchia costituzionale e per le riforme agrarie e industriali.">Regno Unito</span> compromessa.
+                     <br>Le classi inferiori possono trovare una tutela nel dispoti-<br>smo, non la trovano mai nel governo delle sole classi agiate.
+                     <br>Ora il <span class="cont-org" data-tooltip="Governo del Regno d'Italia (Sede: ) | Organo detentore del potere esecutivo, composto dal Presidente del Consiglio e dai Ministri.">governo italiano</span> è appunto il governo delle sole classi
+                     <br>agiate. <span class="cont-org">Municipi</span>, <span class="cont-org">Province</span>, <span class="cont-org">Opere Pie</span>, <span class="cont-org" data-tooltip="Parlamento del Regno (Sede: Roma) | Organo legislativo bicamerale composto dal Senato del Regno e dalla Camera dei Deputati.">Parlamento</span>, ogni
+                     <br>organo dello <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato</span> è nelle mani di quelle classi. La classe
+                     <br>agiata è tutto; le inferiori nulla. Come si può preten-<br>dere che lo <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato italiano</span>, monopolio delle classi agiate, 
+                     <br>faccia gli interessi delle classi inferiori? Una legge che faci-<br>liti e promuova la emigrazione farebbe rialzare i salari ;
+                     <br>una legge dui contratti agrari farebbe diminuire la rendita
+                     <br>netta di molte terre ; una legge sui miglioramenti di fondi
+                     <br>rustici avrebbe per effetto di imporre nuovi obblighi ai
+                     <br>proprietari. Fare <span class="sic-on" style="display:inline">gl'</span><span class="corr-off" style="display:none">gli</span>interessi delle classi inferiori vuol dire
+                     <br>in primo luogo diminuire i godimenti delle classi superiori. 
+                     <br>Ora un governo che sia l'emanazione diretta ed esclusiva
+                     <br>di queste classi non farà mai niente che possa in qualsiasi
+                     <br>modo riuscire a detrimento delle medesime. La vera ra-<br>gione dunque per la quale lo <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato italiano</span> si mostra
+                     <br>così indifferente ai gridi di dolore che sorgono dalle classi
+                     <br>inferiori e agisce quasi come se queste non esistessero, di-<br>pende tutto dal fatto che esso non è il rappresentante di
+                     <br>tutti gli interessi sociali, ma uno strumento di dominio nelle
+                     <br>mani di una classe.
+                     </p>
+                  <p id="d1e3117" class="paragrafo" onmouseover="accendiZona('par3-classi3')" onmouseout="spegniZona('par3-classi3')">
+                     <br>Trovata la ragione del male, spesso è trovato anche il
+                     <br>rimedio. Se vogliamo seriamente che anche in <span class="cont-luoghi" data-tooltip="Italia (Europa - Italia) | Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.">Italia</span> si fac-<br>cia qualcosa a favore delle classi inferiori, è necessario as-<br>solutamente che il <span class="cont-org" data-tooltip="Governo del Regno d'Italia (Sede: ) | Organo detentore del potere esecutivo, composto dal Presidente del Consiglio e dai Ministri.">Governo</span> cessi di essere il monopolio di
+                     <br>una classe, che lo <span class="cont-org" data-tooltip="Stato Italiano (Sede: ) | L'apparato burocratico e politico del Regno d'Italia.">Stato</span> diventi realmente il rappresentante
+                     <br>ed il tutore di tutti gli interessi sociali, che nel <span class="cont-org" data-tooltip="Parlamento del Regno (Sede: Roma) | Organo legislativo bicamerale composto dal Senato del Regno e dalla Camera dei Deputati.">Parlamento</span>
+                     <br>accanto alla voce di chi difende gli interessi dei ricchi sorga
+                     <br>la voce di chi difende <span class="sic-on" style="display:inline">gl'</span><span class="corr-off" style="display:none">gli</span>interessi dei poveri. E siccome
+                     <br>tutto ciò non si può ottenere se il diritto di prendere parte
+                     <br>alle elezioni non sia concesso a tutti i cittadini, così cre-<br>diamo che il suffragio universale e diretto sia una condi-<br>zione <i>sine qua non</i> per iniziare il lavoro lento, paziente,
+                     <br>laborioso di una seria ed efficace legislazione sociale.
+                     </p>
+               </div>
+            </div>
+            <div class="page-container" id="page-7">
+               <div class="immagine-col">
+                  <div class="contenitore-mappa-interattiva" style="position: relative; display: inline-block; width: 100%;" data-xmlwidth="410.4" data-xmlheight="351.4"><img class="foto-interattiva" style="display: block; width: 100%; height: auto;" src="IMG/bibliografia1.png"><div class="zona-evidenziata" id="tit-biblio1" data-ulx="3" data-uly="5" data-lrx="404" data-lry="85"></div>
+                     <div class="zona-evidenziata" id="par1-biblio1" data-ulx="4" data-uly="88" data-lrx="403" data-lry="344"></div>
+                     <div class="zona-evidenziata" id="par2-biblio1" data-ulx="23" data-uly="28" data-lrx="305" data-lry="175"></div>
+                     <div class="zona-evidenziata" id="par3-biblio1" data-ulx="23" data-uly="178" data-lrx="304" data-lry="623"></div>
+                     <div class="zona-evidenziata" id="par4-biblio1" data-ulx="27" data-uly="624" data-lrx="305" data-lry="796"></div>
+                     <div class="zona-evidenziata" id="par5-biblio1" data-ulx="309" data-uly="26" data-lrx="575" data-lry="105"></div>
+                     <div class="zona-evidenziata" id="par6-biblio1" data-ulx="309" data-uly="107" data-lrx="579" data-lry="208"></div>
+                  </div>
+               </div>
+               <div class="testo-col"><span class="label-pagina">Pagina 7</span><h2 id="biblio1." class="titolo-articolo">
+                     BIBLIOGRAFIA.
+                     <br>
+                     LETTERATURA E STORIA
+                     </h2>
+                  <div class="sezione-biblItem" id="bibl_1">
+                     <h2 id="bibl_1" class="titolo-articolo"> 
+                        
+                        <br><span class="cont-ruoli" data-tooltip="Luigi Gualdo (1844 - 1898) | Professione: Scrittore, poeta e mediatore culturale tra Italia e Francia">LUIGI GUALDO</span> : <span class="titoli-non-evidenziato" lang=""><i>Un Mariage excentrique</i></span>. - Paris, Alphonse 
+                        -<br>Lemerre, éditeur, 1879.
+                        
+                        </h2>
+                     <p id="d1e3200" class="paragrafo" onmouseover="accendiZona('par1-biblio1')" onmouseout="spegniZona('par1-biblio1')">
+                        <br>Un romanzo scritto in francese da un autore italiano 
+                        <br>che vive in <span class="cont-luoghi" data-tooltip="Italia (Europa - Italia) | Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.">Italia</span> e scrive e parla abitualmente nella pro-<br>pria lingua ! Ecco, secondo taluni, un vizio imperdonabile
+                        <br>del <span class="titoli-non-evidenziato" lang=""><i>Mariage excentrique</i></span>, secondo altri un pregio partico-<br>lare. Quanto a noi, lontani del fare al <span class="cont-pers" data-tooltip="Luigi Gualdo (1844 - 1898) | Professione: Scrittore, poeta e mediatore culturale tra Italia e Francia">Gualdo</span> l'accusa <span class="sic-on" style="display:inline">esegerata</span><span class="corr-off" style="display:none">esagerata</span> di leso patriottismo, non sapremmo nemmeno pren-<br>dere in considerazione le difficoltà nelle quali egli deve
+                        <br>avere inciampato scrivendo una lingua straniera. Per noi
+                        <br>tutto ciò è indifferente. Poichè qui non si tratta di un con-<br>corso a maestro di lingua francese, ma di un'opera d'arte, 
+                        <br>consideriamo l'opera d'arte pura e semplice, senza preoccu-<br>parci della fede di nascita di chi l'ha fatta. E giudicando
+                        <br>appunto così, non esitiamo a dire che un <span class="titoli-non-evidenziato" lang=""><i>Mariage excen-<br>trique</i></span> ci sembra un libro scritto bene. Mettiamo pure che
+                        <br>ci sia qualche italianismo, e magari qualche parola o qual-<br>
+                        </p>
+                  </div>
+                  <div class="sezione-biblItem" id="bibl_2">
+                     <h2 id="bibl_2" class="titolo-articolo"> 
+                        
+                        <br><span class="cont-ruoli" data-tooltip="Ferdinand Gregorovius (1821 - 1891) | Professione: Storico, scrittore e medievista tedesco">FERDINANDO GREGOR0VIUS</span>, <span class="titoli-non-evidenziato" lang=""><i>Le Tombe dei Papi</i></span>. - Prima
+                        <br>traduzione italiana (di <span class="cont-pers" data-tooltip="Riccardo Ambrosi ( - ) | Professione: Pubblicista, studioso di amministrazione e collaboratore della Rassegna Settimanale">R. Ambrosi</span>), rivista ed accresciuta 
+                        <br>dall'<span class="cont-pers" data-tooltip="Ferdinand Gregorovius (1821 - 1891) | Professione: Storico, scrittore e medievista tedesco">Autore</span>. (Roma, Fratelli Bocca1879).
+                        
+                        </h2>
+                     <p id="d1e3575" class="paragrafo" onmouseover="accendiZona('par1-biblio2')" onmouseout="spegniZona('par1-biblio2')">
+                        <br>Non diremo <span class="sic-on" style="display:inline">cogli</span><span class="corr-off" style="display:none">con gli</span> editori della traduzione italiana che
+                        <br>questo breve saggio <q class="cont-citazione">contiene tutta intera la storia per-<br>sonale del <span class="cont-org" data-tooltip="Papato (Sede: Roma (Vaticano)) | Sede del governo della Chiesa Cattolica.">Papato</span> delineata a grandi tratti.</q> E neppure
+                        <br>ci sembra uno studio preparatorio alla maggior opera dal
+                        <br><span class="cont-pers" data-tooltip="Ferdinand Gregorovius (1821 - 1891) | Professione: Storico, scrittore e medievista tedesco">Gregorovius</span> sulla <span class="cont-luoghi">Roma medievale</span>, perchè in questo caso alla
+                        <br>critica, ed anzi alle minuzie di essa, sarebbe data, crediamo,
+                        <br>una parte molto maggiore, che qui non abbiamo. E' un lavoro
+                        <br>che sta da sè e che è molto più di una <i>Guida</i> e molto meno
+                        <br>di un libro di storia. Molto meno, diciamo, in relazione al 
+                        <br>nome ed all'impotenza dello scrittore. Che de resto, se non
+                        <br>vi si trovano notizie assolutamente peregrine, <span class="sic-on" style="display:inline">v'ha</span><span class="corr-off" style="display:none">vi ha</span> di certo
+                        <br>copia non piccola di osservazioni nuove e belle ed il con-<br>cetto totale del lavoro svolto da un ingegno così ricco di
+                        <br>parti artistiche riesce non solo istruttivo, ma piacevolissimo
+                        <br>alla lettura. E l'arte veramente primeggia in tutto il libro. 
+                        <br>La storia c'entra per l'ordine cronologico e per ricordare 
+                        <br>particolarità biografiche e caratteristiche, le quali però di-<br>vagano talvolta in frasi un pò <span class="sic-on" style="display:inline">rettoriche</span><span class="corr-off" style="display:none">retoriche</span> e ricordano as-<br>sai più il fare degli scrittori francesi, che dei tedeschi. Il
+                        <br>maggior interesse storico del libro consiste nelle iscrizioni
+                        <br>sepolcrali dei Papi, che vi si trovano raccolte ed opportu-<br>namente commentate.
+                        </p>
+                  </div>
+               </div>
+            </div>
+            <div class="page-container" id="page-8">
+               <div class="immagine-col">
+                  <div class="contenitore-mappa-interattiva" style="position: relative; display: inline-block; width: 100%;" data-xmlwidth="580.4" data-xmlheight="812.4"><img class="foto-interattiva" style="display: block; width: 100%; height: auto;" src="IMG/bibliografia2.png"><div class="zona-evidenziata" id="tit-biblio2" data-ulx="309" data-uly="219" data-lrx="579" data-lry="254"></div>
+                     <div class="zona-evidenziata" id="par1-biblio2" data-ulx="307" data-uly="256" data-lrx="579" data-lry="509"></div>
+                  </div>
+               </div>
+               <div class="testo-col"><span class="label-pagina">Pagina 8</span><p id="d1e3259" class="paragrafo" onmouseover="accendiZona('par2-biblio1')" onmouseout="spegniZona('par2-biblio1')">
+                     <br>che frase più francese del francese e qualche tempo di verbo
+                     <br>un pò troppo rigidamente grammaticale e malsonante : il
+                     <br>fondo della lingua e lo stile è buono, e basta. Del romanzo, 
+                     <br>in sè stesso, ci sembrano moltissimi i pregi. Alcune parti
+                     <br>benissimo <span class="orig-on" style="display:inline">riescite</span><span class="corr-off" style="display:none">riuscite</span> : il racconto dei vergini amori di <span class="cont-pers" data-tooltip="Elisa Bardi ( - 1898) | Professione: Figura della mondanità fiorentina, moglie di Giulio Bardi.">Elisa</span>
+                     <br>con <span class="cont-pers" data-tooltip="Giulio Bardi (1811 - 1892) | Professione: Nobile fiorentino, conte">Giulio Bardi</span> sulle rive del <span class="cont-luoghi" data-tooltip="Lago di Como ( - Italia) | Importante bacino lacustre della Lombardia, citato in contesti geografici, turistici o legati alla navigazione interna.">lago di Como</span>, è un idil-<br>lio reale senza <i>realismo</i> ricercato; un fine lavoro di sen-<br>timento, di verità, di grazia : e nello stesso tempo di ac-<br>corta osservazione sono la descrizione della vita di <span class="cont-pers" data-tooltip="Elisa Bardi ( - 1898) | Professione: Figura della mondanità fiorentina, moglie di Giulio Bardi.">Elisa</span>
+                     <br>a <span class="cont-luoghi" data-tooltip="Firenze ( - Italia) | Città toscana, prima sede storica e centro di redazione della Rassegna Settimanale, fulcro di una vivace comunità intellettuale post-unitaria.">Firenze</span> e dei primi lampi di passione nel cuore di <span class="cont-pers" data-tooltip="Massimo d'Astorre ( - ) | Professione: Personaggio del romanzo di Luigi Gualdo, corteggiatore di Elisa Bardi."><i>Mas-<br>simo</i></span>; della visita del vecchio zio di Giulio a <span class="cont-pers" data-tooltip="Elisa Bardi ( - 1898) | Professione: Figura della mondanità fiorentina, moglie di Giulio Bardi.">Elisa</span>; del 
+                     <br>ritorno di <span class="cont-pers" data-tooltip="Giulio Bardi (1811 - 1892) | Professione: Nobile fiorentino, conte">Giulio</span>; della gelosia, delle considerazioni filoso-<br>fiche, delle angosce di <span class="cont-pers" data-tooltip="Massimo d'Astorre ( - ) | Professione: Personaggio del romanzo di Luigi Gualdo, corteggiatore di Elisa Bardi.">Massimo</span>.
+                     </p>
+                  <p id="d1e3330" class="paragrafo" onmouseover="accendiZona('par3-biblio1')" onmouseout="spegniZona('par3-biblio1')">
+                     <br>Alcuni rimproverano forse all'<span class="cont-pers" data-tooltip="Luigi Gualdo (1844 - 1898) | Professione: Scrittore, poeta e mediatore culturale tra Italia e Francia">A.</span> che i tre personaggi
+                     <br>principali del romanzo sono tre eccezioni. Ammettiamolo
+                     <br>pure. Sono tre eccezioni in quanto appartengono, per così
+                     <br>dire, all'aristocrazia intellettuale, ma sono più frequenti di
+                     <br>quello che non si creda : e non ripugna al vero che essi si
+                     <br>siano trovati e che l'<span class="cont-pers" data-tooltip="Luigi Gualdo (1844 - 1898) | Professione: Scrittore, poeta e mediatore culturale tra Italia e Francia">A.</span> li abbia veduti insieme. Sono tre
+                     <br>eccezioni che non si somigliano affatto e formano tre tipi 
+                     <br>armonicamente variati, egualmente lontani tanto dalle astra-<br>zioni personificate degli idealisti, quanto dagli esseri pato-<br>logici dei naturalisti : tre fisionomie umane delle più distinte.
+                     <br>Figlia unica di un padre debole e di una madre vana,
+                     <br>i quali non sanno sopportare la povertà in cui sono caduti, 
+                     <br><span class="cont-pers" data-tooltip="Elisa Bardi ( - 1898) | Professione: Figura della mondanità fiorentina, moglie di Giulio Bardi.">Elisa Valenti</span> è spinta da costoro a sposare un vecchio usu-<br>raio abbietto e deforme, perchè sperano di ritornare all'an-<br>tica agiatezza mediante questo matrimonio. <span class="cont-pers" data-tooltip="Giulio Bardi (1811 - 1892) | Professione: Nobile fiorentino, conte">Giulio Bardi</span> è 
+                     <br>lontano, nell' <span class="cont-luoghi" data-tooltip="India (Asia - India) | Vasto territorio dell'Asia meridionale, all'epoca sotto il dominio dell'Impero britannico; citato per l'analisi dei commerci internazionali e delle dinamiche coloniali globali.">India</span>, da dove le ha scritto che la lasciava
+                     <br>libera non potendo egli, chi sa fino a quando, ritornare in
+                     <br><span class="cont-luoghi" data-tooltip="Europa (Europa - ) | Continente d'origine della testata, i cui Stati nazionali (in particolare Regno Unito, Francia e Germania) rappresentano per la Rassegna il costante modello di riferimento economico, industriale e costituzionale.">Europa</span>; e dove si dice che abbia preso moglie. <span class="cont-pers" data-tooltip="  ( - ) | Professione: ">Elisa</span> dun-<br>que si trova abbandonata a sè stessa nel momento della più
+                     <br>crudele angoscia. Tutti la compiangono, ma nessuno osa
+                     <br>aiutarla; anzi, pur compiangendola trovano che deve sot-<br>tomettersi, perchè nella nostra società gli uomini che la
+                     <br>pretendono a savi stimano sovra ogni cosa il denaro. For-<br>tunatamente però fra tutti questi savi c'è un pazzo. <span class="cont-pers" data-tooltip="Massimo d'Astorre ( - ) | Professione: Personaggio del romanzo di Luigi Gualdo, corteggiatore di Elisa Bardi.">Mas-<br>simo d'Astorre</span>, ricco a milioni, scioperato, libertino, ma buo-<br>no in fondo e generoso quanto intelligente; ha pietà della
+                     <br>giovane e più ancora orrore dell'infamia che si sta per com-<br>mettere dinanzi ai suoi occhi, cos' per salvarla, e un pò
+                     <br>anche per liberarsi una buona volta dalle seccature dei pa-<br>renti che lo assediano con le proposte di matrimonio, con-<br>servando la propria indipendenza, egli offre di sposarla.....
+                     <br>davanti al mondo, non domandando in ricambio da lei
+                     <br>niente altro che un pò di amicizia. <span class="cont-pers" data-tooltip="Elisa Bardi ( - 1898) | Professione: Figura della mondanità fiorentina, moglie di Giulio Bardi.">Elisa</span> è perplessa; ma
+                     <br>finalmente, spinta dalla necessità e dopo avere confessato
+                     <br>all'uomo che vuol darle il nome il suo invincibile amore per
+                     <br><span class="cont-pers" data-tooltip="Giulio Bardi (1811 - 1892) | Professione: Nobile fiorentino, conte">Giulio Bardi</span>, accetta la vita tranquilla che le viene offerta, 
+                     <br>la sola vita possibile che le sia concesso di scegliere, senza
+                     <br>farsi maledire dai suoi. E così si stringe questo matrimo-<br>nio assai eccentrico davvero.
+                     </p>
+                  <p id="d1e3445" class="paragrafo" onmouseover="accendiZona('par4-biblio1')" onmouseout="spegniZona('par4-biblio1')">
+                     <br>Non racconteremo il resto perchè dovremmo restrin-<br>gere in un arido sunto ciò che <span class="sic-on" style="display:inline">v'ha</span><span class="corr-off" style="display:none">vi ha</span> di meglio e di più de-<br>licato : una passione violenta che cova sotto le ceneri e
+                     <br>scoppia un giorno improvvisamente : una tenera gratitu-<br>dine che vuol diventare amore e vince le più terribili ten-<br>tazioni della passione. Tutto ciò condotto assai bene, meno
+                     <br>forse la conclusione. Certo questa è la parte più debole; non 
+                     <br>è abbastanza sviluppata; essa lancia in generale l'animo
+                     <br>del lettore scontento e titubante. Le simpatie di questo
+                     <br>sono tutte per <span class="cont-pers" data-tooltip="Giulio Bardi (1811 - 1892) | Professione: Nobile fiorentino, conte">Giulio Bardi</span> che fu tradito dai parenti, che
+                     <br>è stato sempre fedele, sempre amante, e merita mille volte
+                     <br>più di <span class="cont-pers" data-tooltip="Massimo d'Astorre ( - ) | Professione: Personaggio del romanzo di Luigi Gualdo, corteggiatore di Elisa Bardi.">Massimo</span> di raggiungere la felicità. C'è un'amara
+                     <br>ironia in questo fatto che il dissoluto, tardamente ricon-<br>dotto all'amore vero, rapisce il suo unico bene all'uomo
+                     <br>che ha sempre sofferto, che ha sempre amato, che non ha mai
+                     </p>
+                  <p id="d1e3492" class="paragrafo" onmouseover="accendiZona('par5-biblio1')" onmouseout="spegniZona('par5-biblio1')">
+                     <br>mentito, nè si è mai smentito ! <span class="cont-pers" data-tooltip="Massimo d'Astorre ( - ) | Professione: Personaggio del romanzo di Luigi Gualdo, corteggiatore di Elisa Bardi.">Massimo</span> stesso lo sente, e
+                     <br>ha quasi orrore di sè medesimo; ma la passione violenta di
+                     <br>cui è acceso non gli permette di cedere il posto : vuol amare, 
+                     <br>vuol essere amato : il suo posto lo cederà più tardi, quando
+                     <br>avrà goduta la sua parte di felicità - tanto, sa che deve
+                     <br>morir presto essendo malato di cuore. E pare di fatti che
+                     <br><span class="cont-pers" data-tooltip="Elisa Bardi ( - 1898) | Professione: Figura della mondanità fiorentina, moglie di Giulio Bardi.">Elisa</span> finisca con l'amarlo davvero.
+                     </p>
+                  <p id="d1e3514" class="paragrafo" onmouseover="accendiZona('par6-biblio1')" onmouseout="spegniZona('par6-biblio1')">
+                     <br>Se l'<span class="cont-pers" data-tooltip="Luigi Gualdo (1844 - 1898) | Professione: Scrittore, poeta e mediatore culturale tra Italia e Francia">A.</span> traducesse o riscrivesse il romanzo in italiano do-<br>vrebbe sviluppare meglio codesto punto, abbreviare certe 
+                     <br>descrizioni secondarie, e concedere qualcosa di più agli ulti-<br>mi capitoli che nell'economia del suo lavoro sono i più im-<br>portanti. Se a ciò si unisse una buona forma almeno non
+                     <br>inferiore alla francese, il <span class="cont-app">signor </span><span class="cont-pers" data-tooltip="Luigi Gualdo (1844 - 1898) | Professione: Scrittore, poeta e mediatore culturale tra Italia e Francia">Gualdo</span> potrebbe vantarsi
+                     <br>di avere scritto, se non un capolavoro, certo un romanzo
+                     <br>buono per elevatezza i pensiero, armonia di parti e squi-<br>sitezza di sentimento.
+                     </p>
+               </div>
+            </div>
+            <div class="page-container" id="page-9">
+               <div class="immagine-col">
+                  <div class="contenitore-mappa-interattiva" style="position: relative; display: inline-block; width: 100%;" data-xmlwidth="403.4" data-xmlheight="340.4"><img class="foto-interattiva" style="display: block; width: 100%; height: auto;" src="IMG/notizie.png"><div class="zona-evidenziata" id="par1-notizie" data-ulx="1" data-uly="26" data-lrx="403" data-lry="162"></div>
+                     <div class="zona-evidenziata" id="par2-notizie" data-ulx="3" data-uly="163" data-lrx="403" data-lry="225"></div>
+                     <div class="zona-evidenziata" id="bottom-notizie" data-ulx="4" data-uly="228" data-lrx="400" data-lry="305"></div>
+                  </div>
+               </div>
+               <div class="testo-col"><span class="label-pagina">Pagina 9</span><h2 id="news" class="titolo-articolo">NOTIZIE</h2>
+                  <p id="d1e3668" class="paragrafo" onmouseover="accendiZona('par1-notizie')" onmouseout="spegniZona('par1-notizie')">
+                     <br> - Nel Num.33 dell'<span class="cont-org"><i>Archivio Veneto</i></span> (1° fascicolo del 79) è un impor-<br>tante lettera del <span class="cont-app">prof.</span><span class="cont-pers" data-tooltip="Carlo Cipolla (1854 - 1916) | Professione: Storico, accademico e medievista">Carlo Cipolla</span> sopra le più antiche Cronache vero-<br>nesi, e segnatamente sopra quella di <span class="cont-pers" data-tooltip="Parisio da Cereta ( - ) | Professione: Cronista e notaio del XIV secolo">Parisio da Cereta</span>, del secolo XIII, 
+                     <br><span class="sic-on" style="display:inline">ch'è</span><span class="corr-off" style="display:none">che è</span> la fonte principale della storia e della storiografia veronese, e
+                     <br>dalla quale parecchiie altre Cronache dipendono, formando con essa una
+                     <br>sola famiglia. Il testo della Cronaca Parisiaca, sebbene sia questa già 
+                     <br>edita dal Muratori e in parte anche dal Pertz, ha peraltro bisogno
+                     <br>d'essere riveduto ed emendato sui codici; e perciò pare al <span class="cont-pers" data-tooltip="Carlo Cipolla (1854 - 1916) | Professione: Storico, accademico e medievista">Carlo Cipolla</span> che 
+                     <br>sarebbe utile farne una nuova critica. 
+                     </p>
+                  <p id="d1e3717" class="paragrafo" onmouseover="accendiZona('par2-notizie')" onmouseout="spegniZona('par2-notizie')">
+                     <br> - Nello stesso Giornale<span class="cont-app"><span class="cont-pers" data-tooltip="Giovanni Guiliari (1810 - 1892) | Professione: Prefetto della Biblioteca Capitolare di Verona, storico ed erudito"> G.B.C Guiliari</span></span>, bibliotecario della
+                     <br>della capitolare di <span class="cont-luoghi" data-tooltip="Verona ( - Italia) | Città d'arte e di studi storici; sede della prestigiosa Biblioteca Capitolare. Nel XIX secolo è un centro fondamentale per la medievistica italiana grazie a figure come G.B.C. Giuliari.">Verona</span>, annuncia il felice ritrovamento di 37 diplomi im-<br>periali diretti al capitolo da <span class="cont-pers" data-tooltip="Carlo  il Grosso (839 - 888) | Professione: Imperatore del Sacro Romano Impero e Re d'Italia"> Carlo il Grosso</span> (882) sino a <span class="cont-pers" data-tooltip="Massimiliano  d'Asburgo (1459 - 1519) | Professione: Imperatore del Sacro Romano Impero">Massimiliano</span>
+                     <br>(1514), dei quali da parecchi anni si lamentava la perdita. 
+                     </p>
+                  <p id="d1e3741" class="paragrafo" onmouseover="accendiZona('bottom-notizie')" onmouseout="spegniZona('bottom-notizie')">
+                     
+                     <br><span class="cont-pers" data-tooltip="Leopoldo Franchetti (1847 - 1917) | Professione: Politico ed economista">LEOPOLDO FRANCHETTI</span> <span class="cont-pers" data-tooltip="Sidney Sonnino (1847 - 1922) | Professione: Politico, economista e saggista">SIDNEY SONNINO</span>, Proprietari Direttori. 
+                     <br><span class="cont-pers" data-tooltip="  ( - ) | Professione: ">PIETRO PAMPALONI</span>, Gerente Responsabile. 
+                     <br>Roma,  Tipografia BARBERA1879.
+                     
+                     </p>
+               </div>
+            </div>
+            <div style="display:none;"><a id="articolo_1"></a><a id="articolo_2"></a><a id="biblio1."></a><a id="news"></a></div>
+         </div>
+         <div id="glossario">
+            <h2>GLOSSARIO</h2>
+            <ul>
+               <li>
+                  <div class="glossario-lista">
+                     <div class="dropdown-glossarioLista"><button class="drop-glossarioOrg" onclick="toggleGlossario('contenuto-org')">Organizzazioni</button><div id="contenuto-org" class="contenuto-org">
+                           <ul>
+                              <li><strong>Camera dei Deputati</strong><a href="#d1e960" class="link-glossario-testo"> [→ Pag. 1, Rigo 15]</a></li>
+                              <li><strong>Governo del Regno d'Italia</strong><a href="#d1e1429" class="link-glossario-testo"> [→ Pag. 2, Rigo 146]</a></li>
+                              <li><strong>Associazione Agraria di Udine</strong><a href="#d1e1042" class="link-glossario-testo"> [→ Pag. 1, Rigo 44]</a></li>
+                              <li><strong>Stato Italiano</strong><a href="#d1e1429" class="link-glossario-testo"> [→ Pag. 2, Rigo 157]</a></li>
+                              <li><strong>Deputazione Provinciale</strong><a href="#d1e2047" class="link-glossario-testo"> [→ Pag. 4, Rigo 31]</a></li>
+                              <li><strong>Chiesa Cattolica Irlandese</strong><a href="#d1e2414" class="link-glossario-testo"> [→ Pag. 4, Rigo 97]</a></li>
+                              <li><strong>Ministero degli Affari Esteri e della Cooperazione Internazionale</strong><a href="#d1e1429" class="link-glossario-testo"> [→ Pag. 2, Rigo 162]</a></li>
+                              <li><strong>Parlamento del Regno</strong><a href="#d1e1139" class="link-glossario-testo"> [→ Pag. 1, Rigo 70]</a></li>
+                              <li><strong>Papato Santa Sede</strong><a href="#d1e3575" class="link-glossario-testo"> [→ Pag. 8, Rigo 99]</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </li>
+               <li>
+                  <div class="glossario-lista">
+                     <div class="dropdown-glossarioLista"><button class="drop-glossarioLuo" onclick="toggleGlossario('contenuto-luo')">Luoghi</button><div id="contenuto-luo" class="contenuto-luo">
+                           <ul>
+                              <li><strong>Udine</strong><a href="#d1e960" class="link-glossario-testo"> [→ Pag. 1, Rigo 21]</a></li>
+                              <li><strong>Brasile</strong><a href="#d1e960" class="link-glossario-testo"> [→ Pag. 1, Rigo 35]</a></li>
+                              <li><strong>Vicenza</strong><a href="#d1e1193" class="link-glossario-testo"> [→ Pag. 1, Rigo 88]</a></li>
+                              <li><strong>America</strong><a href="#d1e1193" class="link-glossario-testo"> [→ Pag. 1, Rigo 89]</a></li>
+                              <li><strong>Italia</strong><a href="#d1e1346" class="link-glossario-testo"> [→ Pag. 2, Rigo 133]</a></li>
+                              <li><strong>Po</strong><a href="#d1e2047" class="link-glossario-testo"> [→ Pag. 4, Rigo 2]</a></li>
+                              <li><strong>Brianza</strong><a href="#d1e2047" class="link-glossario-testo"> [→ Pag. 4, Rigo 6]</a></li>
+                              <li><strong>Lombardia</strong><a href="#d1e2047" class="link-glossario-testo"> [→ Pag. 4, Rigo 7]</a></li>
+                              <li><strong>Toscana</strong><a href="#d1e2047" class="link-glossario-testo"> [→ Pag. 4, Rigo 11]</a></li>
+                              <li><strong>Mezzogiorno</strong><a href="#d1e2047" class="link-glossario-testo"> [→ Pag. 4, Rigo 14]</a></li>
+                              <li><strong>Basilicata</strong><a href="#d1e2047" class="link-glossario-testo"> [→ Pag. 4, Rigo 40]</a></li>
+                              <li><strong>Girgenti</strong><a href="#d1e2047" class="link-glossario-testo"> [→ Pag. 4, Rigo 44]</a></li>
+                              <li><strong>Caltanissetta</strong><a href="#d1e2047" class="link-glossario-testo"> [→ Pag. 4, Rigo 44]</a></li>
+                              <li><strong>Inghilterra</strong><a href="#d1e2414" class="link-glossario-testo"> [→ Pag. 4, Rigo 96]</a></li>
+                              <li><strong>Irlanda</strong><a href="#d1e2825" class="link-glossario-testo"> [→ Pag. 5, Rigo 215]</a></li>
+                              <li><strong>Prussia</strong><a href="#d1e2801" class="link-glossario-testo"> [→ Pag. 5, Rigo 205]</a></li>
+                              <li><strong>Lago di Como</strong><a href="#d1e3259" class="link-glossario-testo"> [→ Pag. 8, Rigo 21]</a></li>
+                              <li><strong>Firenze</strong><a href="#d1e3259" class="link-glossario-testo"> [→ Pag. 8, Rigo 25]</a></li>
+                              <li><strong>India</strong><a href="#d1e3330" class="link-glossario-testo"> [→ Pag. 8, Rigo 44]</a></li>
+                              <li><strong>Europa</strong><a href="#d1e3330" class="link-glossario-testo"> [→ Pag. 8, Rigo 46]</a></li>
+                              <li><strong>Verona</strong><a href="#d1e3717" class="link-glossario-testo"> [→ Pag. 9, Rigo 11]</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </li>
+               <li>
+                  <div class="glossario-lista">
+                     <div class="dropdown-glossarioLista"><button class="drop-glossarioPer" onclick="toggleGlossario('contenuto-per')">Persone</button><div id="contenuto-per" class="contenuto-per">
+                           <ul>
+                              <li><strong>Sidney Sonnino</strong><a href="#d1e3741" class="link-glossario-testo"> [→ Pag. 9, Rigo 1]</a></li>
+                              <li><strong>Leopoldo Franchetti</strong><a href="#d1e3741" class="link-glossario-testo"> [→ Pag. 9, Rigo 1]</a></li>
+                              <li><strong>William Shakespeare</strong><a href="#d1e924" class="link-glossario-testo"> [→ Pag. 1, Rigo 1]</a></li>
+                              <li><strong>Shyloc </strong><a href="#d1e924" class="link-glossario-testo"> [→ Pag. 1, Rigo 4]</a></li>
+                              <li><strong>Pasquale Antonibon</strong><a href="#d1e960" class="link-glossario-testo"> [→ Pag. 1, Rigo 15]</a></li>
+                              <li><strong>Marco Minghetti</strong><a href="#d1e1139" class="link-glossario-testo"> [→ Pag. 1, Rigo 71]</a></li>
+                              <li><strong>Luigi Luzzatti</strong><a href="#d1e1139" class="link-glossario-testo"> [→ Pag. 1, Rigo 71]</a></li>
+                              <li><strong>Achille Del Giudice</strong><a href="#d1e1139" class="link-glossario-testo"> [→ Pag. 1, Rigo 71]</a></li>
+                              <li><strong>Vittorio Emanuele di Savoia</strong><a href="#d1e2232" class="link-glossario-testo"> [→ Pag. 4, Rigo 54]</a></li>
+                              <li><strong>Adriano Mari</strong><a href="#d1e2607" class="link-glossario-testo"> [→ Pag. 5, Rigo 155]</a></li>
+                              <li><strong>Karl von Stein</strong><a href="#d1e2962" class="link-glossario-testo"> [→ Pag. 6, Rigo 251]</a></li>
+                              <li><strong>Karl von Hardenberg</strong><a href="#d1e2962" class="link-glossario-testo"> [→ Pag. 6, Rigo 251]</a></li>
+                              <li><strong>Luigi Gualdo</strong></li>
+                              <li><strong>Alphonse Lemerre</strong></li>
+                              <li><strong>Giulio Bardi</strong><a href="#d1e3259" class="link-glossario-testo"> [→ Pag. 8, Rigo 21]</a></li>
+                              <li><strong>Elisa Bardi</strong><a href="#d1e3259" class="link-glossario-testo"> [→ Pag. 8, Rigo 20]</a></li>
+                              <li><strong>Massimo d'Astorre</strong><a href="#d1e3259" class="link-glossario-testo"> [→ Pag. 8, Rigo 25]</a></li>
+                              <li><strong>Ferdinand Gregorovius</strong></li>
+                              <li><strong>Riccardo Ambrosi</strong></li>
+                              <li><strong>Carlo Cipolla</strong><a href="#d1e3668" class="link-glossario-testo"> [→ Pag. 9, Rigo 2]</a></li>
+                              <li><strong>Parisio da Cereta</strong><a href="#d1e3668" class="link-glossario-testo"> [→ Pag. 9, Rigo 3]</a></li>
+                              <li><strong>Giovanni Guiliari</strong><a href="#d1e3717" class="link-glossario-testo"> [→ Pag. 9, Rigo 10]</a></li>
+                              <li><strong>Massimiliano  d'Asburgo</strong><a href="#d1e3717" class="link-glossario-testo"> [→ Pag. 9, Rigo 12]</a></li>
+                              <li><strong>Carlo  il Grosso</strong><a href="#d1e3717" class="link-glossario-testo"> [→ Pag. 9, Rigo 12]</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </li>
+               <li>
+                  <div class="glossario-lista">
+                     <div class="dropdown-glossarioLista"><button class="drop-glossarioRuo" onclick="toggleGlossario('contenuto-app')">Appellativi</button><div id="contenuto-app" class="contenuto-app">
+                           <ul>
+                              <li>on. <a href="#d1e960" class="link-glossario-testo"> [→ Pag. 1, Rigo 15]</a></li>
+                              <li>on.  <a href="#d1e1042" class="link-glossario-testo"> [→ Pag. 1, Rigo 44]</a></li>
+                              <li>onorevole Ministro<a href="#d1e1193" class="link-glossario-testo"> [→ Pag. 1, Rigo 90]</a></li>
+                              <li>on.<a href="#d1e1679" class="link-glossario-testo"> [→ Pag. 2, Rigo 238]</a></li>
+                              <li>Prefetti<a href="#d1e2047" class="link-glossario-testo"> [→ Pag. 4, Rigo 33]</a></li>
+                              <li>Pretori<a href="#d1e2047" class="link-glossario-testo"> [→ Pag. 4, Rigo 33]</a></li>
+                              <li>Galantuomo<a href="#d1e2232" class="link-glossario-testo"> [→ Pag. 4, Rigo 53]</a></li>
+                              <li>Re<a href="#d1e2281" class="link-glossario-testo"> [→ Pag. 4, Rigo 56]</a></li>
+                              <li>ministri prussiani <a href="#d1e2962" class="link-glossario-testo"> [→ Pag. 6, Rigo 251]</a></li>
+                              <li>signor <a href="#d1e3514" class="link-glossario-testo"> [→ Pag. 8, Rigo 93]</a></li>
+                              <li>prof.<a href="#d1e3668" class="link-glossario-testo"> [→ Pag. 9, Rigo 2]</a></li>
+                              <li> G.B.C Guiliari<a href="#d1e3717" class="link-glossario-testo"> [→ Pag. 9, Rigo 10]</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </li>
+               <li>
+                  <div class="glossario-lista">
+                     <div class="dropdown-glossarioLista"><button class="drop-glossarioCit" onclick="toggleGlossario('contenuto-cit')">Citazioni</button><div id="contenuto-cit" class="contenuto-cit">
+                           <ul>
+                              <li>morbo morale... <a href="#d1e960" class="link-glossario-testo"> [→ Pag. 1, Rigo 18]</a></li>
+                              <li>diserzione... <a href="#d1e960" class="link-glossario-testo"> [→ Pag. 1, Rigo 21]</a></li>
+                              <li>abbandonano le campagne improvvisamente; il paese ... <a href="#d1e960" class="link-glossario-testo"> [→ Pag. 1, Rigo 22]</a></li>
+                              <li> emigrano e non conoscono in che
+                                 ... <a href="#d1e960" class="link-glossario-testo"> [→ Pag. 1, Rigo 28]</a></li>
+                              <li>Mia figlia ! 0 i miei ducati ! 0 mia figlia !... <a href="#d1e1042" class="link-glossario-testo"> [→ Pag. 1, Rigo 43]</a></li>
+                              <li>in modo che non sia lesa menomamente la libertà de... <a href="#d1e1042" class="link-glossario-testo"> [→ Pag. 1, Rigo 55]</a></li>
+                              <li>protezione siavi per essi qui e nei luoghi stranie... <a href="#d1e1119" class="link-glossario-testo"> [→ Pag. 1, Rigo 57]</a></li>
+                              <li>decidere la grave questione senza ledere la libert... <a href="#d1e1119" class="link-glossario-testo"> [→ Pag. 1, Rigo 58]</a></li>
+                              <li>regolare la libertà individuale di emigrare
+                                 ... <a href="#d1e1119" class="link-glossario-testo"> [→ Pag. 1, Rigo 60]</a></li>
+                              <li>sorvegliare chi forzatamente è
+                                 ... <a href="#d1e1139" class="link-glossario-testo"> [→ Pag. 1, Rigo 63]</a></li>
+                              <li>togliere
+                                 certo la libe... <a href="#d1e1139" class="link-glossario-testo"> [→ Pag. 1, Rigo 64]</a></li>
+                              <li>proteggere l'inesperienza... <a href="#d1e1139" class="link-glossario-testo"> [→ Pag. 1, Rigo 67]</a></li>
+                              <li>perchè non
+                                 possano cad... <a href="#d1e1139" class="link-glossario-testo"> [→ Pag. 1, Rigo 67]</a></li>
+                              <li>La emigrazione nei
+                                 nos... <a href="#d1e1193" class="link-glossario-testo"> [→ Pag. 1, Rigo 83]</a></li>
+                              <li>i più agiati... <a href="#d1e1193" class="link-glossario-testo"> [→ Pag. 1, Rigo 112]</a></li>
+                              <li>stralciano i debiti coi proprietari.... <a href="#d1e1193" class="link-glossario-testo"> [→ Pag. 1, Rigo 116]</a></li>
+                              <li>l'insubordinazione... <a href="#d1e1346" class="link-glossario-testo"> [→ Pag. 2, Rigo 123]</a></li>
+                              <li>contiene tutta intera la storia personale del Papa... <a href="#d1e3575" class="link-glossario-testo"> [→ Pag. 8, Rigo 98]</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </li>
+               <li>
+                  <div class="glossario-lista">
+                     <div class="dropdown-glossarioLista"><button class="drop-glossarioTitoli" onclick="toggleGlossario('contenuto-tit')">Titoli</button><div id="contenuto-tit" class="contenuto-tit">
+                           <ul>
+                              <li>Emigrazione e classi dirigenti</li>
+                              <li>Le classi povere e lo Stato Italiano</li>
+                              <li>Bibliografia</li>
+                              <li>Notizie</li>
+                              <li>La Rassegna Settimanale di Politica, Scienze, Lettere ed Arti</li>
+                              <li>Rassegna<a href="#d1e2259" class="link-glossario-testo"> [→ Pag. 2, Rigo 241]</a></li>
+                              <li>Un Mariage excentrique</li>
+                              <li>Mariage excentrique<a href="#d1e3200" class="link-glossario-testo"> [→ Pag. 7, Rigo 4]</a></li>
+                              <li>Le Tombe dei Papi</li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </li>
+            </ul>
+         </div>
+         <div id="info">
+            <h2>Informazioni bibliografiche</h2>
+            <p><strong>Titolo:</strong> Progetto Codifica di Testi </p>
+            <p><strong>Edizione:</strong> 2026</p>
+            <p><strong>A cura di:</strong>
+               Emanuele 
+               Biasci
+               </p>
+            <p><strong>Pubblicato da:</strong>Università di Pisa, 2026</p>
+         </div>
+      </main>
+   </body>
+</html>

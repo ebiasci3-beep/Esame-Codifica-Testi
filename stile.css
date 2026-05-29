@@ -1,0 +1,604 @@
+/* --- 1. IMPOSTAZIONI GENERALI E VARIABILI --- */
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #ffcc00;
+    --bg-paper: #f4f1ea;
+    --text-color: #333;
+    --hover-nav: #34495e;
+}
+
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: var(--bg-paper);
+    color: var(--text-color);
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #ebeae6;
+}
+
+
+html {
+    scroll-behavior: smooth;
+    background-color: #ebeae6;
+}
+
+
+/* --- 2. NAVBAR --- */
+.navbar {
+    background-color: #2c3e50; 
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    border-bottom: 3px solid #ffcc00; 
+}
+
+
+.dropdown {
+    position: relative;
+    height: 100%;
+    transition: background-color 0.3s ease;
+}
+
+
+.drop-link {
+    color: white;
+    text-decoration: none;
+    padding: 0 20px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 0.9em;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+
+.dropdown:hover { background-color: #3e5871; }
+.dropdown:hover .drop-link { color: #ffcc00; }
+
+
+.contenutoNavBar {
+    display: none;
+    position: absolute;
+    top: 60px;
+    background-color: white;
+    min-width: 250px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    border-radius: 0 0 5px 5px;
+    border-top: 2px solid #ffcc00;
+}
+
+
+.dropdown:hover .contenutoNavBar { display: block; }
+
+
+.contenutoNavBar a {
+    color: #2c3e50;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-family: sans-serif;
+    font-size: 0.85em;
+    border-bottom: 1px solid #eee;
+    transition: all 0.2s ease;
+}
+
+
+.contenutoNavBar a:hover {
+    background-color: #fdfaf0;
+    color: #b22222; 
+    padding-left: 20px;
+}
+
+
+/* --- 3. BOTTONI INTERPRETATIVA/DIPLOMATICA --- */
+.interpretativa { display: none; }
+
+
+.mode-interpretativa .interpretativa { display: inline; }
+.mode-interpretativa .diplomatica { display: none; }
+
+
+.btn-toggle {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    background-color: #444;
+    color: white;
+    border: none;
+}
+
+
+.btn-toggle:hover {
+    background-color: #ff6600;
+}
+
+
+
+.corr-off, .reg-off, .expan-off {
+    display: none;
+}
+
+
+.sic-on, .orig-on, .abbr-on {
+    display: inline;
+}
+
+
+/* --- 4. SIDEBAR  --- */
+.sideBar {
+    position: fixed;
+    right: 10px; 
+    top: 80px;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.98);
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 155px; 
+}
+
+
+.sideBar button {
+    display: block;
+    width: 100%;
+    padding: 8px 10px; 
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px; 
+    font-weight: 600;
+    text-align: left;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+
+.sidebar-section:hover, 
+.glossario-lista:hover,
+.dropdown-sidebar:hover {
+    background-color: rgba(255, 165, 0, 0.1); 
+    transition: background 0.3s ease;
+}
+
+
+/* ILLUMINA IL BOTTONE DENTRO LA SIDEBAR */
+.sideBar button:hover, 
+.sideBar a:hover {
+    background-color: #ffcc00 !important;
+    color: #2c3e50 !important;          
+    border-left: 5px solid #e67e22;     
+    padding-left: 25px;                 
+    transition: all 0.2s ease;
+}
+
+
+.sidebar-nav li a:hover {
+    color: #ffcc00;
+    background-color: rgba(255, 204, 0, 0.1);
+}
+
+
+/* --- 5. FILTRI SIDEBAR  --- */
+.btn-luoghi-non-evidenziato:hover { border-left-color: #2e8b57; background: #f0fff4; }
+.btn-persone-non-evidenziato:hover { border-left-color: #b22222; background: #fff5f5; }
+.btn-organizzazioni-non-evidenziato:hover { border-left-color: #4682b4; background: #f0f7ff; }
+.btn-titoli-non-evidenziato:hover { border-left-color: #d4a017; background: #fffdf0; }
+
+
+.evidenziato {
+    font-weight: bold;
+    background-color: #eee !important;
+} 
+
+
+.highlight-luoghi {
+    background-color: #ffeb3b; 
+    border-bottom: 2px solid orange;
+    font-weight: bold;
+}
+
+
+.highlight-persone {
+    background-color: #bbdefb; 
+    border-bottom: 2px solid #2196f3;
+}
+
+
+.highlight-org {
+    background-color: #3177b9 !important; 
+    color: black !important;
+    display: inline; 
+}
+
+
+.highlight-titoli {
+    background-color: #adff2f !important; 
+    color: black !important;
+    display: inline;
+}
+
+
+.highlight-citazioni {
+    background-color: #f97619 !important; 
+    color: black !important;
+    display: inline; 
+}
+
+
+.highlight-ruoli {
+    background-color: #ba20c2 !important; 
+    color: black !important;
+    display: inline; 
+}
+
+
+.highlight-app {
+    background-color: #acffe3 !important; 
+    color: black !important;
+    display: inline; 
+}
+
+
+.highlight {
+    background-color: rgba(255, 255, 0, 0.4) !important; 
+    border-radius: 4px;
+}
+
+
+.selected {
+    background-color: rgba(255, 204, 0, 0.2) !important;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+ #glossario, #info, .sezione-articolo, [id^="bibl_"] {
+    scroll-margin-top: 100px;
+}
+
+.par-evidenziato {
+    background-color: rgba(255, 255, 0, 0.4) !important;
+    transition: background-color 0.3s;
+}
+.selected {
+    background-color: rgba(255, 204, 0, 0.3) !important;
+    border-left: 4px solid orange;
+}
+
+
+/* --- 6. LAYOUT AFFIANCATO SPLIT-SCREEN --- */
+.main-wrapper {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+.page-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    gap: 30px;
+    box-sizing: border-box;
+    align-items: flex-start;
+}
+
+
+.immagine-col {
+    flex: 0 0 45%; 
+    max-width: 45%;
+    position: -webkit-sticky; 
+    position: sticky;         
+    top: 80px;               
+    z-index: 10; 
+}
+
+
+.contenitore-mappa-interattiva {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15); 
+    border-radius: 4px;
+}
+
+
+.foto-interattiva {
+    width: 100% !important;  
+    height: auto !important;
+    max-width: 100%;
+    display: block;
+}
+
+
+.testo-col {
+    flex: 0 0 55%;
+    max-width: 55%;
+    box-sizing: border-box;
+    padding-left: 10px;
+}
+
+
+.label-pagina {
+    display: block;
+    font-weight: bold;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--accent-color);
+    margin-bottom: 20px;
+    font-variant: small-caps;
+}
+
+
+/* --- 7. STILE PARAGRAFO ED EVIDENZIAZIONE --- */
+.paragrafo {
+    padding: 15px;
+    margin-bottom: 15px;
+    background: rgba(255, 255, 255, 0.5); 
+    border-left: 5px solid transparent; 
+    transition: all 0.4s ease;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    text-align: justify;
+}
+
+
+.blocco-bibliografico {
+    scroll-margin-top: 80px; 
+}
+
+
+.drop-link::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: var(--accent-color);
+    transition: width .3s;
+}
+
+
+.drop-link:hover::after {
+    width: 100%;
+}
+
+
+.contenitore-testo {
+    overflow: hidden; 
+}
+
+
+
+.zona-evidenziata {
+    position: absolute;
+    border: 2px dashed transparent;
+    background-color: rgba(241, 196, 15, 0); 
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    pointer-events: none; 
+}
+
+
+.zona-evidenziata.attiva {
+    border-color: #d35400; 
+    background-color: rgba(241, 196, 15, 0.35);
+}
+
+
+.paragrafo:hover, .titolo-articolo:hover {
+    background-color: rgba(241, 196, 15, 0.08);
+    cursor: pointer;
+}
+
+
+/* --- 8. ELEMENTI GLOSSARIO  --- */
+#glossario {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+
+.glossario-lista {
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+
+#glossario button[class^="drop-glossario"] {
+    background-color: white !important;
+    color: #2c3e50; 
+    border: 1px solid #ddd;
+    padding: 12px 20px;
+    width: 100%;
+    text-align: left;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    transition: all 0.3s ease;
+}
+
+
+#glossario button[class^="drop-glossario"]:hover {
+    background-color: #ff9c4a !important;
+    border-color: var(--accent-color);
+}
+
+
+[id^="contenuto-"] {
+    display: none;
+    background: #ffffff;
+    padding: 10px;
+    border: 1px solid #eee;
+    margin-bottom: 15px;
+}
+
+
+.contenuto-org, .contenuto-luo {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-top: none;
+    padding: 15px;
+    border-radius: 0 0 5px 5px;
+}
+
+
+.contenuto-org ul, .contenuto-luo ul {
+    list-style: none;
+    padding-left: 10px;
+}
+
+
+.contenuto-org li, .contenuto-luo li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+    color: var(--text-color);
+}
+
+
+/* --- 9. NOTIZIE  --- */
+.sezione-news {
+    background-color: #fdfdfd;
+    padding: 50px;
+    margin-top: 40px;
+    border-top: 3px solid #ff6600; 
+    scroll-margin-top: 80px; 
+}
+
+
+.titolo-notizie {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    color: #333;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+
+.notizia-box {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    line-height: 1.6;
+}
+
+
+.news-footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 0.9em;
+    font-style: italic;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+
+/* --- 10. ELEMENTI SPECIFICI TEI  --- */
+.cont-pers { color: #b22222; font-weight: bold; border-bottom: 1px dashed #b22222; }
+.cont-luoghi { color: #2e8b57; font-style: italic; }
+.cont-org { color: #4682b4; text-transform: uppercase; font-size: 0.9em; }
+
+
+.asterisco {
+    vertical-align: super;
+    font-size: 0.7em;
+    color: #d4a017;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* --- 11. NUVOLETTA AL PASSAGGIO DEL MOUSE  --- */
+[data-tooltip] {
+    position: relative;
+    cursor: help;
+    border-bottom: 1px dashed rgba(0,0,0,0.3);
+    color: inherit; 
+}
+
+[data-tooltip]::before {
+    content: '';
+    position: absolute;
+    bottom: 125%; 
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 10px 10px 0 10px; 
+    border-style: solid;
+    border-color: #2c3e50 transparent transparent transparent; 
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+    z-index: 10000;
+}
+
+[data-tooltip]::after {
+    content: attr(data-tooltip); 
+    position: absolute;
+    bottom: 155%; 
+    left: 50%;
+    transform: translateX(-50%);
+    
+    /* STILE VISIVO DELLA NUVOLA */
+    background-color: #345a80; 
+    color: #ffffff;
+    padding: 10px 18px; 
+    font-size: 12px; 
+    font-family: 'Georgia', serif; 
+    line-height: 1.5;
+    text-align: center;
+    width: 200px; 
+    z-index: 9999;
+    box-shadow: 0px 6px 12px rgba(0,0,0,0.25); 
+    border-radius: 50px 50px 50px 10px; 
+    white-space: normal; 
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+[data-tooltip]:hover::before,
+[data-tooltip]:hover::after {
+    opacity: 1;
+    pointer-events: auto;
+}
+[data-tooltip]:hover::after {
+    transform: translateX(-50%) translateY(-5px);
+}
+[data-tooltip]:hover::before {
+    transform: translateX(-50%) translateY(-5px);
+}
+
+
+
+/* --- 12. ANIMAZIONE FLUIDA  --- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- 13. RESPONSIVE --- */
+@media (max-width: 1000px) {
+    .page-container { 
+        flex-direction: column;
+    .immagine-col { 
+        position: static; 
+        width: 100%; 
+    }
+}
+}

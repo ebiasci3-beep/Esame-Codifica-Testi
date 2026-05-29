@@ -1,0 +1,1705 @@
+<?xml version="1.0" encoding="utf-8" ?> <!-- Intestazione XML, PROCESSING INSTRUCTION -->
+<?xml-stylesheet type="text/xsl" href="stile.xml "?>
+<!DOCTYPE TEI SYSTEM "tei_all.dtd">
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+
+    <!-- Header: elemento che raccoglie i metadati descrittivi dei documenti TEI -->
+    <teiHeader xml:lang="it">
+            <!-- File Description: Descrizione del file obbligatoria, info bibliografiche necessarie x descrivere il file digitale -->
+        <fileDesc> 
+            <titleStmt>
+                <title xml:id="NOgloss1"> Progetto Codifica di Testi </title>
+                </titleStmt>
+                <editionStmt>
+                    <edition>
+                        <date> 2026</date>
+                    </edition>
+                        <respStmt>
+                            <resp>Progetto universitario codificato da:</resp>
+                            <name xml:id="EB">
+                                <forename> Emanuele </forename>
+                                <surname> Biasci</surname>
+                            </name>
+                        </respStmt>
+                        <respStmt xml:id="Professore">
+                            <resp>Professore coordinatore del progetto:</resp>
+                            <persName>
+                                <forename>Angelo</forename>
+                                <forename>Mario</forename>
+                                <surname>Del Grosso</surname>
+                            </persName>
+                        </respStmt>
+                </editionStmt>
+                <publicationStmt xml:id="pubProg">
+                    <publisher>Università di Pisa</publisher>
+                    <pubPlace>Pisa</pubPlace>
+                    <date>2026</date>
+                    <availability status="free">
+                        <p>Libera</p>
+                    </availability>
+                </publicationStmt>
+                <sourceDesc>
+                    <biblStruct>  <!-- biblstruct: citazione bibliografica strutturata, in livelli gerarchici -->
+                        <analytic xml:id="Articolo_1">
+                            <title level="a">Emigrazione e classi dirigenti</title>
+                            <textLang mainLang="it">Italiano</textLang>
+                        </analytic>
+                        <analytic xml:id="Articolo_2">
+                            <title level="a">Le classi povere e lo Stato Italiano</title>
+                            <textLang mainLang="it">Italiano</textLang>
+                        </analytic>
+                        <analytic xml:id="Bibliografia">
+                            <title level ='a'>Bibliografia</title>
+                            <textLang mainLang="it">Italiano</textLang>
+                        </analytic>
+
+                        <analytic xml:id="Notizie">
+                            <title level ='a'>Notizie</title>
+                            <textLang mainLang="it">Italiano</textLang>
+                        </analytic>
+                        <monogr>
+                            <title level ="j" xml:id="Nogloss2">La Rassegna Settimanale di Politica, Scienze, Lettere ed Arti</title>
+                            <idno type="url">https://rassegnasettimanale.animi.it/</idno>
+                            <textLang mainLang="it">Italiano</textLang>
+                            <respStmt>
+                                <resp>Proprietari e direttori</resp>
+                                <name>Leopoldo Franchetti</name>
+                                <name>Sidney Sonnino</name>
+                            </respStmt>
+                            <imprint>
+                                <publisher>Tipografia di G.Barbera</publisher>
+                                <pubPlace>Roma</pubPlace>
+                                <date when="1879-03-23"> 23 marzo 1879</date>
+                                <date when="1879-06-08"> 08 giugno 1879</date>
+                            </imprint>
+                            <!-- biblscope: serve per indicare l'esatta collocazione di un brano all'interno di un contenitore più grande.-->
+                            <biblScope unit="volume">3</biblScope>
+                            <biblScope unit="issue">64</biblScope>
+                            <biblScope unit="page" corresp="Articolo_1">213-215</biblScope>
+                            <biblScope unit="issue">75</biblScope>
+                            <biblScope unit="page" corresp="Articolo_2">429-431</biblScope>
+                            <biblScope unit="issue">77</biblScope>
+                            <biblScope unit="page" corresp="Bibliografia">485-486</biblScope>
+                            <biblScope unit="issue">70</biblScope>
+                            <biblScope unit="page" corresp="Notizie">352</biblScope>
+                        </monogr>
+                    </biblStruct>
+
+                    <!-- Lista per tutte le persone -->
+                    <listPerson>
+
+                        <person xml:id="SS">
+                            <persName>
+                                <forename>Sidney</forename>
+                                <surname>Sonnino</surname>
+                            </persName>
+                            <birth when="1847-03-11">
+                                <placeName>Pisa</placeName>
+                            </birth>
+                            <death when="1922-11-24">
+                                <placeName>Roma</placeName>
+                            </death>
+                            <occupation>Politico, economista e saggista</occupation>
+                        </person>
+
+                        <person xml:id="LF">
+                            <persName>
+                                <forename>Leopoldo</forename>
+                                <surname>Franchetti</surname>
+                            </persName>
+                            <birth when="1847-05-31">
+                                <placeName>Livorno</placeName>
+                            </birth>
+                            <death when="1917-11-04">
+                                <placeName>Roma</placeName>
+                            </death>
+                            <occupation>Politico ed economista</occupation>
+                        </person>
+
+                        <person xml:id="WS">
+                            <persName>
+                                <forename>William</forename>
+                                <surname>Shakespeare</surname>
+                            </persName>
+                            <birth when="1560-04">
+                                <placeName>Stratford-upon-Avon</placeName>
+                            </birth>
+                            <death when="1616-04-23">
+                                <placeName>Stratford-upon-Avon</placeName>
+                            </death>
+                            <occupation>Drammaturgo e poeta</occupation>
+                        </person>
+                    
+                        <person xml:id="SH" role="fictional">
+                            <persName>
+                                <forename>Shyloc</forename>
+                            </persName>
+                            <occupation>Personaggio immaginario</occupation>
+                        </person>
+
+                        <person xml:id="PA">
+                            <persName>
+                                <forename>Pasquale</forename>
+                                <surname>Antonibon</surname>
+                            </persName>
+                            <birth when="1827-11-22">
+                                <placeName>Nove (Vicenza)</placeName>
+                            </birth>
+                            <death when="1905-09-15">
+                                <placeName>Nove (Vicenza)</placeName>
+                            </death>
+                            <occupation>Politico, imprenditore ceramico e sindaco di Nove</occupation>
+                        </person>
+
+                        <person xml:id="MM">
+                            <persName>
+                                <forename>Marco</forename>
+                                <surname>Minghetti</surname>
+                            </persName>
+                            <birth when="1818-11-18">
+                                <placeName>Bologna</placeName>
+                            </birth>
+                            <death when="1886-12-10">
+                                <placeName>Roma</placeName>
+                            </death>
+                            <occupation>Statista, Presidente del Consiglio, esponente Destra Storica</occupation>
+                        </person>
+
+                        <person xml:id="LL">
+                            <persName>
+                                <forename>Luigi</forename>
+                                <surname>Luzzatti</surname>
+                            </persName>
+                            <birth when="1841-03-11">
+                                <placeName>Venezia</placeName>
+                            </birth>
+                            <death when="1927-03-29">
+                                <placeName>Roma</placeName>
+                            </death>
+                            <occupation>Economista, fondatore di banche popolari, Presidente del Consiglio</occupation>
+                        </person>
+
+                        <person xml:id="ADG">
+                            <persName>
+                                <forename>Achille</forename>
+                                <surname>Del Giudice</surname>
+                            </persName>
+                            <birth when="1819-08-22">
+                                <placeName>San Gregorio Matese</placeName>
+                            </birth>
+                            <death when="1907-08-02">
+                                <placeName>San Gregorio Matese</placeName>
+                            </death>
+                            <occupation>Politico, possidente, Senatore del Regno d'Italia</occupation>
+                        </person>
+
+                        <person xml:id="VES">
+                            <persName>
+                                <forename>Vittorio Emanuele</forename>
+                                <surname>di Savoia</surname>
+                            </persName>
+                            <birth when="1820-03-14">
+                                <placeName>Torino</placeName>
+                            </birth>
+                            <death when="1878-01-09">
+                                <placeName>Roma</placeName>
+                            </death>
+                            <note>Primo Re d'Italia e figura simbolo del Risorgimento</note>
+                        </person>
+
+                        <person xml:id="AM">
+                            <persName>
+                                <forename>Adriano</forename>
+                                <surname>Mari</surname>
+                            </persName>
+                            <birth when="1813-12-03">
+                                <placeName>Firenze</placeName>
+                            </birth>
+                            <death when="1887-06-30">
+                                <placeName>Firenze</placeName>
+                            </death>
+                            <occupation>Politico, avvocato, Ministro di Grazia e Giustizia</occupation>
+                            <note>Esponente della Destra Storica, presiedette la Camera durante il passaggio della capitale a Roma.</note>
+                        </person>
+
+                        <person xml:id="KS">
+                            <persName>
+                                <forename>Karl</forename>
+                                <surname>von Stein</surname>
+                            </persName>
+                            <birth when="1757-10-25">
+                                <placeName>Nassau</placeName>
+                            </birth>
+                            <death when="1831-06-29">
+                                <placeName>Cappenberg</placeName>
+                            </death>
+                            <occupation>Statista e riformatore prussiano</occupation>
+                            <note>Insieme a Hardenberg, avviò le riforme che modernizzarono la Prussia dopo la sconfitta napoleonica.</note>
+                        </person>
+
+                        <person xml:id="KAH">
+                            <persName>
+                                <forename>Karl</forename>
+                                <forename>August</forename>
+                                <surname>von Hardenberg</surname>
+                            </persName>
+                            <birth when="1750-05-31">
+                                <placeName>Essenrode (Hannover)</placeName>
+                            </birth>
+                            <death when="1822-11-26">
+                                <placeName>Genova</placeName>
+                            </death>
+                            <occupation>Statista, diplomatico e Cancelliere di Prussia</occupation>
+                            <note>Proseguì le riforme di Stein, introducendo la libertà di commercio e l'emancipazione civile degli ebrei.</note>
+                        </person>
+
+                        <person xml:id="LG">
+                            <persName>
+                                <forename>Luigi</forename>
+                                <surname>Gualdo</surname>
+                            </persName>
+                            <birth when="1844-07-04">
+                                <placeName>Milano</placeName>
+                            </birth>
+                            <death when="1898-08-31">
+                                <placeName>Parigi</placeName>
+                            </death>
+                            <occupation>Scrittore, poeta e mediatore culturale tra Italia e Francia</occupation>
+                            <note>Esponente della Scapigliatura e precursore del Decadentismo, noto per il romanzo 'Decadenza'.</note>
+                        </person>
+
+                        <person xml:id="AL">
+                            <persName>
+                                <forename>Alphonse</forename>
+                                <surname>Lemerre</surname>
+                            </persName>
+                            <birth when="1838-08-28">
+                                <placeName>Canisy</placeName>
+                            </birth>
+                            <death when="1912-10-15">
+                                <placeName>Parigi</placeName>
+                            </death>
+                            <occupation>Editore e libraio francese</occupation>
+                            <note>Fondatore della celebre casa editrice parigina legata al movimento dei Parnassiani e editore di opere di altissimo pregio bibliografico.</note>
+                        </person>
+
+                        <person xml:id="GB" role="fictional">
+                            <persName>
+                                <forename>Giulio</forename>
+                                <surname>Bardi</surname>
+                            </persName>
+                            <birth when="1811"></birth>
+                            <death when="1892"></death>
+                            <occupation>Nobile fiorentino, conte</occupation>
+                        </person>
+
+                        <person xml:id="EBB" role="fictional">
+                            <persName>
+                                <forename>Elisa</forename>
+                                <surname>Bardi</surname>
+                            </persName>
+                            <death when="1898"></death>
+                            <occupation>Figura della mondanità fiorentina, moglie di Giulio Bardi.</occupation>
+                        </person>
+
+                        <person xml:id="MA" role="fictional">
+                            <persName>
+                                <forename>Massimo</forename>
+                                <surname>d'Astorre</surname>
+                            </persName>
+                            <occupation>Personaggio del romanzo di Luigi Gualdo, corteggiatore di Elisa Bardi.</occupation>
+                        </person>
+
+                        <person xml:id="FG">
+                            <persName>
+                                <forename>Ferdinand</forename>
+                                <surname>Gregorovius</surname>
+                            </persName>
+                            <birth when="1821-01-19">
+                                <placeName>Neidenburg (Prussia)</placeName>
+                            </birth>
+                            <death when="1891-05-01">
+                                <placeName>Monaco di Baviera</placeName>
+                            </death>
+                            <occupation>Storico, scrittore e medievista tedesco</occupation>
+                        </person>
+
+                        <person xml:id="RA">
+                            <persName>
+                                <forename>Riccardo</forename>
+                                <surname>Ambrosi</surname>
+                            </persName>
+                            <occupation>Pubblicista, studioso di amministrazione e collaboratore della Rassegna Settimanale</occupation>
+                        </person>
+
+                        <person xml:id="CC">
+                            <persName>
+                                <forename>Carlo</forename>
+                                <surname>Cipolla</surname>
+                            </persName>
+                            <birth when="1854-09-26">
+                                <placeName>Verona</placeName>
+                            </birth>
+                            <death when="1916-11-23">
+                                <placeName>Verona</placeName>
+                            </death>
+                            <occupation>Storico, accademico e medievista</occupation>
+                            <note>Illustre studioso delle istituzioni medievali italiane, collaboratore di riviste scientifiche e storiche del secondo Ottocento.</note>
+                        </person>
+
+                        <person xml:id="PC">
+                            <persName>
+                                <forename>Parisio</forename>
+                                <surname>da Cereta</surname>
+                            </persName>
+                            <occupation>Cronista e notaio del XIV secolo</occupation>
+                            <note>Autore del 'Chronicon Veronense', fonte primaria per la storia di Verona e del territorio mantovano nel Trecento.</note>
+                        </person>
+
+                        <person xml:id="GBCGUILIARI">
+                            <persName>
+                                <forename>Giovanni</forename>
+                                <forename>Battista</forename>
+                                <forename>Carlo</forename>
+                                <surname>Guiliari</surname>
+                            </persName>
+                            <birth when="1810">
+                                <placeName>Verona</placeName>
+                            </birth>
+                            <death when="1892">
+                                <placeName>Verona</placeName>
+                            </death>
+                            <occupation>Prefetto della Biblioteca Capitolare di Verona, storico ed erudito</occupation>
+                            <note>Massimo esperto della storia bibliografica veronese e custode della Biblioteca Capitolare.</note>
+                        </person>
+
+                        <person xml:id="MASS.1">
+                            <persName>
+                                <forename>Massimiliano </forename>
+                                <surname>d'Asburgo</surname>
+                            </persName>
+                            <birth when="1459"></birth>
+                            <death when="1519"></death>
+                            <occupation>Imperatore del Sacro Romano Impero</occupation>
+                        </person>
+
+                        <person xml:id="CG">
+                            <persName>
+                                <forename>Carlo </forename>
+                                <surname>il Grosso</surname>
+                            </persName>
+                            <birth when="839"></birth>
+                            <death when="888"></death>
+                            <occupation>Imperatore del Sacro Romano Impero e Re d'Italia</occupation>
+                        </person>
+                    </listPerson>
+                        
+                    <!-- Lista per tutti i luoghi -->
+                    <listPlace>
+                        <place xml:id="UD">
+                            <placeName>Udine</placeName>
+                            <location>    
+                                <region type="state">Regno d'Italia</region>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Capoluogo del Friuli, annesso al Regno d'Italia nel 1866; importante centro agricolo e strategico del Nord-Est.</desc>
+                        </place>
+
+                        <place xml:id="BRA">
+                            <placeName>Brasile</placeName>
+                            <location>
+                            <!-- tag <bloc>: viene utilizzato per marcare continenti o grandi raggruppamenti di stati -->
+                                <bloc>America del Sud</bloc> 
+                                <country key="BR">Brasile</country>
+                            </location>
+                            <desc>Impero del Brasile (fino al 1889), spesso citato nella Rassegna per questioni legate all'emigrazione italiana e al commercio di materie prime.</desc>
+                        </place>
+
+                        <place xml:id="VIC">
+                            <placeName>Vicenza</placeName>
+                            <location>    
+                                <region type="state">Regno d'Italia</region>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Città del Veneto, spesso citata per le sue istituzioni culturali e la storia locale legata al territorio veneto.</desc>
+                        </place>
+
+                        <place xml:id="USA">
+                            <placeName>America</placeName>
+                            <location>
+                                <bloc>America</bloc>
+                            </location>
+                        </place>
+
+                        <place xml:id="IT">
+                            <placeName>Italia</placeName>
+                            <location>
+                                <bloc>Europa</bloc>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Regno d'Italia; contesto politico e geografico principale della Rassegna Settimanale.</desc>
+                        </place>
+
+                        <place xml:id="PO">
+                            <placeName>Po</placeName>
+                            <location>
+                                <geogName type="river">Fiume Po</geogName>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Principale fiume italiano, citato spesso per le questioni legate alle bonifiche o alle piene nel XIX secolo.</desc>
+                        </place>
+
+                        <place xml:id="Brianza">
+                            <placeName>Brianza</placeName>
+                            <location>
+                                <region type="historical">Brianza</region>
+                                <region type="administrative">Lombardia</region>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Area geografica della Lombardia a nord di Milano, nota per l'industria serica e le ville patrizie.</desc>
+                        </place>
+
+                        <place xml:id="LOM">
+                            <placeName>Lombardia</placeName>
+                            <location>
+                                <region type="administrative">Lombardia</region>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Regione dell'Italia settentrionale, centro economico e industriale del Regno.</desc>
+                        </place>
+
+                        <place xml:id="TOS">
+                            <placeName>Toscana</placeName>
+                            <location>
+                                <region type="administrative">Toscana</region>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Regione dell'Italia centrale; cuore pulsante della vita intellettuale liberale e sede originaria della Rassegna.</desc>
+                        </place>
+
+                        <place xml:id="MZG">
+                            <placeName>Mezzogiorno</placeName>
+                            <location>
+                                <region type="macro-area">Italia Meridionale</region>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Area geografica e storica dell'Italia meridionale, oggetto di intensi studi sociali ed economici da parte dei fondatori della Rassegna Settimanale.</desc>
+                        </place>
+
+                        <place xml:id="BAS">
+                            <placeName>Basilicata</placeName>
+                            <location>
+                                <region type="administrative">Basilicata</region>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Regione del Mezzogiorno, spesso citata per le inchieste sulle condizioni agricole e sociali.</desc>
+                        </place>
+
+                        <place xml:id="GIR">
+                            <placeName>Girgenti</placeName>
+                            <location>
+                                <region type="province">Girgenti</region>
+                                <region type="administrative">Sicilia</region>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Nome storico di Agrigento; distretto minerario di primaria importanza per l'economia dell'epoca.</desc>
+                        </place>
+
+                        <place xml:id="CLT">
+                            <placeName>Caltanissetta</placeName>
+                            <location>
+                                <region type="province">Caltanissetta</region>
+                                <region type="administrative">Sicilia</region>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Provincia siciliana caratterizzata da un'economia basata sull'estrazione dello zolfo.</desc>
+                        </place>   
+
+                        <place xml:id="UK">
+                            <placeName>Inghilterra</placeName>
+                            <location>
+                                <bloc>Europa</bloc>
+                                <country key="GB">Regno Unito</country>
+                            </location>
+                            <desc>Spesso citata come modello di monarchia costituzionale e per le riforme agrarie e industriali.</desc>
+                        </place>
+
+                        <place xml:id="IRL">
+                            <placeName>Irlanda</placeName>
+                            <location>
+                                <bloc>Europa</bloc>
+                                <country key="IE">Irlanda</country>
+                            </location>
+                            <desc>All'epoca parte del Regno Unito; citata per le tensioni agrarie e i conflitti sociali legati alla proprietà della terra.</desc>
+                        </place>   
+
+                        <place xml:id="PR">
+                            <placeName>Prussia</placeName>
+                            <location>
+                                <country>Regno di Prussia</country>
+                                <region type="state">Impero Tedesco</region>
+                            </location>
+                            <desc>Stato guida dell'unificazione tedesca, citato nella Rassegna come modello di amministrazione pubblica, sistema educativo e riforme agrarie.</desc>
+                        </place>
+
+                        <place xml:id="Como_Lago">
+                            <placeName>Lago di Como</placeName>
+                            <location>
+                                <geogName type="lake">Lago di Como</geogName>
+                                <region type="administrative">Lombardia</region>
+                                <country key="IT">Italia</country>
+                                <geo>45.9833 9.2500</geo>
+                            </location>
+                            <desc>Importante bacino lacustre della Lombardia, citato in contesti geografici, turistici o legati alla navigazione interna.</desc>
+                        </place>
+
+                        <place xml:id="FI">
+                            <placeName>Firenze</placeName>
+                            <location>
+                                <settlement type="city">Firenze</settlement>
+                                <region type="administrative">Toscana</region>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Città toscana, prima sede storica e centro di redazione della Rassegna Settimanale, fulcro di una vivace comunità intellettuale post-unitaria.</desc>
+                        </place>
+
+                        <place xml:id="IND">
+                            <placeName>India</placeName>
+                            <location>
+                                <bloc>Asia</bloc>
+                                <country key="IN">India</country>
+                            </location>
+                            <desc>Vasto territorio dell'Asia meridionale, all'epoca sotto il dominio dell'Impero britannico; citato per l'analisi dei commerci internazionali e delle dinamiche coloniali globali.</desc>
+                        </place>
+
+                        <place xml:id="EUR">
+                            <placeName>Europa</placeName>
+                            <location>
+                                <bloc>Europa</bloc>
+                            </location>
+                            <desc>Continente d'origine della testata, i cui Stati nazionali (in particolare Regno Unito, Francia e Germania) rappresentano per la Rassegna il costante modello di riferimento economico, industriale e costituzionale.</desc>
+                        </place>
+
+                        <place xml:id="VR">
+                            <placeName>Verona</placeName>
+                            <location>
+                                <region type="administrative">Veneto</region>
+                                <country key="IT">Italia</country>
+                            </location>
+                            <desc>Città d'arte e di studi storici; sede della prestigiosa Biblioteca Capitolare. Nel XIX secolo è un centro fondamentale per la medievistica italiana grazie a figure come G.B.C. Giuliari.</desc>
+                        </place>
+                    </listPlace>
+
+                    <!-- Lista per tutte le organizzazioni e istituzioni  -->
+                    <listOrg>
+                        <org xml:id="Camera_Dep">
+                            <orgName>Camera dei Deputati</orgName>
+                            <desc>Ramo elettivo del Parlamento del Regno d'Italia, con sede a Palazzo Montecitorio.</desc>
+                            <location>
+                            <placeName>Roma</placeName>
+                            </location>
+                        </org>
+
+                        <org xml:id="GOV">
+                            <orgName>Governo del Regno d'Italia</orgName>
+                            <desc>Organo detentore del potere esecutivo, composto dal Presidente del Consiglio e dai Ministri.</desc>
+                        </org>
+                        
+                        <org xml:id="AAU">
+                            <orgName>Associazione Agraria di Udine</orgName>
+                            <desc>Ente fondato per il miglioramento delle tecniche di coltivazione e la tutela dei proprietari terrieri.</desc>
+                        </org>
+
+                        <org xml:id="Stato_IT">
+                            <orgName>Stato Italiano</orgName>
+                            <desc>L'apparato burocratico e politico del Regno d'Italia.</desc>
+                        </org>
+
+                        <org xml:id="Dep_Prov">
+                            <orgName>Deputazione Provinciale</orgName>
+                            <desc>Organo esecutivo del consiglio provinciale nel Regno d'Italia, con competenze su strade, istruzione e assistenza.</desc>
+                        </org>
+
+                        <org xml:id="Chiesa_IE">
+                            <orgName>Chiesa Cattolica Irlandese</orgName>
+                            <desc>Istituzione religiosa e sociale in Irlanda, storicamente legata alle rivendicazioni nazionali e alla difesa dei diritti dei fittavoli.</desc>
+                            <location>
+                            <country key="IE">Irlanda</country>
+                            </location>
+                        </org>
+
+                        <org xml:id="MDE"> 
+                            <orgName>Ministero degli Affari Esteri e della Cooperazione Internazionale</orgName>
+                        </org>
+
+                        <org xml:id="PARL">
+                            <orgName>Parlamento del Regno</orgName>
+                            <desc>Organo legislativo bicamerale composto dal Senato del Regno e dalla Camera dei Deputati.</desc>
+                            <location>
+                            <placeName>Roma</placeName>
+                            </location>
+                        </org>
+
+                        <org xml:id="PPP">
+                            <orgName>Papato</orgName>
+                            <orgName type="synonym">Santa Sede</orgName>
+                            <desc>Sede del governo della Chiesa Cattolica.</desc>
+                            <location>
+                            <placeName>Roma (Vaticano)</placeName>
+                            </location>
+                        </org>
+                    </listOrg>
+
+                </sourceDesc>
+        </fileDesc>
+        <!-- Profile Description: modulo facoltativo all'interno dell'header-->
+        <profileDesc>
+            <langUsage>
+                <language ident="it"> Italiano</language>
+            </langUsage>
+            <textDesc>
+                <channel mode="w" />
+                <constitution type="composite" />
+                <derivation type="original" />
+                <domain> Politica e cultura </domain>
+                <factuality type="mixed"> Contenuto informativo e di intrattenimento</factuality>
+                <interaction type="partial" /> <!-- Discorso diretto riportato nel primo articolo a pag.213 (Volume3, fascicolo 64) -->
+                <preparedness type="revised" />
+                <purpose type="inform">Rivista informativa e educativa su politica, scienze e arti</purpose>
+            </textDesc>
+        </profileDesc>
+    </teiHeader>
+
+    <facsimile>
+
+        <!-- Articolo 1, prima pagina -->
+        <surface xml:id="emi1">
+
+            <graphic url='IMG/emigrazione1.png' width='556.4px' height='830.4px'/>
+            <zone ulx="3" uly="108" lrx="268" lry="143" xml:id="tit-emi"/>
+            <zone ulx="1" uly="144" lrx="270" lry="293" xml:id="par1-emi"/>
+            <zone ulx="5" uly="296" lrx="274" lry="545" xml:id="par2-emi"/>
+            <zone ulx="6" uly="548" lrx="273" lry="801" xml:id="par3-emi"/>
+            <zone ulx="279" uly="114" lrx="549" lry="172" xml:id="par4-emi"/>
+            <zone ulx="283" uly="174" lrx="551" lry="286" xml:id="par5-emi"/>
+            <zone ulx="280" uly="287" lrx="548" lry="801" xml:id="par6-emi"/>
+
+        </surface>
+
+        <!-- Articolo 1,seconda pagina -->
+        <surface xml:id="emi2">
+
+            <graphic url='IMG/emigrazione2.png' width='567.4px' height='805.4px'/>
+            <zone ulx="23" uly="24" lrx="292" lry="371" xml:id="par1-emi2"/>
+            <zone ulx="18" uly="372" lrx="288" lry="743" xml:id="par2-emi2"/>
+            <zone ulx="299" uly="25" lrx="566" lry="84" xml:id="par3-emi2"/>
+            <zone ulx="297" uly="85" lrx="566" lry="230" xml:id="par4-emi2"/>
+            <zone ulx="297" uly="232" lrx="565" lry="348" xml:id="par5-emi2"/>
+            <zone ulx="295" uly="352" lrx="565" lry="657" xml:id="par6-emi2"/>
+            <zone ulx="293" uly="660" lrx="565" lry="775" xml:id="par7-emi2"/>
+            <zone ulx="10" uly="748" lrx="287" lry="796" xml:id="nota1-emi"/>
+            <zone ulx="299" uly="782" lrx="459" lry="797" xml:id="nota2-emi"/>
+
+        </surface>
+
+        <!-- Articolo 1,terza pagina -->
+        <surface xml:id="emi3">
+
+            <graphic url='IMG/emigrazione3.png' width='559.4px' height='802.4px'/>
+            <zone ulx="7" uly="29" lrx="280" lry="256" xml:id="par1-emi3"/>
+            <zone ulx="8" uly="261" lrx="283" lry="406" xml:id="par2-emi3"/>
+            <zone ulx="9" uly="410" lrx="285" lry="672" xml:id="par3-emi3"/>
+            <zone ulx="287" uly="29" lrx="557" lry="247" xml:id="par4-emi3"/>
+            <zone ulx="288" uly="248" lrx="558" lry="523" xml:id="par5-emi3"/>
+            <zone ulx="6" uly="677" lrx="287" lry="800" xml:id="note-emi3"/>
+
+        </surface>
+
+        <!-- Articolo 2,prima pagina -->
+        <surface xml:id="classi1">
+
+            <graphic url='IMG/classipovere1.png' width='569.4px' height='809.4px'/>
+            <zone ulx="7" uly="96" lrx="275" lry="136" xml:id="tit-classi"/>
+            <zone ulx="7" uly="137" lrx="279" lry="700" xml:id="par1-classi"/>  
+            <zone ulx="4" uly="702" lrx="275" lry="755" xml:id="par2-classi" />
+            <zone ulx="283" uly="103" lrx="556" lry="269" xml:id="par3-classi"/>
+            <zone ulx="281" uly="271" lrx="559" lry="441" xml:id="par4-classi"/>
+            <zone ulx="279" uly="444" lrx="551" lry="566" xml:id="par5-classi"/>
+            <zone ulx="279" uly="566" lrx="550" lry="801" xml:id="par6-classi"/>
+            <zone ulx="7" uly="757" lrx="202" lry="794" xml:id="note-classi"/>
+
+        </surface>
+
+        <!-- Articolo 2,seconda pagina -->
+        <surface xml:id="classi2">
+
+            <graphic url='IMG/classipovere2.png' width='431.4px' height='643.4px'/>
+            <zone ulx="19" uly="36" lrx="231" lry="185" xml:id="par1-classi2"/>
+            <zone ulx="14" uly="188" lrx="223" lry="377" xml:id="par2-classi2"/>
+            <zone ulx="15" uly="380" lrx="224" lry="492" xml:id="par3-classi2"/>
+            <zone ulx="15" uly="496" lrx="225" lry="607" xml:id="par4-classi2"/>
+            <zone ulx="16" uly="612" lrx="167" lry="624" xml:id="nota1-classi2"/>
+            <zone ulx="231" uly="36" lrx="428" lry="171" xml:id="par5-classi2"/>
+            <zone ulx="234" uly="172" lrx="428" lry="266" xml:id="par6-classi2"/>
+            <zone ulx="224" uly="265" lrx="429" lry="346" xml:id="par7-classi2"/>
+            <zone ulx="229" uly="344" lrx="431" lry="543" xml:id="par8-classi2"/>
+            <zone ulx="227" uly="542" lrx="431" lry="587" xml:id="par9-classi2"/>
+            <zone ulx="228" uly="593" lrx="376" lry="618" xml:id="nota2-classi2"/>
+        </surface>
+
+        <!-- Articolo 2,terza pagina -->
+        <surface xml:id="classi3">
+
+            <graphic url='IMG/classipovere3.png' width='566.4px' height='815.4px'/>
+            <zone ulx="3" uly="33" lrx="273" lry="68" xml:id="par1-classi3"/>
+            <zone ulx="3" uly="68" lrx="279" lry="500" xml:id="par2-classi3"/>
+            <zone ulx="3" uly="501" lrx="279" lry="652" xml:id="par3-classi3"/>
+
+        </surface>
+
+        <!-- Bibliografia1, prima pagina -->
+        <surface xml:id="biblio1">
+
+            <graphic url='IMG/bibliografia1.png' width='410.4px' height='351.4px'/>
+            <zone ulx="3" uly="5" lrx="404" lry="85" xml:id="tit-biblio1"/>
+            <zone ulx="4" uly="88" lrx="403" lry="344" xml:id="par1-biblio1"/>
+            <zone ulx="23" uly="28" lrx="305" lry="175" xml:id="par2-biblio1"/>
+            <zone ulx="23" uly="178" lrx="304" lry="623" xml:id="par3-biblio1"/>
+            <zone ulx="27" uly="624" lrx="305" lry="796" xml:id="par4-biblio1"/>
+            <zone ulx="309" uly="26" lrx="575" lry="105" xml:id="par5-biblio1"/>
+            <zone ulx="309" uly="107" lrx="579" lry="208" xml:id="par6-biblio1"/>
+
+        </surface>
+
+        <!-- Bibliografia2, seconda pagina -->
+        <surface xml:id="biblio2">
+
+            <graphic url='IMG/bibliografia2.png' width='580.4px' height='812.4px'/>
+            <zone ulx="309" uly="219" lrx="579" lry="254" xml:id="tit-biblio2"/>
+            <zone ulx="307" uly="256" lrx="579" lry="509" xml:id="par1-biblio2"/>
+        
+        </surface>
+
+        <!-- Notizie -->
+        <surface xml:id="notizie">
+            <graphic url='IMG/notizie.png' width='403.4px' height='340.4px'/>
+            <zone ulx="1" uly="26" lrx="403" lry="162" xml:id="par1-notizie"/>
+            <zone ulx="3" uly="163" lrx="403" lry="225" xml:id="par2-notizie"/>
+            <zone ulx="4" uly="228" lrx="400" lry="305" xml:id="bottom-notizie"/>
+
+        </surface>
+    </facsimile>
+
+    <text>
+
+        <!-- ARTICOL0 1 -->
+         <group>
+            <text>
+                <body>
+                    <div type="article" xml:id="articolo_1">
+
+                        <!--PAGINA 1-->
+                        <pb n="1" facs="IMG/emigrazione1.png" />
+                        <cb n="1"/>
+
+                        <head facs="#tit-emi">L'EMIGRAZIONE E LE CLASSI DIRIGENTI IN ITALIA</head>
+
+                        <p n="1" facs="#par1-emi">
+                            <lb n="1"/>Tutti ricordano quella scena di <persName ref="#WS">Shakespeare</persName> in cui la
+                            <lb n="2"/>passione per la fuga della figlia e quella per il furto dei
+                            <lb n="3"/>ducati si urtano, si mescolano, si accavallano, ribollono in<lb n="4" break="no" rend="hyphen"/>sieme nell'animo di <persName ref="#SH">Shylock</persName> per erompere in un monologo
+                            <lb n="5"/>così crudelmente comico nel suo disordine. Vi è tanto vi<lb n="6" break="no" rend="hyphen"/>gorosa l'impronta della natura, che ad ogni momento,
+                            <lb n="7"/>nella vita ordinaria e nella politica, un pensiero, un di<lb n="8" break="no" rend="hyphen"/>scorso udito per caso, ne risveglia nella mente come una
+                            <lb n="9"/>pallida immagine, spogliata, è vero, della passione e del vi<lb n="10" break="no" rend="hyphen"/>gore dell'originale, ma che, in quanto alla confusione ne
+                            <lb n="11"/>riproduce i caratteri con una fedeltà tale, che l'ammira<lb n="12" break="no" rend="hyphen"/>zione per il genio poderoso, creatore di quel tipo, vince la
+                            <lb n="13"/>mente e s'impone ad essa.
+                        </p>
+
+                        <p n="2" facs="#par2-emi">
+                            <lb n="14"/>Il discorso intorno all'emigrazione pronunziato dal<lb n="15" break="no" rend="hyphen"/>l'<roleName>on. </roleName><persName ref="#PA">Antonibon</persName> alla <orgName ref="#Camera_Dep">Camera</orgName>, nella seduta del <date when="1879-02-12">12 febbraio
+                            <lb n="16"/>scorso</date>, lascia la mente un poco incerta intorno al sentimento
+                            <lb n="17"/>e al concetto che l'hanno dettato. L'<roleName>on. </roleName><persName ref="#PA">Antonibon</persName> deplora
+                            <lb n="18"/>il <q>morbo morale</q> dell'emigrazione, ma non risulta chiaro
+                            <lb n="19"/>dal suo discorso quali siano gli elementi che in essa de<lb n="20" break="no" rend="hyphen"/>terminano il carattere morboso. Egli insieme con l'associa<lb n="21" break="no" rend="hyphen"/>zione agraria di <placeName ref="#UD">Udine</placeName>, da un lato, lamenta questa <q>di<lb n="22" break="no" rend="hyphen"/>serzione</q>per la quale i contadini <q>abbandonano le cam<lb n="23" break="no" rend="hyphen"/>pagne improvvisamente; il paese perde braccia e capitali
+                            <lb n="24"/>fruttiferi, si rompono i patti colonici; si stralciano i debiti
+                            <lb n="25"/>coi proprietari, e peggio ancora, la svogliatezza nel lavoro
+                            <lb n="26"/>e la insubordinazione si manifestano in tutti i paesi dove si
+                            <lb n="27"/>è infiltrata questa febbre.</q> Dall'altro lato egli si duole nel
+                            <lb n="28"/>vedere che i contadini <q> emigrano e non conoscono in che
+                            <lb n="29"/>condizione si troveranno, poichè credono alle promesse
+                            <lb n="30"/>degli agenti di emigrazione e chiudono l'occhio ad ogni 
+                            <lb n="31"/>osservazione di chi li invita sulla via di riflettere e di sa<lb n="32" break="no" rend="hyphen"/>pere quel che fanno</q> : lamenta a ragione la disonestà degli
+                            <lb n="33"/>agenti di emigrazione e cita documenti che provano la do<lb n="34" break="no" rend="hyphen"/>lorosa condizione, in cui si trovano pur troppo moltissimi
+                            <lb n="35"/>nostri emigranti nel <placeName ref="#BRA">Brasile</placeName>.
+                        </p>
+
+                        <p n="3" facs="#par3-emi">
+                            <lb n="36"/>Questi due ordini d’inconvenienti sono d’indole ben di<lb n="37" break="no" rend="hyphen"/>versa fra loro : gli uni toccano gli interessi dei proprietari
+                            <lb n="38"/>e dei capitalisti; gli altri, quelli dei contadini. In mate<lb n="39" break="no" rend="hyphen"/>ria di emigrazione questi interessi sono spesso <choice><sic>contradit<lb n="40" break="no" rend="hyphen"/>torii</sic> <corr>contraddittori</corr></choice>, e ci sembra che l'oratore abbia confuso un poco troppo
+                            <lb n="41"/>gli uni e gli altri nella sua comune premura: 
+                            <lb n="42"/><foreign xml:lang="en">My daughter! 0 my ducats! 0 my daughter,</foreign>
+                            <lb n="43"/><q>Mia figlia ! 0 i miei ducati ! 0 mia figlia !</q> Cos'è che fa pian<lb n="44" break="no" rend="hyphen"/>gere l'<roleName>on.  </roleName><persName ref="#PA">Antonibon</persName> e l'<orgName ref="#AAU">associazione agraria di Udine</orgName>? le
+                            <lb n="45"/>sventure dei proprietari, o quelle degli emigranti? la cre<lb n="46" break="no" rend="hyphen"/>scente insubordinazione dei contadini, o le loro sofferenze in
+                            <lb n="47"/>fondo al <placeName ref="#BRA">Brasile</placeName>? La domanda non è oziosa, perchè, a seconda
+                            <lb n="48"/>del danno lamentato, deve mutare la scelta del rimedio. Se si
+                            <lb n="49"/>tratta dell'interesse dei proprietari, l'emigrazione dovrà
+                            <lb n="50"/>impedirsi; se di quello dei contadini, dovrà essere diretta
+                            <lb n="51"/>ed aiutata. Ed è tanto più necessario per l'<roleName>on. </roleName><persName ref="#PA">Antonibon</persName> il chiarire il suo concetto che, secondo quello che avrà 
+                            <lb n="52"/>scelto, egli dovrà pure scegliere fra i due ordini di rimedi
+                            <lb n="53"/>da lui proposti un poco confusamente senza avvertire alla
+                            <lb n="54"/>differenza, anzi al contrasto che li divide, cioè fra il provve<lb n="55" break="no" rend="hyphen"/>dere alla emigrazione<q>in modo che non sia lesa meno<lb n="56" break="no" rend="hyphen"/>mamente la libertà dei nostri cittadini, ma che una larga</q>
+                        </p>
+
+                            <cb n="2"/>
+
+                        <p n="4" facs="#par4-emi">
+                            <lb n="57"/><q>protezione siavi per essi qui e nei luoghi stranieri dove
+                            <lb n="58"/>vanno a formare il nuovo e malaugurato nido</q>; il<q>deci<lb n="59" break="no" rend="hyphen"/>dere la grave questione senza ledere la libertà individua<lb n="60" break="no" rend="hyphen"/>le</q>, oppure il<q>regolare la libertà individuale di emigrare
+                            <lb n="61"/>in altro Stato</q>.
+                        </p>
+
+                        <p n="5" facs="#par5-emi">
+                            <lb n="62"/>E il concetto prescelto dall'oratore aiuterà ad interpre<lb n="63" break="no" rend="hyphen"/>tare che cosa intenda per <q><hi rend="italic">sorvegliare</hi> chi forzatamente è
+                            <lb n="64"/>tratto in inganno da infami speculatori </q>senza <q>togliere
+                            <lb n="65"/>certo la libertà individuale, la libera emigrazione</q> e spie<lb n="66" break="no" rend="hyphen"/>gherà in che cosa debba consistere, secondo l'oratore, il
+                            <lb n="67"/><q><hi rend="italic">proteggere</hi> l'inesperienza</q> degli emigranti <q>perchè non
+                            <lb n="68"/>possano cadere in balìa di tristi e crudeli speculatori</q>.
+                            <lb n="69"/>Finalmente ci aiuterà a conoscere quale dei due progetti
+                            <lb n="70"/>presentati al <orgName ref="#PARL">Parlamento</orgName> preferisca l'oratore, quello degli
+                            <lb n="71"/><roleName>on. </roleName><persName ref="#MM">Minghetti</persName> e <persName ref="#LL">Luzzatti</persName> o quello dell'<roleName>on. </roleName><persName ref="#ADG">Del Giudice</persName>.
+                        </p>
+
+                        <p n="6" facs="#par6-emi">
+                            <lb n="72"/>Non ci saremmo fermati così a lungo sopra questo di<lb n="73" break="no" rend="hyphen"/>scorso, e lo avremmo lasciato dormire nell'<choice><sic>obblio </sic> <corr>oblio </corr></choice>insieme
+                            <lb n="74"/><choice><sic>colle</sic> <corr>con le</corr></choice> tante altre osservazioni e raccomandazioni con cui la
+                            <lb n="75"/><orgName ref="#Camera_Dep">Camera</orgName> inganna gli ozi della discussione dei bilanci, se la
+                            <lb n="76"/>profonda confusione d'idee che vi regna non fosse l'imma<lb n="77" break="no" rend="hyphen"/>gine fedele dello stato della mente di una grandissima
+                            <lb n="78"/>maggioranza delle nostre classi colte ed abbienti intorno
+                            <lb n="79"/>all'emigrazione; e se i concetti espressivi non fossero quelli
+                            <lb n="80"/>più comunemente correnti non solo nella gran massa della
+                            <lb n="81"/>nostra borghesia, ma anche fra la maggioranza delle per<lb n="82" break="no" rend="hyphen"/>sone che appartengono al mondo politico. Ad ogni momento
+                            <lb n="83"/>si sentono discorsi come questo : <q>La emigrazione nei
+                            <lb n="84"/>nostri paesi era ignorata o era una emigrazione tempo<lb n="85" break="no" rend="hyphen"/>ranea. I nostri robusti operai si limitavano a emigrare per
+                            <lb n="86"/>pochi mesi dell'anno nele vicine terre, mentre ora la emi<lb n="87" break="no" rend="hyphen"/>grazione della proporzione di 200 sale alla proporzione in<lb n="88" break="no" rend="hyphen"/>gente di 2000. L'anno scorso, nella sola provincia di <placeName ref="#VIC">Vicenza</placeName>,
+                            <lb n="89"/>abbiamo avuto la totalità di 4111 emigranti verso l'<placeName ref="#USA">America</placeName>.
+                            <lb n="90"/>Questa, come ben vede l'<roleName>onorevole Ministro</roleName>, non è l'emi<lb n="91" break="no" rend="hyphen"/>grazione spontanea, non è quello slancio industriale che
+                            <lb n="92"/>spinge le nostre genti in vergini terre a più effica<lb n="93" break="no" rend="hyphen"/>ce impiego del loro lavoro e del loro capitale.</q> Non
+                            <lb n="94"/>emerge ben chiaro il criterio in virtù del quale l'ora<lb n="95" break="no" rend="hyphen"/>tore giunge alla conclusione che questa <hi rend="italic">non è emigrazione
+                            <lb n="96"/>spontanea, non è quello slancio</hi>, ecc. Forse è il numero degli
+                            <lb n="97"/>emigranti? non <sic>riesciamo</sic>a rendercene conto. Forse l'in<lb n="98" break="no" rend="hyphen"/>tervento degli agenti di emigrazione e dei loro inganni? ce
+                            <lb n="99"/>lo fa credere il vedere l'<roleName>on. </roleName><persName ref="#PA">Antonibon</persName> parlare di chi <hi rend="italic">forzata<lb n="100" break="no" rend="hyphen"/>mente è tratto in inganno</hi>, ecc., e soprattutto l'essere comu<lb n="101" break="no" rend="hyphen"/>nemente addotta questa differenza fra emigrazione spon<lb n="102" break="no" rend="hyphen"/>tanea e non spontanea perchè provocata da agenti. Non
+                            <lb n="103"/>essendo questo argomento di competenza degli avvocati, 
+                            <lb n="104"/>risparmieremo a noi e ai lettori il discutere la misura
+                            <lb n="105"/>dell'irresistibilità che può avere sull'animo umano il con<lb n="106" break="no" rend="hyphen"/>siglio o la promessa di un agente d'emigrazione, e ci limi<lb n="107" break="no" rend="hyphen"/>teremo a constatare un fatto che la maggioranza dei nostri 
+                            <lb n="108"/>lettori avrà poyuyo riscontrare : Il contadino italiano, per re<lb n="109" break="no" rend="hyphen"/>gola generale, quando sta tollerabilmente bene a casa sua,
+                            <lb n="110"/>non lascia il certo per l'incerto, e ci rimane; informino i 
+                            <lb n="111"/>mezzadri toscani. L'<roleName>on. </roleName><persName ref="#PA">Antonibon</persName> asserisce che dalla pro<lb n="112" break="no" rend="hyphen"/>vincia di<placeName ref="#UD">Udine</placeName>partono<q>i più agiati</q> Non è punto im<lb n="113" break="no" rend="hyphen"/>possibile che parta qualche contadino d'indole eccezional<lb n="114" break="no" rend="hyphen"/>mente intraprendente; ma che l'agiatezza sia generale fra
+                            <lb n="115"/>quegli emigranti si concilia male col fatto lamentato poco
+                            <lb n="116"/>dopo dall'oratore, ch'essi<q>stralciano i debiti coi proprietari.</q>
+                        </p>
+
+                        <pb n="2" facs="IMG/emigrazione2.png"/>
+                        <!--PAGINA 2-->
+
+                        <cb n="3"/>
+                        <p n="7" facs="#par1-emi2">
+                            <lb n="117"/>In mezzo all'ignoranza e alla confusione delle idee, è natu<lb n="118" break="no" rend="hyphen"/>rale che finiscano per prevalere nelle menti quei concetti e
+                            <lb n="119"/>quei sentimenti che hanno la loro ragione in qualche inte<lb n="120" break="no" rend="hyphen"/>resse esistente e organizzato : nel nostro caso l'indirizzo
+                            <lb n="121"/>delle menti è stato determinato dall'interesse dei proprietari 
+                            <lb n="122"/>che coll'emigrazione vedono crescere i salari e in generale le
+                            <lb n="123"/>pretese e <q>l'insubordinazione</q> dei contadini. Così è pre<lb n="124" break="no" rend="hyphen"/>valso presso di noi quel sentimento ostile all'emigrazione
+                            <lb n="125"/>che domina nel discorso ora citato, e nel contegno della
+                            <lb n="126"/>cosiddetta opinione pubblica e del governo. Si attribui<lb n="127" break="no" rend="hyphen"/>sce un carattere quasi disonorante a qualunque atto in<lb n="128" break="no" rend="hyphen"/>teso a favorire l'emigrazione. Gli agenti di emigrazione
+                            <lb n="129"/>sono disprezzati e mal visti, non in quanto disonesti, ma
+                            <lb n="130"/>in quanto agenti di emigrazione; finalmente non si ve<lb n="131" break="no" rend="hyphen"/>dono in essa che i rischi e i mali degli inganni degli
+                            <lb n="132"/>agenti e della mala riuscita, pur ttroppo frequente per ciò
+                            <lb n="133"/>che riguarda l'<placeName ref="#IT">Italia</placeName>. Dei vantaggi grandissimi che altri
+                            <lb n="134"/>paesi hanno tratto da una vasta emigrazione<ptr target="#nota1-emi" type="footnote" n="*"/> non si par<lb n="135" break="no" rend="hyphen"/>la. S'ignorano soprattutto i mezzi già sperimentati da
+                            <lb n="136"/>lunghi anni e sopra una larga scala, specialmente dagli <rs type="nationality">Inglesi</rs> e <rs type="nationality">Tedeschi</rs>, per procurare la buona riuscita agli
+                            <lb n="137"/>emigranti, o se si conoscono, si lasciano stare dove sono. A
+                            <lb n="138"/>preoccuparsene si correrebbe rischio di essere confusi dalle
+                            <lb n="139"/>persone a modo <choice><sic>cogli</sic> <corr>con gli</corr></choice> agenti di emigrazione ! I contadini mal
+                            <lb n="140"/>nutriti, male alloggiati, carichi di debiti inesauribili, si tro<lb n="141" break="no" rend="hyphen"/>vano fra gli allettamenti o le promesse, spesso fallaci ma
+                            <lb n="142"/>potenti sulla mente di chi soffrre, degli agenti di emigrazio<lb n="143" break="no" rend="hyphen"/>ne, e il compianto pieno di tenerezza della classe abbiente
+                            <lb n="144"/>sui pericoli del lungo viaggio e delle terre lontane e ignote.
+                            <lb n="145"/>E' facile intendere dietro a chi vadano. 
+                        </p>
+
+                        <p n="8" facs="#par2-emi2">
+                            <lb n="146"/>Il <orgName ref="#GOV">Governo </orgName>rappresenta quella classe stessa e ne partecipa
+                            <lb n="147"/>i sentimenti. Del resto sarebbe costretto a fare come se li par<lb n="148" break="no" rend="hyphen"/>tecipasse, quand'anche vi fosse avverso, perchè <sic>coll</sic>'attuale no<lb n="149" break="no" rend="hyphen"/>stra legislazione, di fronte alla inazione malevola delle classi
+                            <lb n="150"/>dirigenti, si trova <choice><sic>colle</sic> <corr>con le</corr></choice >mani legate contro una condizione di
+                            <lb n="151"/>cose che s'impone ad esso. Con una emigrazione non di<lb n="152" break="no" rend="hyphen"/>retta, abbandonata assolutamente a sè stessa, gli uffici go<lb n="153" break="no" rend="hyphen"/>vernativi vedono innanzi a sè, non un grande interesse <supplied reason="omitted" evidence="context">na<lb n="154" break="no" rend="hyphen"/>zionale</supplied>da promuovere e da aiutare, ma una questione di
+                            <lb n="155"/>affari correnti amministrativi e di seccature di ufficio : ve<lb n="156" break="no" rend="hyphen"/>dono degli italiani all'estero senza occupazione e senza
+                            <lb n="157"/>mezzi di sussistenza, da rimpatriare a spese dello <orgName ref="#Stato_IT">Stato</orgName>. Po<lb n="158" break="no" rend="hyphen"/>sta la questione in questo modo, agiscono conformemente al<lb n="159" break="no" rend="hyphen"/>l'indole e al fine loro in un paese bene ordinato, chiedendo
+                            <lb n="160"/>allo <orgName ref="#Stato_IT">Stato </orgName>di togliere, per quanto possibile, una cagione
+                            <lb n="161"/>d'imbarazzo, di irregolarità amministrativa e di spese.
+                            <lb n="162"/>E lo fanno con tanto più zelo e vigore che il <orgName ref="#MDE">ministero<lb n="163" break="no" rend="hyphen"/>degli esteri</orgName>, principalmente implicato in questa faccen<lb n="164" break="no" rend="hyphen"/>da, ha per lontana tradizione del suo istituto lo sbri<lb n="165" break="no" rend="hyphen"/>gare gli affari correnti, e l'acquetare piuttosto che sod<lb n="166" break="no" rend="hyphen"/>disfare <sic>gl'</sic>interes<unclear reason="faded">s</unclear>i e i diritti dei sudditi italiani all'estero,
+                            <lb n="167"/>col minimo numero possibile di brighe e d'imbarazzi per se.
+                            <lb n="168"/>Così da un lato l'indirizzo delle classi abbienti determina
+                            <lb n="169"/>il bisogno e i reclami degli uffici del governo; questi spingono
+                            <lb n="170"/>vieppiù quelle sulla loro via, e finalmente unu tale avvicen<lb n="171" break="no" rend="hyphen"/>darsi di azioni e di reazioni, si risolve in torrenti di lacri<lb n="172" break="no" rend="hyphen"/>me e di <choice><sic>rettorica</sic> <corr>retorica</corr></choice> versati sulle miserie dei nostri conna<lb n="173" break="no" rend="hyphen"/>zionali emigrati, e si conchiude col sentimento che l'unico
+                            <lb n="174"/>mezzo di salvarli da tante miserie e dagli inganni delle
+                            <lb n="175"/>agenzie di emigrazione è d'impedir loro di partire e di 
+                            <lb n="176"/>nerli a lavorare a casa. E poichè oramai l'impedire aperta<lb n="177" break="no" rend="hyphen"/>mente la partenza solleverebbe troppo scandalo, si cercano
+                        </p>
+
+                        <note facs="#nota1-emi" place="bottom">* La Gran Brettagna dal 1815 al 1875 ha mandato fuori d’Europa 8,286,720 emigranti di cui 5,391,542 agli Stati Uniti. Gli altri nelle variò col onio inglesi.<bibl> (The Colonisation Circular issued Ity her Majesty's Colonial land and emigration commissioners, 1877, p. 8).</bibl></note>
+
+                        <cb n="4"/>
+                        <p n="9" facs="#par3-emi2">
+                            <lb n="178"/>e si propongono tutti i mezzi indiretti di renderla difficile,
+                            <lb n="179"/>e soprattutto si minaccia della disapprovazione e del disprezzo 
+                            <lb n="180"/>di tutta la gente dabbene chi voglia sostituire l'opera be<lb n="181" break="no" rend="hyphen"/>nefica di persone disinteressate agli inganni degli agenti
+                            <lb n="182"/>nell'aiutare l'emigrazione dirigendola.
+                        </p>
+
+                        <p n="10" facs="#par4-emi2">
+                            <lb n="183"/>Intanto, nelle annate scarse, i contadini vengono a re<lb n="184" break="no" rend="hyphen"/>clamare lavoro dai municipi, il governo incoraggia questi a
+                            <lb n="185"/>concederlo, e governo e proprietari non si avvedono che in
+                            <lb n="186"/>questo modo si mettono sulla china che conduce al <term>socia<lb n="187" break="no" rend="hyphen"/>lismo</term>più pericoloso, preparano per l'avvenire pericoli
+                            <lb n="188"/>sempre maggiori per la quiete pubblica e un disordine eco<lb n="189" break="no" rend="hyphen"/>nomico senza limite, <choice><sic>coll</sic> <corr>con l'</corr></choice>'accrescersi indefinito del consumo
+                            <lb n="190"/>improduttivo di capitali per cagione d'ordine pubblico. In<lb n="191" break="no" rend="hyphen"/>tanto la pellagra si estende, la nostra razza si deteriora : 
+                            <lb n="192"/>intanto i semi d'idee sovversive vengono portati dall'estero
+                            <lb n="193"/>in <placeName ref="#IT">Italia</placeName>, e trovano un terreno fecondo in mezzo al ribol<lb n="194" break="no" rend="hyphen"/>lire di quelle popolazioni ignoranti, sofferenti e rinchiuse
+                            <lb n="195"/>entro i confini di una patria ingrata.
+                        </p>
+
+                        <p n="11" facs="#par5-emi2">
+                            <lb n="196"/>L'emigrazione è uno dei pochi mezzi efficaci, se non
+                            <lb n="197"/>a togliere, almeno ad allontanare i pericoli sollevati dalla
+                            <lb n="198"/>questione delle nostre plebi agricole che ingigantisce di<lb n="199" break="no" rend="hyphen"/>nanzi a noi e dinanzi alla quale chiudiamo gli occhi. La emi<lb n="200" break="no" rend="hyphen"/>grazione migliora gradatamente le condizioni fatte ai lavora<lb n="201" break="no" rend="hyphen"/>tori della terra per la diminuita concorrenza delle braccia, 
+                            <lb n="202"/>e, quando bene diretta, può inoltre procurare al paese nuovi
+                            <lb n="203"/>capitali, se gli emigrati ritornano; influenza e sbocchi com<lb n="204" break="no" rend="hyphen"/>merciali all'estero, se si stabiliscono definitivamente nel luogo
+                            <lb n="205"/>di emigrazione.
+                        </p>
+
+                        <p n="12" facs="#par6-emi2">
+                            <lb n="206"/>La parte spettante nell'emigrazione alla classe dirigente
+                            <lb n="207"/>sotto forma, sia di iniziativa privata, sia d'intervento dello <orgName ref="#Stato_IT">Stato</orgName>, ci sembra chiara e determinata dalla natura delle
+                            <lb n="208"/>cose. La classe dirigente dovrebbe, a parer nostro, nella mi<lb n="209" break="no" rend="hyphen"/>sura delle sue forze e comportabilmente coi mezzi di cui
+                            <lb n="210"/>dispone, promuovere l'emigrazione delle plebi procurando
+                            <lb n="211"/>e ponendo a loro disposizione tutte quelle informazioni che
+                            <lb n="212"/>possono facilitar loro la partenza ed aiutarle a scegliere il
+                            <lb n="213"/>luogo di emigrazione più adattato; procurar loro tutte
+                            <lb n="214"/>quelle garanzie e tutti quei vantaggi che possano giovare
+                            <lb n="215"/>alla riuscita della loro impresa, tutelare i loro interessi,
+                            <lb n="216"/>sorvegliare e al bisogno reclamare nei paesi di emigra<lb n="217" break="no" rend="hyphen"/>zione l'esecuzione leale dei patti stabiliti, e nella misura
+                            <lb n="218"/>del possibile, aiutare gli emigranti che presentano garanzie
+                            <lb n="219"/>di lavoro e di ordine, con anticipazioni. Ad ottenere que<lb n="220" break="no" rend="hyphen"/>st'ultimo scopo può cooperare potentemente l'intervento in<lb n="221" break="no" rend="hyphen"/>teressato sia dei governi che desiderano ricevere emigranti sul
+                            <lb n="222"/>loro territorio, sia delle aziende che facciano della coloniz<lb n="223" break="no" rend="hyphen"/>zazione o della emigrazione una vera e propria sorgente
+                            <lb n="224"/>di lucro. Siffatta industria nelle sue varie forme degenera facil<lb n="225" break="no" rend="hyphen"/>mente, per la stessa indole sua, in speculazione disonesta; <unclear reason="illegible_handwriting" cert="low">e</unclear>
+                            <lb n="226"/>perciò deve essere strettamente sorvegliata e devono es<lb n="227" break="no" rend="hyphen"/>serle chieste tutte le garanzie possibili; ma non è disone<lb n="228" break="no" rend="hyphen"/>sta di per se : anzi, convenientemente sorvegliata e discipli<lb n="229" break="no" rend="hyphen"/>nata, può far cooperare il potente istrumento dell'interesse
+                            <lb n="230"/>privato all'opera filantropica del promuovere e dirigere 
+                            <lb n="231"/>l'emigrazione.
+                        </p>
+
+                        <p n="13" facs="#par7-emi2">
+                            <lb n="232"/>Riguardo alla parte che secondo noi dovrebbe spettare
+                            <lb n="233"/>allo <orgName ref="#Stato_IT">Stato</orgName> in questa opera, non possiamo che rimandare il
+                            <lb n="234"/>lettore al progetto di legge presentato alla <orgName ref="#Camera_Dep">Camera</orgName> dagli
+                            <lb n="235"/><roleName>on. </roleName><persName ref="#MM">Minghetti</persName> e <persName ref="#LL">Luzzatti</persName>, il <date when="1878-06-06">6 giugno 1878</date>, ma non ancora di<lb n="236" break="no" rend="hyphen"/>scusso; e il cui testo è stato riprodotto in queste colon<lb n="236" break="no" rend="hyphen"/>ne.<ptr target="#nota2-emi" type="footnote" n="*"/> Su tale proposito vorremmo fare un'osservazione. Ve<lb n="237" break="no" rend="hyphen"/>diamo troppo spesso confuso questo progetto con quello
+                            <lb n="238"/>presentato dall'<roleName>on.</roleName><persName ref="#ADG">Del Giudice</persName> il <date when="1878-06-22">22</date> del medesimo mese, il
+                            <lb n="239"/>quale è informato al concetto esclusivamente negativo d'im<lb n="240" break="no" rend="hyphen"/>pedire le frodi e gli abusi degli agenti di emigrazione, giac<lb n="241" break="no" rend="hyphen"/>
+                        </p>
+
+                        <note facs="#nota2-emi" place="bottom"><bibl>* V. <title rend="italic">Rassegna</title>, Vol. I, n.23, pag. 444.</bibl></note>
+
+                        <pb n="3" facs="IMG/emigrazione3.png"/>
+                        <!--PAGINA 3-->
+
+                        <cb n="5"/>
+                        <p n="14" facs="#par1-emi3">
+                            <lb n="241"/>chè l'articolo riguardante le informazioni e istruzioni da
+                            <lb n="242"/>darsi al governo agli agenti di emigrazione, ci sembra una
+                            <lb n="243"/>concessione fatta per cortesia ai sostenitori di una opinione
+                            <lb n="244"/>diversa, piuttosto che un articolo inteso ad essere applicato
+                            <lb n="245"/>seriamente. <ptr target="#note-emi3" type="footnote" n="*"/> Non abbiamo ormai bisogno di dire perchè
+                            <lb n="246"/>non partecipiamo a tale concetto. Aggiungeremo solamente
+                            <lb n="247"/>che un progetto di legge ristretto in siffatti limiti ha di ne<lb n="248" break="no" rend="hyphen"/>cessità una e<unclear reason="faded">f</unclear>ficacia molto limitata. Da un lato, se lo <orgName ref="#Stato_IT">Stato </orgName>non 
+                            <lb n="249"/>crea organi speciali destinati ad occuparsi di emigrazione, la
+                            <lb n="250"/>sorveglianza degli agenti diventa pressochè illusoria; dall'al<lb n="251" break="no" rend="hyphen"/>tro, se di fronte alle informazioni spesso false degli agenti
+                            <lb n="252"/>inefficacemente sorvegliati e repressi non si pone un servizio
+                            <lb n="253"/>attivo di informazioni esatte e disinteressate, i consigli 
+                            <lb n="254"/>generici di non lasciarsi ingannare, distoglieranno ben di
+                            <lb n="255"/>rado dall’impresa il contadino ormai deciso ad emigrare, e
+                            <lb n="256"/>l’emigrazione continuerà a prendere quelle vie che sole le
+                            <lb n="257"/>sono aperte, cioè le vie suggerite dagli agenti di emigra<lb n="258" break="no" rend="hyphen"/>zione. Del resto la <orgName type="newspaper"><hi rend="italic">Rassegna</hi></orgName> avrà probabilmente occasione
+                            <lb n="259"/>di tornare sull'argomento dei progetti di legge intorno alla
+                            <lb n="260"/>emigrazione. 
+                        </p>
+
+                        <p n="15" facs="#par2-emi3">
+                            <lb n="261"/>Rimane finalmente l'iniziativa privata e filantropica,
+                            <lb n="262"/>quella che dovrebbe fecondare tutto il sistema, eccitare e
+                            <lb n="263"/>completare l’azione dello <orgName ref="#Stato_IT">Stato</orgName>, raccogliendo informazioni
+                            <lb n="264"/>dove lo <orgName ref="#Stato_IT">Stato</orgName> non giunge coi suoi organi, promuovendone
+                            <lb n="265"/>l'azione sia diplomatica, sia giudiziaria, sia legislativa, <sic>col<lb n="266" break="no" rend="hyphen"/>l'</sic> avvertirlo delle violazioni della legislazione vigente, dei 
+                            <lb n="267"/>suoi difetti e delle sue lacune : promuovendo la forma<lb n="268" break="no" rend="hyphen"/>zione di comitati di ricevimento degli emigrati con la mis<lb n="269" break="no" rend="hyphen"/>sione di consigliarli, di dirigerli, di sottrarli alle frodi, di
+                            <lb n="270"/>sorvegliarli e provvedere nella misura del possibile al loro
+                            <lb n="271"/>collocamento nei paesi d’arrivo; insomma ad accompagnare
+                            <lb n="272"/>con ogni premura l’emigrante fino al suo stabilimento sicuro
+                            <lb n="273"/>e definitivo.
+                        </p>
+
+                        <p n="16" facs="#par3-emi3">
+                            <lb n="274"/>Niuno dei nostri lettori ignora che circa tre anni addietro
+                            <lb n="275"/>è stata creata in <placeName ref="#IT">Italia</placeName> una società di patronato per gli emi<lb n="276" break="no" rend="hyphen"/>granti. Gli scopi principali da essa presi di mira fino adesso
+                            <lb n="277"/>sono stati d'indole piuttosto negativa. Vietandosi ogni 
+                            <lb n="278"/>atto che potesse sembrare un incoraggiamento o un aiuto
+                            <lb n="279"/>all'emigrazione, essa ha atteso principalmente ad avvisare
+                            <lb n="280"/>gli emigranti degli inganni cui andavano incontro, a far
+                            <lb n="281"/>conoscere le frodi e gli abusi degli agenti di emigra<lb n="282" break="no" rend="hyphen"/>zione, e a provocare contro alcuni di questi la debole ed
+                            <lb n="283"/>insufficiente repressione di cui è capace la nostra attuale
+                            <lb n="284"/>legislazione. Finalmente ha atteso alla compilazione di un
+                            <lb n="285"/>progetto di legge sull'emigrazione, consentaneo al suo indi<lb n="286" break="no" rend="hyphen"/>rizzo, molto analogo a quello dell'<roleName>on. </roleName><persName ref="#ADG">Del Giudice</persName> ed al
+                            <lb n="287"/>quale avremmo ad opporre le obiezioni medesime. Sarebbe
+                            <lb n="288"/>altamente da desiderarsi che questa società, superate oramai
+                            <lb n="289"/>le prime prove e fatti i primi passi, si decidesse ad entrare in 
+                            <lb n="290"/>un indirizzo più positivo; ad assumere insomma, in quanto
+                            <lb n="291"/>riguarda l'emigrazione, l'esecuzione degli obblighi e dei do<lb n="292" break="no" rend="hyphen"/>veri della classe abbiente di fronte alle classi povere, e dichia<lb n="293" break="no" rend="hyphen"/>rasse addirittura essere suo compito non solo dare consigli 
+                            <lb n="294"/>timidi e inefficaci ma proteggere e aiutare gli emigranti. 
+                            <lb n="295"/>Certo <choice><sic>colle</sic> <corr>con le</corr></choice> deboli forze di cui dispone, per adesso, potrebbe
+                            <lb n="296"/>fare ben poco nei primi tempi : ma assumendo una posizione
+                        </p>
+
+                        <note facs="#note-emi3" place="bottom">
+                            <p>* Progetto Del Giudice, art. 5 : « Il Governo ha facoltà, quando sia richiesto dalle circostanze, di diramare agli agenti di emigrazione le opportune istruzioni intorno ai luoghi verso cui possono essere diretti gli emigranti.</p>
+                            <p>» Se in onta delle speciali istruzioni ricevute, gli agenti di emigrazione ingannano l’altrui buona fede con artifici, facendo nascere speranze infondate od esagerate, saranno applicate le pene sancite dal Codice penale oltre alla decadenza della lici»iza ed alla perdita della cauzione.</p>
+                            <p>» Il Pubblico Ministero procederà di ufficio sui rapporti dell’ autorità di pubblica sicurezza o sulla denunzia, dell’emigrante, </p>
+                        </note>
+ 
+                        <cb n="6"/>
+                        <p n="17" facs="#par4-emi3">
+                            <lb n="297"/>decisa, col procurarsi avversari e nemici, acquisterebbe amici,
+                            <lb n="298"/>alleati, forze morali e pecuniarie, e guarirebbe dall'a<damage agent="ink_blot"><unclear reason="smudged" cert="medium">n</unclear></damage>emia
+                            <lb n="299"/>che la affligge fin dalla nascita. Dello splendido e glorioso
+                            <lb n="300"/>campo di azione, cui accennammo sopra, potrebbe appena,
+                            <lb n="301"/>nei primi tempi toccare le estreme frontiere, ma la via che
+                            <lb n="302"/>avrebbe aperta innanzi a sè sarebbe dritta, ben tracciata, e
+                            <lb n="303"/>andrebbe lontano. Ci sembra che uno fra i primi scopi che do<lb n="304" break="no" rend="hyphen"/>vrebbe adesso dare alla sua attività sarebbe di procurarsi di<lb n="305" break="no" rend="hyphen"/>rettamente, per mezzo di persone mandate occorrendo appo<lb n="306" break="no" rend="hyphen"/>sta, informazioni precise su quei paesi dove già per ciò che si
+                            <lb n="307"/>conosce, <choice><sic>v'ha</sic> <corr>vi ha</corr></choice>luogo di credere che gli emigranti troveranno
+                            <lb n="308"/>patti vantaggiosi e fedelmente eseguiti, e dare alle notizie così
+                            <lb n="309"/>acquistate la massima diffusione possibile. Per quanto mo<lb n="310" break="no" rend="hyphen"/>desti fossero in principio i risultati ottenuti riguardo alle
+                            <lb n="311"/>estensioni di paese su cui si potrebbero procurare infor<lb n="312" break="no" rend="hyphen"/>mazioni, certo non sarebbero meno modesti dei risultati
+                            <lb n="313"/>ottenuti fin qui. Inoltre gioverebbe sperare che la pronta
+                            <lb n="314"/>accettazione del progetto <persName ref="#MM">Minghetti</persName> e <persName ref="#LL">Luzzatti</persName> servisse a
+                            <lb n="315"/>rendere ancora più efficace l’opera di tale istituzione.
+                         </p>
+
+                         <p n="18" facs="#par5-emi3">
+                            <lb n="316"/>Taluno obietterà che in tal modo l’associazione assume<lb n="317" break="no" rend="hyphen"/>rebbe una grave responsabilità di fronte agli emigranti cui si
+                            <lb n="318"/>dessero consigli. Ma si crede forse possibile di assumere giusti<lb n="319" break="no" rend="hyphen"/>ficatamente l’ambizioso titolo di patroni degli emigranti senza
+                            <lb n="320"/>incorrere in responsabilità, e in responsabilità gravissime ?
+                            <lb n="321"/>Qualunque azione umana implica responsabilità, e chi la teme
+                            <lb n="322"/>rimanga inerte, e soprattutto non si arroghi di aiutare,
+                            <lb n="323"/>consigliare e dirigere. Altri temerà forse il pregiudizio pre<lb n="324" break="no" rend="hyphen"/>valente contro l’emigrazione, il pericolo di esser confusi
+                            <lb n="325"/><choice><sic>cogli</sic> <corr>con gli</corr></choice> agenti di emigrazione. Questi rispetti umani ci sem<lb n="326" break="no" rend="hyphen"/>bra siano fuor di proporzione collo scopo che implica il ti<lb n="327" break="no" rend="hyphen"/>tolo stesso della società. Si tratta di proteggere, di prov<lb n="328" break="no" rend="hyphen"/>vedere alla sorte di migliaia di esseri umani che tentano
+                            <lb n="329"/>una nuova via nella vita in terre sconosciute ad essi; e si
+                            <lb n="330"/>parla del timore della maldicenza ? Quella gente di cui si<lb n="331" break="no" rend="hyphen"/>assume il <hi rend="italic">patronato</hi> non intenderebbe certo se sentisse i suoi
+                            <lb n="332"/>patroni addurre questi fra i motivi determinanti dei  loro
+                            <lb n="333"/>provvedimenti. Le necessità e le sofferenze delle nostre
+                            <lb n="334"/>masse, hanno un che di ineluttabile, di brutale che si con<lb n="335" break="no" rend="hyphen"/>cilia poco con queste delicatezze e con questi riguardi. Con<lb n="336" break="no" rend="hyphen"/>viene che se ne persuadano coloro che ambiscono la gloria
+                            <lb n="337"/>difficile e dura di guidare e di moderare le classi inferiori
+                            <lb n="338"/>nella lotta <choice><sic>colla</sic><corr>con la</corr></choice>quale esse cercano il miglioramento della
+                            <lb n="339"/>loro sorte. 
+                        </p>
+                    </div>
+
+                    <!-- ARTICOL0 2 -->
+                    <div type="article" xml:id="articolo_2">
+                    <!--PAGINA 1-->
+                        <pb n="4" facs="IMG/classipovere1.png" />
+                        <cb n="7"/>
+
+                        <head facs="#tit-classi">LE CLASSI POVERE E LO STATO ITALIANO</head>
+
+                        <p n="1" facs="#par1-classi">
+                            <lb n="1"/>Chi si faccia a percorrere le feconde campagne della
+                            <lb n="2"/>bassa valle del <placeName ref="#PO">Po</placeName>, trova una popolazione che davanti a sè
+                            <lb n="3"/>non ha altra prospettiva che quella di morire di pellagra a
+                            <lb n="4"/>casa o di andare a cercare ventura nelle terre lontane di
+                            <lb n="5"/>America <ptr target="#note-classi" type="footnote" n="*"/>. Chi, visitando gli ameni <placeName>colli Lombardi</placeName> e quelli
+                            <lb n="6"/>in specie ubertosissimi della <placeName ref="#Brianza">Brianza</placeName>, domandi notizie di
+                            <lb n="7"/>quella popolazione, apprende che nella sola <placeName ref="#LOM">Lombardia</placeName> oltre
+                            <lb n="8"/>56,000 fanciulli <choice><orig>al disotto</orig><reg>al di sotto</reg></choice>di 14 anni lavorano negli opifici
+                            <lb n="9"/>delle varie industrie tessili con orario uguale a quello de<lb n="10" break="no" rend="hyphen"/>gli adulti <ptr target="#note-classi" type="footnote" n="**"/>. Chi, sperando levarsi dalla vista spettacoli di
+                            <lb n="11"/>tanta <distinct type="archaic">mestizia</distinct> si faccia a visitare la <placeName ref="#TOS">Toscana</placeName>, sente dirsi
+                            <lb n="12"/>che la classe dei <distinct type="archaic">mestizia</distinct>, crescendo oltre misura di numero,
+                            <lb n="13"/>minaccia il sistema della mezzadria e prepara fatti mestis<lb n="14" break="no" rend="hyphen"/>simi <ptr target="#note-classi" type="footnote" n="***"/>. Chi cerchi un rifugio nel <placeName ref="#MZG">Mezzogiorno</placeName> si trova di<lb n="15" break="no" rend="hyphen"/>nanzi un nuovo spettacolo di stenti e di miseria. Ivi i contadini
+                            <lb n="16"/>vivono nella dipendenza assoluta del padrone : se ricevono
+                            <lb n="17"/>un salario, questo è appena <choice><sic>sufficente</sic><corr>sufficiente</corr></choice> per non morire di
+                            <lb n="18"/>fame; se hanno in affitto i terreni, le migliorìe vanno a benefi<lb n="19" break="no" rend="hyphen"/>cio del padrone; se sono addetti alla coltivazione di un fondo,
+                            <lb n="20"/>debbono al proprietario prestazioni fisse gravissime, che
+                            <lb n="21"/>ben di frequente si trasformano in debiti con un interesse
+                            <lb n="22"/>che talvolta oltrepassa il 25 per cento. Questi disgraziati
+                            <lb n="23"/>per l'usura diventano servi del proprietario; ed ogni sfor<lb n="24" break="no" rend="hyphen"/>zo che facciano per migliorare di condizione riesce vano,
+                            <lb n="25"/>perchè il frutto del loro lavoro, sia in forza del contratto
+                            <lb n="26"/>agrario, sia in forza del debito, va sempre a benefizio del
+                            <lb n="27"/>padrone. Nè contro queste prepotenze hanno modo di difen<lb n="28" break="no" rend="hyphen"/>dersi perchè la classe agiata è tutto; domina le <orgName>Opere 
+                            <lb n="29"/>Pie</orgName> e le converte a suo benefizio; comanda sui <orgName>Comuni</orgName> e
+                            <lb n="30"/>i tributi locali fa pesare più sui poveri che sui ricchi; pre<lb n="31" break="no" rend="hyphen"/>vale nelle <orgName ref="#Dep_Prov">Deputazioni Provinciali</orgName> e sanziona tutti gli abusi
+                            <lb n="32"/>degli enti tutelati; costituisce infine l'appoggio naturale dei
+                            <lb n="33"/><roleName>Prefetti</roleName>, dei <roleName>Pretori</roleName> che vogliono tranquillamente godersi il
+                            <lb n="34"/>loro ufficio. La società in quelle province sembra organiz<lb n="35" break="no" rend="hyphen"/>zata a posta per sfruttare l'opera del povero a beneficio del
+                            <lb n="36"/>ricco. E il povero vi è ridotto veramente in <choice><sic>istato</sic><corr>stato</corr></choice> di ab<lb n="37" break="no" rend="hyphen"/>brutimento. Ogni anno, sul far dell'estate, la forte gioventù
+                            <lb n="38"/>abruzzese è obbligata a scendere dai suoi saluberrimi colli
+                            <lb n="39"/>alla campagna romana per guadagnarvi, col rischio della vita, 
+                            <lb n="40"/>un piccolo peculio; in molti paesi della <placeName ref="#BAS">Basilicata</placeName> e della 
+                            <lb n="41"/><placeName ref="#MZG">Terra di Lavoro</placeName> gli stenti della vita spingono i genitori <damage agent="inkblot">a</damage>
+                            <lb n="42"/>speculare sui figli e a coltivare quell'industria che bene a 
+                            <lb n="43"/>ragione fu definita la tratta dei piccoli bianchi; nelle zolfare
+                            <lb n="44"/>delle province di <placeName ref="#GIR">Girgenti</placeName> e di <placeName ref="#CLT">Caltanisetta</placeName> si fa scempio
+                            <lb n="45"/>quotidiano della vita umana obbligando i fanciulli in tene<lb n="46" break="no" rend="hyphen"/>rissima età a lavori che appena possono essere sopportati
+                            <lb n="47"/>dagli adulti; dappertutto poi i rapporti fra la classe agiata
+                            <lb n="48"/>e la classe lavoratrice, sono i rapporti fra gli oppressori e 
+                            <lb n="49"/>gli oppressi. 
+                        </p>
+
+                        <p n="2" facs="#par2-classi">
+                            <lb n="50"/>Chi non abbia visitate quelle province non può farsi un'idea
+                            <lb n="51"/>dell'odio del <hi rend="italic">cafone</hi> contro il <hi rend="italic">galantuomo</hi>. Il contadino vede
+                            <lb n="52"/>nella persona agiata la cagione di tutte le sue sofferenze. Per
+                            <lb n="53"/>uno strano equivoco, il titolo di <roleName>Galantuomo</roleName> decretato dalla
+                            <lb n="54"/>nazione al <persName ref="#VES">primo re d'Italia</persName> fu laggiù un motivo di sospetto, 
+                        </p>
+
+                        <note facs="#note-classi" place="bottom">
+                            <p>* <bibl><title rend="italic">Rassegna</title>, Vol. I, n. 19, p. 346.</bibl></p>
+                            <p>** <bibl><title rend="italic">Rassegna</title>, Vol. III, n. 63, p. 198.</bibl></p>
+                            <p>*** <bibl><title rend="italic">Rassegna</title>, Vol. II, n. 6, p. 89.</bibl></p>
+                        </note>
+
+                        <cb n="8"/>
+                        <p n="3" facs="#par3-classi">
+                            <lb n="55"/>di odio, di disprezzo verso chi ne era insignito. Il <hi rend="italic">cafone</hi>
+                            <lb n="56"/>vedeva nel <persName ref="#VES">Re Galantuomo</persName> il <roleName>Re</roleName> dei « galantuomini ». Il 
+                            <lb n="57"/>brigantaggio dal 1861 al 67 ebbe tutti i caratteri di una sol<lb n="58" break="no" rend="hyphen"/>levazioni delle classi basse contro le classi alte. Reso impos<lb n="59" break="no" rend="hyphen"/>sibile il brigantaggio dalla forza del governo, cominciò la
+                            <lb n="60"/>emigrazione. L'emigrazione, alla pari, del brigantaggio, è
+                            <lb n="61"/>per quella gente un modo di sottrarsi alla tirannia dei ric<lb n="62" break="no" rend="hyphen"/>chi, e non meno del brigantaggio, sia per le ragioni che la
+                            <lb n="63"/>producono, sia per le condizioni che l'accompagnano, è una
+                            <lb n="64"/>vergogna d'Italia. Così anche nelle terre meridionali, in
+                            <lb n="65"/>mezzo a tanta <term style="literary">feracità</term> di suolo, gli stenti della miseria
+                            <lb n="66"/>giungono a tale, da spegnere nel cuore dei genitori l'affetto
+                            <lb n="67"/>per i figli, da mettere in guerra tutta una classe della società
+                            <lb n="68"/>contro un'altra classe. 
+                        </p>
+
+                        <p n="4" facs="#par4-classi">
+                            <lb n="69"/>Queste sono le condizioni delle classi lavoratrici in <placeName ref="#IT">Italia</placeName>.
+                            <lb n="70"/>La necessità di migliorarle sembra evidente. Lo richiede
+                            <lb n="71"/>la giustizia sociale, la quale non consente che in mezzo a
+                            <lb n="72"/>tanti doni della natura, a tanto sorriso di cielo, la ricchezza
+                            <lb n="73"/>si divida così inegualmente per coloro che ugualmente,
+                            <lb n="74"/>hanno contribuito a produrla. Lo richiede l'interesse delle
+                            <lb n="75"/>classi agiate, perchè i proletari vanno sempre più acqui<lb n="76" break="no" rend="hyphen"/>stando col sentimento delle loro sofferenze il sentimento
+                            <lb n="77"/>della loro forza, e potrebbero prendere aspra vendetta di
+                            <lb n="78"/>chi oggi sfrutta senza compenso le loro fatiche. Lo richiede
+                            <lb n="79"/>la politica dello <orgName ref="#Stato_IT">Stato</orgName>, perchè la società civile è un organis<lb n="80" break="no" rend="hyphen"/>mo, e quando in un organismo una parte soffre, tutte le
+                            <lb n="81"/>altre ne sentono <term style="formal">detrimento</term>. C'è in <placeName ref="#IT">Italia</placeName> troppa gente che
+                            <lb n="82"/>sta male, perchè possano essere tranquilli quelli che stanno
+                            <lb n="83"/>bene e possa prosperare lo <orgName ref="#Stato_IT">Stato</orgName>. 
+                        </p>
+
+                        <p n="5" facs="#par5-classi">
+                            <lb n="84"/>Eppure in diciannove anni di esistenza lo <orgName ref="#Stato_IT">Stato italiano</orgName>
+                            <lb n="85"/>non ha ancora fatto nulla per migliorare le condizioni 
+                            <lb n="86"/>delle classi lavoratrici ! Egli, senza dubbio, ha fatto mostra
+                            <lb n="87"/>di molta attività; ha abolito la <term type="legal" subtype="economic">mano-morta</term>, riordinato 
+                            <lb n="88"/>tutto il sistema ereditario, liberato la proprietà dai vincoli
+                            <lb n="89"/>che l'inceppavano, diffuso l'insegnamento scientifico, aperto
+                            <lb n="90"/>dappertutto strade, ferrovie, canali; ma con tutti questi
+                            <lb n="91"/>provvedimenti ha <choice><sic>aumentata</sic><corr>aumentato</corr></choice> e meglio distribuita la ric<lb n="92" break="no" rend="hyphen"/>chezza nella cerchia delle classi agiate; non ha giovato in 
+                            <lb n="93"/>nulla alle classi inferiori. Il bene di queste classi non ha 
+                            <lb n="94"/>mai fatto parte dei suoi obiettivi.
+                        </p>
+
+                        <p n="6" facs="#par6-classi">
+                            <lb n="95"/>Una bella occasione per giovare alle classi povere <choice><sic>sarebbesi</sic><corr>sarebbe si</corr></choice>
+                            <lb n="96"/>offerta nell'abolizione della <term type="legal" subtype="economic">mano-morta</term>. L'<placeName ref="#UK">Inghilterra</placeName> pro <lb n="97" break="no" rend="hyphen"/>fittò nel 1869 della soppressione della <orgName ref="#Chiesa_IE">chiesa officiale d'Ir<lb n="98" break="no" rend="hyphen"/>landa</orgName> per formare con quei beni una nuova classe di
+                            <lb n="99"/>piccoli proprietari; e, autorizzando il <orgName>Tesoro</orgName> a rilasciare
+                            <lb n="100"/>ai fittaiuoli i tre quarti del prezzo dei fondi, (al 4% con
+                            <lb n="101"/>rimborso ratizzato in 64 anni) ottenne che molta parte delle
+                            <lb n="102"/>proprietà della <orgName ref="#Chiesa_IE">Chiesa Irlandese</orgName> diventasse proprietà libera
+                            <lb n="103"/>degli antichi coltivatori. Sopra 5800 lotti di terreno già ven<lb n="104" break="no" rend="hyphen"/>duti, 4000 sono stati dati ai contadini fittaiuoli che prima li
+                            <lb n="105"/>coltivavano senza nemmeno un contratto scritto di <choice><sic>fitto</sic><corr>affitto</corr></choice>. Da
+                            <lb n="106"/>noi invece, nell'abolizione della <term type="legal" subtype="economic">mano-morta</term> non si è voluto
+                            <lb n="107"/>vedere che una questione di finanza e di economia politica uf<lb n="108" break="no" rend="hyphen"/>ficiale; e tutti quei beni hanno finito col cadere nelle mani
+                            <lb n="109"/>di chi era in condizione di pagarne il prezzo : i contadini sono
+                            <lb n="110"/>rimasti nella condizione di prima, e gli abbienti hanno <choice><sic>pro<lb n="111" break="no" rend="hyphen"/>fittato</sic><corr>approfittato</corr></choice> dell'occasione per fare dei buoni affari. L'agricoltura
+                            <lb n="112"/>ci ha rimesso quella ingente somma di capitali che invece
+                            <lb n="113"/>di darsi all'industria agricola si è andata a perdere nel ba<lb n="114" break="no" rend="hyphen"/>ratro dei <hi rend="italic">deficit</hi>annuali del bilancio dello <orgName ref="#Stato_IT">Stato</orgName>. 
+                        </p>
+
+                    <!--PAGINA 2-->
+                        <pb n="5" facs="IMG/classipovere2.png" />
+                        <cb n="9"/>
+
+                        <p n="7" facs="#par1-classi2">
+                            <lb n="115"/>Un'altra occasione per mostrare un pò d'interesse per
+                            <lb n="116"/>le classi povere sarebbe stata la legge sull'obbligo del servi<lb n="117" break="no" rend="hyphen"/>zio militare; ma, mentre <choice><sic>colla</sic><corr>con la</corr></choice> istituzione del volontariato
+                            <lb n="118"/>e con la concessione di fare il servizio dopo gli studi uni<lb n="119" break="no" rend="hyphen"/>versitari si è provveduto agli interessi delle classi agiate, il
+                            <lb n="120"/>nostro ordinamento militare rende, a quanto pare, neces<lb n="121" break="no" rend="hyphen"/>sario che le seconde categorie <choice><sic>sieno</sic><corr>siano</corr></choice>chiamate sotto le armi
+                            <lb n="122"/>nei mesi dell'estate quando ai braccianti delle nostre campa<lb n="123" break="no" rend="hyphen"/>gne si offrono le sole occasioni sicure di fare qualche guada<lb n="124" break="no" rend="hyphen"/>gno, e si fa un'eccezione soltanto per gli studenti delle uni<lb n="125" break="no" rend="hyphen"/>versità, dei licei e degli istituti tecnici. Tutto il sistema tri<lb n="126" break="no" rend="hyphen"/>butario poi, specialmente la tassa di ricchezza mobile ordi<lb n="127" break="no" rend="hyphen"/>nata in modo da gravare molto sui redditi industriali e niente
+                            <lb n="128"/>su quelli del capitale, e quella del macinato, conferma che
+                            <lb n="129"/>il governo non ha mai avuto il sentimento degli interessi 
+                            <lb n="130"/>delle classi basse e che l'interesse delle classi agiate è stato
+                            <lb n="131"/>sempre l'obiettivo della sua politica.
+                        </p>
+
+                        <p n="8" facs="#par2-classi2">
+                            <lb n="132"/>La rivoluzione italiana è stata sfruttata dalle classi agiate; 
+                            <lb n="133"/>per le classi inferiori non è riuscita di alcun beneficio; anzi
+                            <lb n="134"/>siamo indotti a credere che per queste classi, soprattutto in
+                            <lb n="135"/>alcune province, sia stata la causa, talora cosciente tal altra
+                            <lb n="136"/>no, di un vero peggioramento delle loro condizioni. Il macinato,
+                            <lb n="137"/>la ricchezza mobile, la tassa di fuocatico o di famiglia, il
+                            <lb n="138"/>deprezzamento della moneta non compensato da corrisponcdente aumento di salario, l'ordinamento cosiddetto libe<lb n="140" break="no" rend="hyphen"/>rale delle amministrazioni locali che ha accresciuto alle
+                            <lb n="141"/>classi agiate l'importanza politica e il modo di farsi valere,
+                            <lb n="142"/>la <choice><sic>ruina</sic><corr>rovina</corr></choice> stessa del dispotismo che per arte di governo so<lb n="143" break="no" rend="hyphen"/>leva proteggere le plebi contro le classi superiori, sono al<lb n="144" break="no" rend="hyphen"/>trettante ragioni che fanno credere a questo peggioramento.
+                            <lb n="145"/>E questo giudizio sembra confermato dal fatto che la emi<lb n="146" break="no" rend="hyphen"/>grazione, la pellagra, l'impiego dei fanciulli nelle manifat<lb n="147" break="no" rend="hyphen"/>ture e tutti gli altri sintomi di profonde sofferenze sociali,
+                            <lb n="147"/>vannov ogni giorno aumentando di estensione e di inten<lb n="148" break="no" rend="hyphen"/>sità. Ma checchè si pensi di questo peggioramento, è certo
+                            <lb n="149"/>che il risorgimento nazionale non è stato di alcun benefizio
+                            <lb n="150"/>per le classi inferiori; che lo <orgName ref="#Stato_IT">Stato italiano</orgName>, in diciannove
+                            <lb n="151"/>anni di esistenza, non si è mai seriamente preoccupato di mi<lb n="152" break="no" rend="hyphen"/>gliorare le loro condizioni. 
+                        </p>
+
+                        <p n="9" facs="#par3-classi2">
+                            <lb n="153"/>A dare ragione di questa attitudine dello <orgName ref="#Stato_IT">Stato italiano</orgName>
+                            <lb n="154"/>molti negano recisamente che una questione sociale esista
+                            <lb n="155"/>in <placeName ref="#IT">Italia</placeName>. Ognuno ricorda come l'<roleName>on. </roleName><persName ref="#AM">Mari</persName> abbia osato farsi
+                            <lb n="156"/>sostenitore di questo concetto in pieno <orgName ref="#PARL">Parlamento</orgName>. <ptr target="#nota1-classi2" type="footnote" n="*"/> Ma
+                            <lb n="157"/>la verità è, che l'esistenza della questione sociale in <placeName ref="#IT">Italia</placeName>
+                            <lb n="158"/>nonn può essere impugnata che da chi per le sue occupa<lb n="159" break="no" rend="hyphen"/>zioni o per l'azione della vita non ebbe comodo di cono<lb n="160" break="no" rend="hyphen"/>scere le sofferenze di tanta parte delle nostre popolazioni; 
+                            <lb n="161"/>oppure da chi abbia interessi che rimarrebbero offesi dai
+                            <lb n="162"/>provvedimenti diretti a mitigare quelle sofferenze. L'igno<lb n="163" break="no" rend="hyphen"/>ranza e l'egoismo soltanto possono spiegare il fatto di
+                            <lb n="164"/>tanta gente che non sa riscontrare nelle condizioni delle
+                            <lb n="165"/>nostre plebi i termini di una questione sociale.
+                        </p>
+
+                        <p n="10" facs="#par4-classi2">
+                            <lb n="166"/>Altri ammettono che una questione sociale esista in
+                            <lb n="167"/><placeName ref="#IT">Italia</placeName>, ma trovano inutile il preoccuparsene, perocchè le sof<lb n="168" break="no" rend="hyphen"/>ferenze dell'<placeName ref="#IT">Italia</placeName> abbiano in sè qualcosa di fatale nè vi sia
+                            <lb n="169"/>potenza di rimedio che valga a impedirle. Ma la verità è, che
+                            <lb n="170"/>il numero degli infelici nel seno della società può essere più
+                            <lb n="171"/>o meno grande <orig>secondochè</orig> si provveda o no a diminuirlo. E
+                            <lb n="172"/>per diminuire il numero grandissimo di coloro che in <placeName ref="#IT">Italia</placeName>
+                            <lb n="173"/>stanno male, qualcosa c'è da fare, e quello che c'è da fare
+                            <lb n="174"/>non è poco davvero. Ed infatti a rendere migliore la condi<lb n="175" break="no" rend="hyphen"/>zione dei salariati lombardi e napoletani e dei <hi rend="italic">pigionali</hi>
+                            <lb n="176"/>toscani varrebbe moltissimo una legge che facilitasse e rego<lb n="177" break="no" rend="hyphen"/>lasse la emigrazione. A salvare il <placeName ref="#MZG">Mezzodì</placeName> dalla tirannia del
+                            <lb n="178"/>proprietario servirebbe una legge sui contratti agrari che<lb n="179" break="no" rend="hyphen"/>
+                        </p>
+
+                        <note facs="#nota1-classi2" place="bottom">
+                            <p>* Vedi <bibl><title rend="italic">Rassegna</title>, Vol. II, n. 23, p. 391.</bibl></p>
+                        </note>
+
+                        <cb n="10"/>
+                        <p n="11" facs="#par5-classi2">
+                            <lb n="179"/>dichiarasse quali patti sono leciti e quali no. Ad impedire
+                            <lb n="180"/>che le migliorìe eseguite dai fittaiuoli vadano a beneficio del
+                            <lb n="181"/>proprietario ed a far cessare quella vergogna che sono le
+                            <lb n="182"/>abitazioni della bassa valle del <placeName ref="#PO">Po</placeName>,<ptr target="#nota2-classi2" type="footnote" n="*"/> varrebbe una legge che
+                            <lb n="183"/>desse al conduttore il diritto di ripetere dal proprietario,
+                            <lb n="184"/>nonostante ogni patto in contrario, il valore delle migliorie
+                            <lb n="185"/>e le spese fatte per il <choice><orig>riattamento</orig><reg>restauro</reg></choice> delle case rurali. Una legge
+                            <lb n="186"/>che provvedesse sul serio al lavoro dei fanciulli, <ptr target="#nota2-classi2" type="footnote" n="**"/> varrebbe
+                            <lb n="187"/>ad impedire lo strazio di tante giovani vite e a porre un'ar<lb n="188" break="no" rend="hyphen"/>gine ai danni fisici e morali che ne provengono. Una legge
+                            <lb n="189"/>che delle ferite e delle malattie riportate dagli operai sul la<lb n="190" break="no" rend="hyphen"/>voro dichiarasse responsabili, più efficacemente che non fac<lb n="191" break="no" rend="hyphen"/>cia <ref type="law" target="Cod_Civ_1151">l’art. 1151 del Cod. Civ.</ref>, i proprietari, gli <orig>intraprendi<lb n="192" break="no" rend="hyphen"/>tori</orig> e gli ingegneri, <ptr target="#nota2-classi2" type="footnote" n="***"/> salverebbe ogni anno dalla miseria
+                            <lb n="193"/>parecchie centinaia di famiglie.
+                        </p>
+
+                        <p n="12" facs="#par6-classi2">
+                            <lb n="194"/>Altri finalmente riconoscono l'esistenza della questione
+                            <lb n="195"/>sociale, ammettono anche l'utilità di qualche provvedimento, 
+                            <lb n="196"/>ma pensano nondimeno che il meglio è di lasciar correre, 
+                            <lb n="197"/>perchè le riforme sociali sono pericolose per le passioni che
+                            <lb n="198"/>destano, difficili ad attuarsi per i contrasti che ne nascono
+                            <lb n="199"/>e cagione spesso di non lievi disordini. Ma anche qui la
+                            <lb n="200"/>verità è, che le esperienze fatte altrove dimostrano che le 
+                            <lb n="201"/>riforme sociali, quando siano opportunatamente concepite ed
+                            <lb n="202"/>attuate con sentimento di prudenza e <distinct type="archaic">mestizia</distinct> di propo<lb n="203" break="no" rend="hyphen"/>siti, non sovvertono nulla e seono feconde di molto bene, se
+                            <lb n="204"/>non altro, per il male che impediscono. 
+                        </p>
+
+                        <p n="13" facs="#par7-classi2">
+                            <lb n="205"/>Allorchè la <placeName ref="#PR">Prussia</placeName>, dopo le guerre napoleoniche, volendo
+                            <lb n="206"/>iniziare la sua rigenerazione sociale, liberò i servi e le terre
+                            <lb n="207"/>dai vincoli feudali, non dubitò di fare del servo liberato il 
+                            <lb n="208"/>proprietario di un terzo e talvolta della metà del suolo che
+                            <lb n="209"/>coltivava, lasciando soltanto il resto all'antico proprietario; 
+                            <lb n="210"/>e con una magistratura speciale provvide a tutelare i nuovi
+                            <lb n="211"/>proprietari contro gli antichi, e con istituzioni di credito a
+                            <lb n="212"/>mettere quelli in condizione di non dovere ricorrere per
+                            <lb n="213"/>denari a questi. 
+                        </p>
+
+                        <p n="14" facs="#par8-classi2">
+                            <lb n="214"/>Allorchè il <orgName>Parlamento inglese</orgName> nel 1870 volle provve<lb n="215" break="no" rend="hyphen"/>dere alla questione agraria in <placeName ref="#IRL">Irlanda</placeName>, non dubitò di or<lb n="216" break="no" rend="hyphen"/>dinare che il proprietario fosse tenuto a rimborsare al con<lb n="217" break="no" rend="hyphen"/>tadino le migliorìe fatte nel suolo; che fosse nullo il patto
+                            <lb n="218"/>in contrario; che il contadino licenziato senza ragioni de<lb n="219" break="no" rend="hyphen"/>terminate e giustificate avesse diritto a un compenso che
+                            <lb n="220"/>può elevarsi fino al valore di 7 anni di <choice><sic>fitto</sic><corr>affitto</corr></choice>, e con una ma<lb n="221" break="no" rend="hyphen"/>gistratura speciale provvide alla attuazione della legge.
+                            <lb n="222"/>E il medesimo <orgName ref="#PARL">Parlamento</orgName>, fino da quando cominciò a preoc<lb n="223" break="no" rend="hyphen"/>cuparsi delle condizioni fatte alle classi lavoratrici dal mo<lb n="224" break="no" rend="hyphen"/>derno industrialismo, non dubitò mai nè della convenienza
+                            <lb n="225"/>nè della possibilità di tutelare direttamente con minutissime
+                            <lb n="226"/>disposizioni gli interessi dell'operaio e di provvedere con
+                            <lb n="227"/>istit<unclear reason="faded">u</unclear>zioni apposite affinchè quelle disposizioni non rimanes<lb n="228" break="no" rend="hyphen"/>sero lettera morta. E chi adesso si faccia a visitare le cam<lb n="229" break="no" rend="hyphen"/>pagne della <placeName ref="#PR">Prussia</placeName> toccherà con mano i buoni <choice><sic>resultati</sic><corr>risultati</corr></choice>di
+                            <lb n="230"/>quella legislazione agraria;  e chi si faccia a percorrere l'<placeName ref="#IRL">Ir<lb n="231" break="no" rend="hyphen"/>landa</placeName> vedrà che i rapporti fra le varie classi sociali sono
+                            <lb n="232"/>divenuti molto migliori di quelli che esistevano prima del
+                            <lb n="233"/>1870; e chi paragoni lo stato sociale dell'<placeName ref="#UK">Inghilterra</placeName>con
+                            <lb n="234"/>quello di molti altri paesi, troverà che la questione sociale, 
+                            <lb n="235"/>per quanto vivamente dibattuta, non presenta in quel paese
+                            <lb n="236"/>le asprezze che presenta altrove.
+                        </p>
+
+                        <p n="15" facs="#par9-classi2">
+                            <lb n="237"/>La ragione vera per la quale lo <orgName ref="#Stato_IT">Stato Italiano</orgName> non si è
+                            <lb n="238"/>mostrato mai animato da alcun affetto verso le classi infe<lb n="239" break="no" rend="hyphen"/>riori, non è alcuna di quelle che si vanno ordinariamente
+                            <lb n="240"/>adducendo; le quali non sono che pretesti. La vera ragione
+                            <lb n="241"/>è tutt'altra, e val la pena di metterla in evidenza tutta
+                        </p>
+
+                        <note facs="#nota2-classi2" place="bottom">
+                            <p>* <bibl> V. <title rend="italic">Rassegna</title>, Vol. 3, n. 55, p. 42.</bibl></p>
+                            <p>**<bibl> V. <title rend="italic">Rassegna</title>, Vol. 3, n. 63, p. 193.</bibl></p>
+                            <p>*** <bibl> V. <title rend="italic">Rassegna</title>, Vol. 2, n. 26-52, p. 437.</bibl></p>
+                        </note>
+
+                    <!--PAGINA 3-->
+                        <pb n="6" facs="IMG/classipovere3.png" />
+                        <cb n="11"/>
+
+                        <p n="16" facs="#par1-classi3">
+                            <lb n="242"/>la sua nudità, e di insistervi sopra, poichè fino a tanto che
+                            <lb n="243"/>non sia tolta di mezzo, è vana speranza di far qual<lb n="244" break="no" rend="hyphen"/>cosa a favore delle classi lavoratrici.
+                        </p>
+
+                        <p n="17" facs="#par2-classi3">
+                            <lb n="245"/>Il <orgName ref="#GOV">governo</orgName> di una classe fa <choice><sic>gl'</sic> <corr>gli</corr></choice>interessi della classe da
+                            <lb n="246"/>cui emana, ma non gli interessi di altre classi. Il disinte<lb n="247" break="no" rend="hyphen"/>resse è un sentimento eminentemente individuale. Un ricco
+                            <lb n="248"/>potrà fare <choice><sic>gl'</sic> <corr>gli</corr></choice>interessi dei poveri : ma la classe dei ricchi,
+                            <lb n="249"/>a meno che non vi sia obbligata dalla forza, farà sempre
+                            <lb n="250"/>gli interessi dei ricchi e mai quelli dei poveri. Lo spirito 
+                            <lb n="251"/>di classe è necessariamente egoista. I <roleName type="political">ministri prussiani </roleName><persName ref="#KS">Stein</persName> e <persName ref="#KAH">Hardemberg</persName> non sarebbero mai riusciti ad attuare
+                            <lb n="252"/>la riforma agraria da essi ideata se, invece che con un go<lb n="253" break="no" rend="hyphen"/>verno personale, avessero avuto che fare con un <orgName ref="#PARL">parlamento</orgName>
+                            <lb n="254"/>eletto dalla classe agiata. E il <orgName>parlamento inglese</orgName>, sebbene
+                            <lb n="255"/>emani da un popolo che sa l'arte di ssapersi adattare alle cir<lb n="256" break="no" rend="hyphen"/>costanze meglio che qualunque altro, non avrebbe approvata
+                            <lb n="257"/>la legge sull'<placeName ref="#IRL">Irlanda</placeName> del <date when="1870-08-01">1 agosto 1870</date> se il <choice><sic>feniamismo</sic><corr>fenianismo</corr></choice> non
+                            <lb n="258"/>fosse stato in armi e la pace del <placeName ref="#UK">Regno Unito</placeName> compromessa.
+                            <lb n="259"/>Le classi inferiori possono trovare una tutela nel dispoti<lb n="260" break="no" rend="hyphen"/>smo, non la trovano mai nel governo delle sole classi agiate.
+                            <lb n="261"/>Ora il <orgName ref="#GOV">governo italiano</orgName> è appunto il governo delle sole classi
+                            <lb n="262"/>agiate. <orgName>Municipi</orgName>, <orgName>Province</orgName>, <orgName>Opere Pie</orgName>, <orgName ref="#PARL">Parlamento</orgName>, ogni
+                            <lb n="263"/>organo dello <orgName ref="#Stato_IT">Stato</orgName> è nelle mani di quelle classi. La classe
+                            <lb n="264"/>agiata è tutto; le inferiori nulla. Come si può preten<lb n="265" break="no" rend="hyphen"/>dere che lo <orgName ref="#Stato_IT">Stato italiano</orgName>, monopolio delle classi agiate, 
+                            <lb n="266"/>faccia gli interessi delle classi inferiori? Una legge che faci<lb n="267" break="no" rend="hyphen"/>liti e promuova la emigrazione farebbe rialzare i salari ;
+                            <lb n="268"/>una legge dui contratti agrari farebbe diminuire la rendita
+                            <lb n="269"/>netta di molte terre ; una legge sui miglioramenti di fondi
+                            <lb n="270"/>rustici avrebbe per effetto di imporre nuovi obblighi ai
+                            <lb n="271"/>proprietari. Fare <choice><sic>gl'</sic> <corr>gli</corr></choice>interessi delle classi inferiori vuol dire
+                            <lb n="272"/>in primo luogo diminuire i godimenti delle classi superiori. 
+                            <lb n="273"/>Ora un governo che sia l'emanazione diretta ed esclusiva
+                            <lb n="274"/>di queste classi non farà mai niente che possa in qualsiasi
+                            <lb n="275"/>modo riuscire a detrimento delle medesime. La vera ra<lb n="276" break="no" rend="hyphen"/>gione dunque per la quale lo <orgName ref="#Stato_IT">Stato italiano</orgName> si mostra
+                            <lb n="277"/>così indifferente ai gridi di dolore che sorgono dalle classi
+                            <lb n="278"/>inferiori e agisce quasi come se queste non esistessero, di<lb n="279" break="no" rend="hyphen"/>pende tutto dal fatto che esso non è il rappresentante di
+                            <lb n="280"/>tutti gli interessi sociali, ma uno strumento di dominio nelle
+                            <lb n="281"/>mani di una classe.
+                        </p>
+
+                        <p n="18" facs="#par3-classi3">
+                            <lb n="282"/>Trovata la ragione del male, spesso è trovato anche il
+                            <lb n="283"/>rimedio. Se vogliamo seriamente che anche in <placeName ref="#IT">Italia</placeName> si fac<lb n="284" break="no" rend="hyphen"/>cia qualcosa a favore delle classi inferiori, è necessario as<lb n="285" break="no" rend="hyphen"/>solutamente che il <orgName ref="#GOV">Governo</orgName> cessi di essere il monopolio di
+                            <lb n="286"/>una classe, che lo <orgName ref="#Stato_IT">Stato</orgName> diventi realmente il rappresentante
+                            <lb n="287"/>ed il tutore di tutti gli interessi sociali, che nel <orgName ref="#PARL">Parlamento</orgName>
+                            <lb n="288"/>accanto alla voce di chi difende gli interessi dei ricchi sorga
+                            <lb n="289"/>la voce di chi difende <choice><sic>gl'</sic> <corr>gli</corr></choice>interessi dei poveri. E siccome
+                            <lb n="290"/>tutto ciò non si può ottenere se il diritto di prendere parte
+                            <lb n="291"/>alle elezioni non sia concesso a tutti i cittadini, così cre<lb n="292" break="no" rend="hyphen"/>diamo che il suffragio universale e diretto sia una condi<lb n="293" break="no" rend="hyphen"/>zione <hi rend="italic">sine qua non</hi> per iniziare il lavoro lento, paziente,
+                            <lb n="294"/>laborioso di una seria ed efficace legislazione sociale.
+                        </p>
+                    </div>
+
+                    <!-- BIBLIOGRAFIA -->
+
+                    <div type="bibliography" xml:id="biblio1.">
+
+                        <pb n="7" facs="IMG/bibliografia1.png" />
+                        <cb n="12"/>
+
+                        <head>
+                            BIBLIOGRAFIA.
+                            <lb/>
+                            LETTERATURA E STORIA
+                        </head>
+
+                        <div type="biblItem" xml:id="bibl_1">
+                            <head type="#tit-biblio1"> 
+                                <bibl>
+                                    <lb n="1"/><persName role="author" ref="#LG">LUIGI GUALDO</persName> : <title xml:lang="fr"><hi rend="italic">Un Mariage excentrique</hi></title>. - <pubPlace>Paris</pubPlace>, <publisher ref="#AL">Alphonse 
+                                    <lb n="2" break="no" rend="hyphen"/>Lemerre</publisher>, éditeur, <date when="1879">1879</date>.
+                                </bibl>
+                            </head>
+
+                            <p n="1" facs="#par1-biblio1">
+                                <lb n="1"/>Un romanzo scritto in francese da un autore italiano 
+                                <lb n="2"/>che vive in <placeName ref="#IT">Italia</placeName> e scrive e parla abitualmente nella pro<lb n="3" break="no" rend="hyphen"/>pria lingua ! Ecco, secondo taluni, un vizio imperdonabile
+                                <lb n="4"/>del <title><hi rend="italic">Mariage excentrique</hi></title>, secondo altri un pregio partico<lb n="5" break="no" rend="hyphen"/>lare. Quanto a noi, lontani del fare al <persName ref="#LG">Gualdo</persName> l'accusa <choice><sic>ese<lb n="6" break="no" rend="hyphen"/>gerata</sic> <corr>esagerata</corr></choice> di leso patriottismo, non sapremmo nemmeno pren<lb n="7" break="no" rend="hyphen"/>dere in considerazione le difficoltà nelle quali egli deve
+                                <lb n="8"/>avere inciampato scrivendo una lingua straniera. Per noi
+                                <lb n="9"/>tutto ciò è indifferente. Poichè qui non si tratta di un con<lb n="10" break="no" rend="hyphen"/>corso a maestro di lingua francese, ma di un'opera d'arte, 
+                                <lb n="11"/>consideriamo l'opera d'arte pura e semplice, senza preoccu<lb n="12" break="no" rend="hyphen"/>parci della fede di nascita di chi l'ha fatta. E giudicando
+                                <lb n="13"/>appunto così, non esitiamo a dire che un <title><hi rend="italic">Mariage excen<lb n="14" break="no" rend="hyphen"/>trique</hi></title> ci sembra un libro scritto bene. Mettiamo pure che
+                                <lb n="15"/>ci sia qualche italianismo, e magari qualche parola o qual<lb n="16" break="no" rend="hyphen"/>
+                            </p>
+                    
+                        <pb n="8" facs="IMG/bibliografia2.png" />
+                        <cb n="13"/>
+
+                            <p n="2" facs="#par2-biblio1">
+                                <lb n="16"/>che frase più francese del francese e qualche tempo di verbo
+                                <lb n="17"/>un pò troppo rigidamente grammaticale e malsonante : il
+                                <lb n="18"/>fondo della lingua e lo stile è buono, e basta. Del romanzo, 
+                                <lb n="19"/>in sè stesso, ci sembrano moltissimi i pregi. Alcune parti
+                                <lb n="20"/>benissimo <choice><orig>riescite</orig><reg>riuscite</reg></choice> : il racconto dei vergini amori di <persName ref="#EBB">Elisa</persName>
+                                <lb n="21"/>con <persName ref="#GB">Giulio Bardi</persName> sulle rive del <placeName ref="#Como_Lago">lago di Como</placeName>, è un idil<lb n="22" break="no" rend="hyphen"/>lio reale senza <hi rend="italic">realismo</hi> ricercato; un fine lavoro di sen<lb n="23" break="no" rend="hyphen"/>timento, di verità, di grazia : e nello stesso tempo di ac<lb n="24" break="no" rend="hyphen"/>corta osservazione sono la descrizione della vita di <persName ref="#EBB">Elisa</persName>
+                                <lb n="25"/>a <placeName ref="#FI">Firenze</placeName> e dei primi lampi di passione nel cuore di <persName ref="#MA"><hi rend="italic">Mas<lb n="26" break="no" rend="hyphen"/>simo</hi></persName>; della visita del vecchio <persName>zio di Giulio</persName> a <persName ref="#EBB">Elisa</persName>; del 
+                                <lb n="27"/>ritorno di <persName ref="#GB">Giulio</persName>; della gelosia, delle considerazioni filoso<lb n="28" break="no" rend="hyphen"/>fiche, delle angosce di <persName ref="#MA">Massimo</persName>.
+                            </p>
+
+                            <p n="3" facs="#par3-biblio1">
+                                <lb n="29"/>Alcuni rimproverano forse all'<persName ref="#LG">A.</persName> che i tre personaggi
+                                <lb n="30"/>principali del romanzo sono tre eccezioni. Ammettiamolo
+                                <lb n="31"/>pure. Sono tre eccezioni in quanto appartengono, per così
+                                <lb n="32"/>dire, all'aristocrazia intellettuale, ma sono più frequenti di
+                                <lb n="33"/>quello che non si creda : e non ripugna al vero che essi si
+                                <lb n="34"/>siano trovati e che l'<persName ref="#LG">A.</persName> li abbia veduti insieme. Sono tre
+                                <lb n="35"/>eccezioni che non si somigliano affatto e formano tre tipi 
+                                <lb n="36"/>armonicamente variati, egualmente lontani tanto dalle astra<lb n="37" break="no" rend="hyphen"/>zioni personificate degli idealisti, quanto dagli esseri pato<lb n="38" break="no" rend="hyphen"/>logici dei naturalisti : tre fisionomie umane delle più distinte.
+                                <lb n="39"/>Figlia unica di un padre debole e di una madre vana,
+                                <lb n="40"/>i quali non sanno sopportare la povertà in cui sono caduti, 
+                                <lb n="41"/><persName ref="#EBB">Elisa Valenti</persName> è spinta da costoro a sposare un vecchio usu<lb n="42" break="no" rend="hyphen"/>raio abbietto e deforme, perchè sperano di ritornare all'an<lb n="43" break="no" rend="hyphen"/>tica agiatezza mediante questo matrimonio. <persName ref="#GB">Giulio Bardi</persName> è 
+                                <lb n="44"/>lontano, nell' <placeName ref="#IND">India</placeName>, da dove le ha scritto che la lasciava
+                                <lb n="45"/>libera non potendo egli, chi sa fino a quando, ritornare in
+                                <lb n="46"/><placeName ref="#EUR">Europa</placeName>; e dove si dice che abbia preso moglie. <persName ref="#EB">Elisa</persName> dun<lb n="47" break="no" rend="hyphen"/>que si trova abbandonata a sè stessa nel momento della più
+                                <lb n="48"/>crudele angoscia. Tutti la compiangono, ma nessuno osa
+                                <lb n="49"/>aiutarla; anzi, pur compiangendola trovano che deve sot<lb n="50" break="no" rend="hyphen"/>tomettersi, perchè nella nostra società gli uomini che la
+                                <lb n="51"/>pretendono a savi stimano sovra ogni cosa il denaro. For<lb n="52" break="no" rend="hyphen"/>tunatamente però fra tutti questi savi c'è un pazzo. <persName ref="#MA">Mas<lb n="53" break="no" rend="hyphen"/>simo d'Astorre</persName>, ricco a milioni, scioperato, libertino, ma buo<lb n="54" break="no" rend="hyphen"/>no in fondo e generoso quanto intelligente; ha pietà della
+                                <lb n="55"/>giovane e più ancora orrore dell'infamia che si sta per com<lb n="56" break="no" rend="hyphen"/>mettere dinanzi ai suoi occhi, cos' per salvarla, e un pò
+                                <lb n="57"/>anche per liberarsi una buona volta dalle seccature dei pa<lb n="58" break="no" rend="hyphen"/>renti che lo assediano con le proposte di matrimonio, con<lb n="59" break="no" rend="hyphen"/>servando la propria indipendenza, egli offre di sposarla.....
+                                <lb n="60"/>davanti al mondo, non domandando in ricambio da lei
+                                <lb n="61"/>niente altro che un pò di amicizia. <persName ref="#EBB">Elisa</persName> è perplessa; ma
+                                <lb n="62"/>finalmente, spinta dalla necessità e dopo avere confessato
+                                <lb n="63"/>all'uomo che vuol darle il nome il suo invincibile amore per
+                                <lb n="64"/><persName ref="#GB">Giulio Bardi</persName>, accetta la vita tranquilla che le viene offerta, 
+                                <lb n="65"/>la sola vita possibile che le sia concesso di scegliere, senza
+                                <lb n="66"/>farsi maledire dai suoi. E così si stringe questo matrimo<lb n="67" break="no" rend="hyphen"/>nio assai eccentrico davvero.
+                            </p>
+
+                            <p n="4" facs="#par4-biblio1">
+                                <lb n="68"/>Non racconteremo il resto perchè dovremmo restrin<lb n="69" break="no" rend="hyphen"/>gere in un arido sunto ciò che <choice><sic>v'ha</sic> <corr>vi ha</corr></choice> di meglio e di più de<lb n="70" break="no" rend="hyphen"/>licato : una passione violenta che cova sotto le ceneri e
+                                <lb n="71"/>scoppia un giorno improvvisamente : una tenera gratitu<lb n="72" break="no" rend="hyphen"/>dine che vuol diventare amore e vince le più terribili ten<lb n="73" break="no" rend="hyphen"/>tazioni della passione. Tutto ciò condotto assai bene, meno
+                                <lb n="74"/>forse la conclusione. Certo questa è la parte più debole; non 
+                                <lb n="75"/>è abbastanza sviluppata; essa lancia in generale l'animo
+                                <lb n="76"/>del lettore scontento e titubante. Le simpatie di questo
+                                <lb n="77"/>sono tutte per <persName ref="#GB">Giulio Bardi</persName> che fu tradito dai parenti, che
+                                <lb n="78"/>è stato sempre fedele, sempre amante, e merita mille volte
+                                <lb n="79"/>più di <persName ref="#MA">Massimo</persName> di raggiungere la felicità. C'è un'amara
+                                <lb n="80"/>ironia in questo fatto che il dissoluto, tardamente ricon<lb n="81" break="no" rend="hyphen"/>dotto all'amore vero, rapisce il suo unico bene all'uomo
+                                <lb n="82"/>che ha sempre sofferto, che ha sempre amato, che non ha mai
+                            </p>
+
+                            <cb n="14"/>
+                            <p n="5" facs="#par5-biblio1">
+                                <lb n="83"/>mentito, nè si è mai smentito ! <persName ref="#MA">Massimo</persName> stesso lo sente, e
+                                <lb n="84"/>ha quasi orrore di sè medesimo; ma la passione violenta di
+                                <lb n="85"/>cui è acceso non gli permette di cedere il posto : vuol amare, 
+                                <lb n="86"/>vuol essere amato : il suo posto lo cederà più tardi, quando
+                                <lb n="87"/>avrà goduta la sua parte di felicità - tanto, sa che deve
+                                <lb n="88"/>morir presto essendo malato di cuore. E pare di fatti che
+                                <lb n="89"/><persName ref="#EBB">Elisa</persName> finisca con l'amarlo davvero.
+                            </p>
+
+                            <p n="6" facs="#par6-biblio1">
+                                <lb n="90"/>Se l'<persName ref="#LG">A.</persName> traducesse o riscrivesse il romanzo in italiano do<lb n="91" break="no" rend="hyphen"/>vrebbe sviluppare meglio codesto punto, abbreviare certe 
+                                <lb n="92"/>descrizioni secondarie, e concedere qualcosa di più agli ulti<lb n="93" break="no" rend="hyphen"/>mi capitoli che nell'economia del suo lavoro sono i più im<lb n="94" break="no" rend="hyphen"/>portanti. Se a ciò si unisse una buona forma almeno non
+                                <lb n="93"/>inferiore alla francese, il <roleName>signor </roleName><persName ref="#LG">Gualdo</persName> potrebbe vantarsi
+                                <lb n="94"/>di avere scritto, se non un capolavoro, certo un romanzo
+                                <lb n="95"/>buono per elevatezza i pensiero, armonia di parti e squi<lb n="96" break="no" rend="hyphen"/>sitezza di sentimento.
+                            </p>
+                        </div>
+                    
+                        <div type="biblItem" xml:id="bibl_2">
+                            <head type="#tit-biblio2"> 
+                                <bibl>
+                                    <lb n="1"/><persName role="author" ref="#FG">FERDINANDO GREGOR0VIUS</persName>, <title xml:lang="it"><hi rend="italic">Le Tombe dei Papi</hi></title>. - Prima
+                                    <lb n="2"/>traduzione italiana (di <persName ref="#RA">R. Ambrosi</persName>), rivista ed accresciuta 
+                                    <lb n="3"/>dall'<persName ref="#FG">Autore</persName>. (<pubPlace>Roma</pubPlace>, <publisher>Fratelli Bocca</publisher><date when="1879">1879</date>).
+                                </bibl>
+                            </head>
+
+                            <p n="7" facs="#par1-biblio2">
+                                <lb n="97"/>Non diremo <choice><sic>cogli</sic> <corr>con gli</corr></choice> editori della traduzione italiana che
+                                <lb n="98"/>questo breve saggio <q>contiene tutta intera la storia per<lb n="99" break="no" rend="hyphen"/>sonale del <orgName ref="#PPP">Papato</orgName> delineata a grandi tratti.</q> E neppure
+                                <lb n="100"/>ci sembra uno studio preparatorio alla maggior opera dal
+                                <lb n="101"/><persName ref="#FG">Gregorovius</persName> sulla <placeName>Roma<date type="period"> medievale</date></placeName>, perchè in questo caso alla
+                                <lb n="102"/>critica, ed anzi alle minuzie di essa, sarebbe data, crediamo,
+                                <lb n="103"/>una parte molto maggiore, che qui non abbiamo. E' un lavoro
+                                <lb n="104"/>che sta da sè e che è molto più di una <hi rend="italic">Guida</hi> e molto meno
+                                <lb n="105"/>di un libro di storia. Molto meno, diciamo, in relazione al 
+                                <lb n="106"/>nome ed all'impotenza dello scrittore. Che de resto, se non
+                                <lb n="107"/>vi si trovano notizie assolutamente <distinct type="archaic">peregrine</distinct>, <choice><sic>v'ha</sic> <corr>vi ha</corr></choice> di certo
+                                <lb n="108"/>copia non piccola di osservazioni nuove e belle ed il con<lb n="109" break="no" rend="hyphen"/>cetto totale del lavoro svolto da un ingegno così ricco di
+                                <lb n="110"/>parti artistiche riesce non solo istruttivo, ma piacevolissimo
+                                <lb n="111"/>alla lettura. E l'arte veramente primeggia in tutto il libro. 
+                                <lb n="112"/>La storia c'entra per l'ordine cronologico e per ricordare 
+                                <lb n="113"/>particolarità biografiche e caratteristiche, le quali però di<lb n="114" break="no" rend="hyphen"/>vagano talvolta in frasi un pò <choice><sic>rettoriche</sic> <corr>retoriche</corr></choice> e ricordano as<lb n="115" break="no" rend="hyphen"/>sai più il fare degli scrittori francesi, che dei tedeschi. Il
+                                <lb n="116"/>maggior interesse storico del libro consiste nelle iscrizioni
+                                <lb n="117"/>sepolcrali dei <persName>Papi</persName>, che vi si trovano raccolte ed opportu<lb n="118" break="no" rend="hyphen"/>namente commentate.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- NOTIZIE -->
+
+                        <div type="news" xml:id="news">
+                            <pb n="9" facs="IMG/notizie.png" />
+                            <cb n="15"/>
+
+                            <head>NOTIZIE</head>
+                            <p n="1" facs="#par1-notizie">
+                                <lb n="1"/> - Nel <abbr>Num.</abbr>33 dell'<orgName><hi rend="italic">Archivio Veneto</hi></orgName> (1° fascicolo del 79) è un impor<lb n="2" break="no" rend="hyphen"/>tante lettera del <roleName>prof.</roleName><persName ref="#CC">Carlo Cipolla</persName> sopra le più antiche Cronache vero<lb n="3" break="no" rend="hyphen"/>nesi, e segnatamente sopra quella di <persName ref="#PC">Parisio da Cereta</persName>, del secolo XIII, 
+                                <lb n="4"/><choice><sic>ch'è</sic> <corr>che è</corr></choice> la fonte principale della storia e della storiografia veronese, e
+                                <lb n="5"/>dalla quale parecchiie altre Cronache dipendono, formando con essa una
+                                <lb n="6"/>sola famiglia. Il testo della Cronaca Parisiaca, sebbene sia questa già 
+                                <lb n="7"/>edita dal <persName>Muratori</persName> e in parte anche dal <persName>Pertz</persName>, ha peraltro bisogno
+                                <lb n="8"/>d'essere riveduto ed emendato sui codici; e perciò pare al <persName ref="#CC">Carlo Cipolla</persName> che 
+                                <lb n="9"/>sarebbe utile farne una nuova critica. 
+                            </p>   
+
+                             <p n="2" facs="#par2-notizie">
+                                <lb n="10"/> - Nello stesso Giornale<roleName><persName ref="#GBCGUILIARI"> G.B.C Guiliari</persName></roleName>, bibliotecario della
+                                <lb n="11"/>della capitolare di <placeName ref="#VR">Verona</placeName>, annuncia il felice ritrovamento di 37 diplomi im<lb n="12" break="no" rend="hyphen"/>periali diretti al capitolo da <persName ref="#CG"> Carlo il Grosso</persName> (882) sino a <persName ref="#MASS.1">Massimiliano</persName>
+                                <lb n="13"/>(1514), dei quali da parecchi anni si lamentava la perdita. 
+                            </p> 
+
+                            <p n="3" facs="#bottom-notizie">
+                                <bibl>
+                                    <lb n="1"/><persName ref="#LF">LEOPOLDO FRANCHETTI</persName> <persName ref="#SS">SIDNEY SONNINO</persName>, Proprietari Direttori. 
+                                    <lb n="2"/><persName ref="#PPAMP">PIETRO PAMPALONI</persName>, Gerente Responsabile. 
+                                    <lb n="3"/><pubPlace>Roma</pubPlace>, <publisher> Tipografia BARBERA</publisher><date when="1879">1879</date>.
+                                </bibl>
+                            </p> 
+                        </div>
+
+                </body>
+            </text>
+        </group>
+    </text>
+</TEI>
+
+
+                            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    
+
+
+
+
+
+
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+
+
+
+
+
+
+
+
+
+          
